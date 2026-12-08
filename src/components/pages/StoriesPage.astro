@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import Icon from '../../components/Icon.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
-import PhotoCredit from '../../components/PhotoCredit.astro';
 import { getContent } from '../../i18n/content';
 import { useTranslations } from '../../i18n/ui';
 import { localizePath } from '../../i18n/utils';
@@ -31,7 +30,7 @@ const t = useTranslations(locale);
     title={t('stories.hero.title')}
     lead={t('stories.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('stories.hero.eyebrow')}
   />
 
@@ -99,7 +98,7 @@ const t = useTranslations(locale);
         </a>
       </div>
       <div class="museum-section__media">
-        <img src="/images/hero-1800.webp" alt={content.facilities[0].alt} width="1800" height="1200" loading="lazy" />
+        <img src="/images/hero-1800.webp" alt={content.facilities[0]?.alt ?? content.site.name} width="1800" height="1200" loading="lazy" />
       </div>
     </div>
   </section>
@@ -121,5 +120,4 @@ const t = useTranslations(locale);
     </div>
   </section>
 
-  <PhotoCredit items={content.credits} heading={t('credits')} locale={locale} />
 </BaseLayout>

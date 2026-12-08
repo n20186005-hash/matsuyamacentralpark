@@ -30,7 +30,7 @@ const t = useTranslations(locale);
     title={t('credits.title')}
     lead={t('credits.intro')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('credits.hero.eyebrow')}
   />
 
@@ -43,6 +43,7 @@ const t = useTranslations(locale);
             <img src={credit.image} alt={credit.alt} width="640" height="420" loading="lazy" />
           </div>
           <div class="credit-item__body">
+            <h3>{credit.file}</h3>
             <p class="credit-item__author"><span class="credit-item__label">{t('credits.author')}</span>{credit.author}</p>
             <p class="credit-item__license"><span class="credit-item__label">{t('credits.license')}</span>{credit.license}</p>
             <p class="credit-item__usage"><span class="credit-item__label">{t('credits.usage')}</span>{credit.usage}</p>

@@ -1,9 +1,12 @@
 ---
+import type { CreditItem } from '../data/site';
 import type { Locale } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
 
 interface Props {
-  label: string;
+  label?: string;
+  items?: CreditItem[];
+  heading?: string;
   locale?: Locale;
 }
 const { label, locale = 'ja' } = Astro.props;

@@ -99,6 +99,8 @@ export interface FaqItem {
 }
 
 export interface CreditItem {
+  image?: string;
+  alt?: string;
   file: string;
   author: string;
   license: string;

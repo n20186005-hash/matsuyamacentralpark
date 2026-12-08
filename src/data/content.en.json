@@ -624,6 +624,8 @@
   "credits": [
     {
       "file": "Botchan Stadium exterior",
+      "image": "/images/hero-960.webp",
+      "alt": "Botchan Stadium exterior",
       "author": "City of Matsuyama",
       "license": "Creative Commons Attribution 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:坊っちゃんスタジアム_(1).jpg",
@@ -631,6 +633,8 @@
     },
     {
       "file": "Botchan Stadium and JR Ichitsubo Station",
+      "image": "/images/ichitsubo-station-stadium-960.webp",
+      "alt": "Botchan Stadium and JR Ichitsubo Station",
       "author": "CT-May",
       "license": "Creative Commons Zero",
       "source": "https://commons.wikimedia.org/wiki/File:Ichitsubo_Station_and_Botchan_Stadium_20250422_(1).jpg",
@@ -638,6 +642,8 @@
     },
     {
       "file": "Aqua Palette Matsuyama",
+      "image": "/images/aqua-palette-960.webp",
+      "alt": "Aqua Palette Matsuyama",
       "author": "CT-May",
       "license": "Creative Commons Zero",
       "source": "https://commons.wikimedia.org/wiki/File:Aqua_Palette_Matsuyama_20250422.jpg",
@@ -645,6 +651,8 @@
     },
     {
       "file": "Ehime Prefectural Budokan",
+      "image": "/images/ehime-budokan-960.webp",
+      "alt": "Ehime Prefectural Budokan",
       "author": "Carpawa",
       "license": "Public Domain",
       "source": "https://commons.wikimedia.org/wiki/File:EhimeBudokan.jpg",
@@ -652,6 +660,8 @@
     },
     {
       "file": "Madonna Stadium panorama",
+      "image": "/images/madonna-stadium-panorama-1200.webp",
+      "alt": "Madonna Stadium panorama",
       "author": "Carpawa",
       "license": "Public Domain",
       "source": "https://commons.wikimedia.org/wiki/File:マドンナスタジアムパノラマ.jpg",
@@ -659,6 +669,8 @@
     },
     {
       "file": "Botchan Stadium night panorama",
+      "image": "/images/botchan-stadium-night-1200.webp",
+      "alt": "Botchan Stadium night panorama",
       "author": "Carpawa",
       "license": "Public Domain",
       "source": "https://commons.wikimedia.org/wiki/File:坊っちゃんスタジアムパノラマ2010.jpg",

@@ -7,7 +7,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../PageHero.astro';
 import SectionHeading from '../SectionHeading.astro';
 import SourcesSection from '../SourcesSection.astro';
-import PhotoCredit from '../PhotoCredit.astro';
 
 interface Props {
   locale: 'ja' | 'zh-Hant' | 'en';
@@ -36,7 +35,7 @@ const faqs = [
     title={t('parkmap.hero.title')}
     lead={t('parkmap.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('parkmap.hero.eyebrow')}
     tone="blue"
   />
@@ -90,5 +89,4 @@ const faqs = [
   </section>
 
   <SourcesSection locale={locale} />
-  <PhotoCredit items={content.credits} heading={t('credits')} locale={locale} />
 </BaseLayout>

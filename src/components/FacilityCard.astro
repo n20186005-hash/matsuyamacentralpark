@@ -2,6 +2,7 @@
 import Icon from './Icon.astro';
 import type { Facility } from '../data/site';
 import type { Locale } from '../i18n/config';
+import { localizePath } from '../i18n/utils';
 import { useTranslations } from '../i18n/ui';
 
 interface Props {
@@ -15,7 +16,7 @@ const cardClass = ['facility-card', `facility-card--${variant}`];
 ---
 <article class:list={cardClass} id={facility.id}>
   {variant === 'image' && facility.image ? (
-    <a class="facility-card__media" href={`/facilities/#${facility.id}`} aria-label={`${facility.name} ${t('common.detail')}`}>
+    <a class="facility-card__media" href={localizePath(`/facilities/#${facility.id}`, locale)} aria-label={`${facility.name} ${t('common.detail')}`}>
       <img src={facility.image} alt={facility.alt} width="960" height="640" loading="lazy" />
       <span class="facility-card__category">{facility.category}</span>
     </a>
@@ -24,13 +25,13 @@ const cardClass = ['facility-card', `facility-card--${variant}`];
   )}
   <div class="facility-card__body">
     {variant === 'simple' && <p class="facility-card__category-text">{facility.category}</p>}
-    <h3><a href={`/facilities/#${facility.id}`}>{facility.name}</a></h3>
+    <h3><a href={localizePath(`/facilities/#${facility.id}`, locale)}>{facility.name}</a></h3>
     <p>{facility.short}</p>
     <dl class="facility-card__facts">
       <div><dt>{t('common.hours')}</dt><dd>{facility.hours}</dd></div>
       <div><dt>{t('common.recommended')}</dt><dd>{facility.bestFor}</dd></div>
     </dl>
-    <a class="text-link" href={`/facilities/#${facility.id}`}>
+    <a class="text-link" href={localizePath(`/facilities/#${facility.id}`, locale)}>
       {t('common.detail')} <Icon name="arrow" size={18} />
     </a>
     <slot />

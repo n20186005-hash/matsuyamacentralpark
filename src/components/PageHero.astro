@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { getContent } from '../i18n/content';
 import { useTranslations } from '../i18n/ui';
 import { localizePath } from '../i18n/utils';
 import type { Locale } from '../i18n/config';
@@ -28,6 +29,7 @@ const {
   locale = 'ja'
 } = Astro.props;
 const t = useTranslations(locale);
+const heroCredit = image === '/images/hero-1800.webp' ? getContent(locale).credits[0] : undefined;
 const heroClass = ['page-hero', `page-hero--${tone}`];
 ---
 <section class:list={heroClass}>
@@ -36,6 +38,7 @@ const heroClass = ['page-hero', `page-hero--${tone}`];
     <img src={image} alt={alt} width="1800" height="1200" fetchpriority="high" />
   </picture>
   <div class="page-hero__shade"></div>
+  {heroCredit && <a class="photo-credit" href={heroCredit.source} target="_blank" rel="noopener noreferrer">{t('common.photoPrefix')}{heroCredit.author} · {heroCredit.license}</a>}
   <div class="container page-hero__inner">
     <nav class="breadcrumbs" aria-label={t('breadcrumbs')}>
       <a href={localizePath('/', locale)}>{t('home')}</a>

@@ -195,18 +195,26 @@ const WX = locale === 'zh-Hant' ? zhHant : locale === 'en' ? en : ja;
   <script type="application/json" data-wx set:html={JSON.stringify(WX)}></script>
   <script>
     (function () {
-      var root = document.querySelector('[data-weather]');
-      if (!root) return;
-      var WX = JSON.parse(document.querySelector('[data-wx]').textContent);
-      var LAT = 33.8416, LON = 132.9356;
+      type WeatherText = { code: Record<string, { day: string; night?: string }>; msg: Record<string, string>; today: string; tomorrow: string; weekday: string[]; error?: string };
+      type Current = { weatherCode: number; temperature2m: number; temperature2mMax: number; temperature2mMin: number; precip: number; precipProbability: number; windSpeed10m: number; windGusts10m: number; cloudCover: number; relativeHumidity2m: number; apparentTemperature: number; visibility: number | null; uvIndex: number | null };
+      type Day = { precipProbability: number };
+      type Hour = { t: number };
+      type Daily = { time: string[]; weather_code: number[]; temperature_2m_min: number[]; temperature_2m_max: number[]; precipitation_probability_max: number[]; uv_index_max: number[] };
+      type ApiResponse = { current: { weather_code: number; temperature_2m: number; precipitation: number; precipitation_probability: number; wind_speed_10m: number; wind_gusts_10m: number; cloud_cover: number; relative_humidity_2m: number; apparent_temperature: number; visibility: number | null }; daily: Daily; hourly?: { temperature_2m?: number[] } };
+      const rootElement = document.querySelector('[data-weather]');
+      const dataElement = document.querySelector('[data-wx]');
+      if (!rootElement || !dataElement?.textContent) return;
+      const root: Element = rootElement;
+      const WX = JSON.parse(dataElement.textContent) as WeatherText;
+      var LAT = 33.8093572, LON = 132.7459764;
       var ICONS = {
         clear: '☀️', clearNight: '🌙', partly: '🌤️', cloudy: '☁️', fog: '🌫️',
         drizzle: '🌦️', rain: '🌧️', heavy: '⛈️', snow: '❄️', thunder: '🌩️'
       };
-      function describe(code, isDay) {
-        var entry = WX.code[String(code)] || WX.code['default'];
+      function describe(code: number, isDay: boolean): [keyof typeof ICONS, string] {
+        var entry = WX.code[String(code)] ?? WX.code['default'] ?? { day: '—' };
         var label = isDay ? entry.day : (entry.night || entry.day);
-        var icon = 'cloudy';
+        var icon: keyof typeof ICONS = 'cloudy';
         if (code === 0) icon = isDay ? 'clear' : 'clearNight';
         else if (code === 1) icon = 'partly';
         else if (code === 2) icon = 'partly';
@@ -219,8 +227,8 @@ const WX = locale === 'zh-Hant' ? zhHant : locale === 'en' ? en : ja;
         else if (code >= 95) icon = 'thunder';
         return [icon, label];
       }
-      function buildAdvice(current, day, hourly) {
-        var advice = [], M = WX.msg, add = function (k) { if (M[k]) advice.push(M[k]); };
+      function buildAdvice(current: Current, day: Day, hourly: Hour[]) {
+        const advice: string[] = [], M = WX.msg, add = function (k: string) { const message = M[k]; if (message) advice.push(message); };
         if (current.precip > 0) { add('rainOutfit'); add('rainItems'); add('rainActivities'); }
         if (day.precipProbability >= 40) { add('popItems'); add('popActivities'); }
         if (current.temperature2mMax >= 30 || hourly.some(function (h) { return h.t >= 30; })) { add('hotOutfit'); add('hotActivities'); add('hotItems'); }
@@ -234,12 +242,12 @@ const WX = locale === 'zh-Hant' ? zhHant : locale === 'en' ? en : ja;
         if (current.weatherCode === 95) { add('thunderRisk'); }
         if (current.precip >= 7.6) { add('heavyRisk'); }
         if (current.windGusts10m >= 12) { add('gustRisk'); }
-        if (current.cloudCover >= 95 && current.visibility != null && current.visibility <= 1) { add('fogRisk'); }
+        if (current.cloudCover >= 95 && current.visibility != null && current.visibility <= 1000) { add('fogRisk'); }
         if (!advice.length) { add('defaultOutfit'); add('defaultActivities'); add('defaultItems'); }
         return advice;
       }
-      function setText(sel, text) { var el = root.querySelector(sel); if (el) el.textContent = text; }
-      function renderNow(current) {
+      function setText(sel: string, text: string) { var el = root.querySelector(sel); if (el) el.textContent = text; }
+      function renderNow(current: Current) {
         var pair = describe(current.weatherCode, true);
         setText('[data-weather-icon="now"]', ICONS[pair[0]]);
         setText('[data-weather-temp="now"]', Math.round(current.temperature2m) + '°');
@@ -249,32 +257,32 @@ const WX = locale === 'zh-Hant' ? zhHant : locale === 'en' ? en : ja;
         setText('[data-weather-humidity="now"]', Math.round(current.relativeHumidity2m) + '%');
         setText('[data-weather-feels="now"]', Math.round(current.apparentTemperature) + '°');
       }
-      function renderForecast(daily) {
+      function renderForecast(daily: Daily) {
         var list = root.querySelector('[data-weather-forecast-list]');
         if (!list) return;
         var html = '';
         for (var i = 0; i < daily.time.length; i++) {
-          var pair = describe(daily.weatherCode[i], true);
+          var pair = describe(daily.weather_code[i] ?? 3, true);
           var wd = new Date(daily.time[i] + 'T00:00').getDay();
-          var label = i === 0 ? WX.today : i === 1 ? WX.tomorrow : WX.weekday[wd];
+          var label = i === 0 ? WX.today : i === 1 ? WX.tomorrow : WX.weekday[wd] ?? '';
           html += '<div class="weather-forecast__item">' +
             '<span class="weather-forecast__day">' + label + '</span>' +
             '<span class="weather-forecast__icon">' + ICONS[pair[0]] + '</span>' +
             '<span class="weather-forecast__desc">' + pair[1] + '</span>' +
-            '<span class="weather-forecast__temp">' + Math.round(daily.temperature2mMin[i]) + '° / ' + Math.round(daily.temperature2mMax[i]) + '°</span>' +
+            '<span class="weather-forecast__temp">' + Math.round(daily.temperature_2m_min[i] ?? 0) + '° / ' + Math.round(daily.temperature_2m_max[i] ?? 0) + '°</span>' +
             '</div>';
         }
         list.innerHTML = html;
       }
-      function renderAdvice(current, day, hourly) {
+      function renderAdvice(current: Current, day: Day, hourly: Hour[]) {
         var advice = buildAdvice(current, day, hourly);
-        var map = { outfit: [], activities: [], items: [] };
+        var map: Record<'outfit' | 'activities' | 'items', string[]> = { outfit: [], activities: [], items: [] };
         advice.forEach(function (m) {
           if (m.indexOf('服装') > -1 || m.indexOf('Clothing') > -1 || m.indexOf('服裝') > -1) map.outfit.push(m);
           else if (m.indexOf('持ち物') > -1 || m.indexOf('What to bring') > -1 || m.indexOf('攜帶物品') > -1) map.items.push(m);
           else map.activities.push(m);
         });
-        ['outfit', 'activities', 'items'].forEach(function (col) {
+        (['outfit', 'activities', 'items'] as const).forEach(function (col) {
           var ul = root.querySelector('[data-weather-col="' + col + '"]');
           if (!ul) return;
           ul.innerHTML = map[col].map(function (m) { return '<li>' + m + '</li>'; }).join('') || '<li>—</li>';
@@ -287,19 +295,19 @@ const WX = locale === 'zh-Hant' ? zhHant : locale === 'en' ? en : ja;
       var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + LAT + '&longitude=' + LON +
         '&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,cloud_cover,visibility,precipitation_probability' +
         '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max' +
-        '&timezone=Asia%2FTokyo&forecast_days=7';
-      fetch(url).then(function (r) { return r.json(); }).then(function (data) {
+        '&timezone=Asia%2FTokyo&forecast_days=7&wind_speed_unit=ms';
+      fetch(url).then(function (r) { return r.json(); }).then(function (data: ApiResponse) {
         var cur = data.current, day = { precipProbability: (data.daily.precipitation_probability_max || [0])[0] || 0 };
         var hourly = (data.hourly && data.hourly.temperature_2m ? data.hourly.temperature_2m : []).map(function (t) { return { t: t }; });
         var current = {
           weatherCode: cur.weather_code, temperature2m: cur.temperature_2m,
-          temperature2mMax: (data.daily.temperature_2m_max || [cur.temperature_2m])[0],
-          temperature2mMin: (data.daily.temperature_2m_min || [cur.temperature_2m])[0],
+          temperature2mMax: (data.daily.temperature_2m_max || [])[0] ?? cur.temperature_2m,
+          temperature2mMin: (data.daily.temperature_2m_min || [])[0] ?? cur.temperature_2m,
           precip: cur.precipitation, precipProbability: cur.precipitation_probability,
           windSpeed10m: cur.wind_speed_10m, windGusts10m: cur.wind_gusts_10m,
           cloudCover: cur.cloud_cover, relativeHumidity2m: cur.relative_humidity_2m,
           apparentTemperature: cur.apparent_temperature, visibility: cur.visibility,
-          uvIndex: (data.daily.uv_index_max || [null])[0]
+          uvIndex: (data.daily.uv_index_max || [])[0] ?? null
         };
         renderNow(current);
         renderForecast(data.daily);

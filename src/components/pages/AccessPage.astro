@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import Icon from '../../components/Icon.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
-import PhotoCredit from '../../components/PhotoCredit.astro';
 import TransportSection from '../../components/TransportSection.astro';
 import ServicesSection from '../../components/ServicesSection.astro';
 import { getContent } from '../../i18n/content';
@@ -34,7 +33,7 @@ const t = useTranslations(locale);
     title={t('access.hero.title')}
     lead={t('access.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('access.hero.eyebrow')}
   />
 
@@ -123,5 +122,4 @@ const t = useTranslations(locale);
     </div>
   </section>
 
-  <PhotoCredit items={content.credits} heading={t('credits')} />
 </BaseLayout>

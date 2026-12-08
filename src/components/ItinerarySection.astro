@@ -1,6 +1,7 @@
 ---
 import SectionHeading from './SectionHeading.astro';
 import Icon from './Icon.astro';
+import type { IconName } from '../data/site';
 import type { Locale } from '../i18n/config';
 import { getContent } from '../i18n/content';
 import { useTranslations } from '../i18n/ui';
@@ -11,7 +12,7 @@ interface Props {
 const { locale = 'ja' } = Astro.props;
 const t = useTranslations(locale);
 const content = getContent(locale);
-const icons: Record<string, string> = {
+const icons: Record<string, IconName> = {
   family: 'family', photo: 'camera', accessible: 'walk',
   'half-day': 'clock', 'full-day': 'route'
 };

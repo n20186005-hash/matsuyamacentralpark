@@ -5,7 +5,6 @@ import Icon from '../../components/Icon.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import RoutePlanner from '../../components/RoutePlanner.astro';
 import RouteCard from '../../components/RouteCard.astro';
-import PhotoCredit from '../../components/PhotoCredit.astro';
 import { getContent } from '../../i18n/content';
 import { useTranslations } from '../../i18n/ui';
 import { localizePath } from '../../i18n/utils';
@@ -22,7 +21,7 @@ const sceneKeys = [
   ['visit.scene1.name', 'visit.scene1.strong', 'visit.scene1.small'],
   ['visit.scene2.name', 'visit.scene2.strong', 'visit.scene2.small'],
   ['visit.scene3.name', 'visit.scene3.strong', 'visit.scene3.small']
-];
+] as const;
 ---
 <BaseLayout
   locale={locale}
@@ -39,7 +38,7 @@ const sceneKeys = [
     title={t('visit.hero.title')}
     lead={t('visit.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('visit.hero.eyebrow')}
   />
 
@@ -129,5 +128,4 @@ const sceneKeys = [
     </div>
   </section>
 
-  <PhotoCredit items={content.credits} heading={t('credits')} locale={locale} />
 </BaseLayout>

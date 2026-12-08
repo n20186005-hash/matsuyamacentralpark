@@ -624,6 +624,8 @@
   "credits": [
     {
       "file": "坊っちゃんスタジアム外観",
+      "image": "/images/hero-960.webp",
+      "alt": "坊っちゃんスタジアム外観",
       "author": "松山市役所",
       "license": "クリエイティブ・コモンズ表示4.0",
       "source": "https://commons.wikimedia.org/wiki/File:坊っちゃんスタジアム_(1).jpg",
@@ -631,6 +633,8 @@
     },
     {
       "file": "坊っちゃんスタジアムとJR市坪駅",
+      "image": "/images/ichitsubo-station-stadium-960.webp",
+      "alt": "坊っちゃんスタジアムとJR市坪駅",
       "author": "CT-May",
       "license": "クリエイティブ・コモンズ・ゼロ",
       "source": "https://commons.wikimedia.org/wiki/File:Ichitsubo_Station_and_Botchan_Stadium_20250422_(1).jpg",
@@ -638,6 +642,8 @@
     },
     {
       "file": "アクアパレットまつやま",
+      "image": "/images/aqua-palette-960.webp",
+      "alt": "アクアパレットまつやま",
       "author": "CT-May",
       "license": "クリエイティブ・コモンズ・ゼロ",
       "source": "https://commons.wikimedia.org/wiki/File:Aqua_Palette_Matsuyama_20250422.jpg",
@@ -645,6 +651,8 @@
     },
     {
       "file": "愛媛県武道館",
+      "image": "/images/ehime-budokan-960.webp",
+      "alt": "愛媛県武道館",
       "author": "Carpawa",
       "license": "パブリックドメイン",
       "source": "https://commons.wikimedia.org/wiki/File:EhimeBudokan.jpg",
@@ -652,6 +660,8 @@
     },
     {
       "file": "マドンナスタジアム・パノラマ",
+      "image": "/images/madonna-stadium-panorama-1200.webp",
+      "alt": "マドンナスタジアム・パノラマ",
       "author": "Carpawa",
       "license": "パブリックドメイン",
       "source": "https://commons.wikimedia.org/wiki/File:マドンナスタジアムパノラマ.jpg",
@@ -659,6 +669,8 @@
     },
     {
       "file": "坊っちゃんスタジアム夜景パノラマ",
+      "image": "/images/botchan-stadium-night-1200.webp",
+      "alt": "坊っちゃんスタジアム夜景パノラマ",
       "author": "Carpawa",
       "license": "パブリックドメイン",
       "source": "https://commons.wikimedia.org/wiki/File:坊っちゃんスタジアムパノラマ2010.jpg",

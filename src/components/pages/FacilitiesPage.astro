@@ -4,7 +4,6 @@ import PageHero from '../../components/PageHero.astro';
 import Icon from '../../components/Icon.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import FacilityCard from '../../components/FacilityCard.astro';
-import PhotoCredit from '../../components/PhotoCredit.astro';
 import { getContent } from '../../i18n/content';
 import { useTranslations } from '../../i18n/ui';
 import { localizePath } from '../../i18n/utils';
@@ -38,7 +37,7 @@ const detailLinks: Record<string, { href: string; label: string }> = {
     title={t('facilities.hero.title')}
     lead={t('facilities.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('facilities.hero.eyebrow')}
   />
 
@@ -57,8 +56,8 @@ const detailLinks: Record<string, { href: string; label: string }> = {
       {content.facilities.slice(0, 4).map((facility) => (
         <FacilityCard facility={facility} variant="simple" locale={locale}>
           {detailLinks[facility.id] && (
-            <a class="facility-card__link" href={detailLinks[facility.id].href}>
-              {detailLinks[facility.id].label} <Icon name="arrow" size={18} />
+            <a class="facility-card__link" href={detailLinks[facility.id]?.href}>
+              {detailLinks[facility.id]?.label} <Icon name="arrow" size={18} />
             </a>
           )}
         </FacilityCard>
@@ -128,5 +127,4 @@ const detailLinks: Record<string, { href: string; label: string }> = {
     </div>
   </section>
 
-  <PhotoCredit items={content.credits} heading={t('credits')} locale={locale} />
 </BaseLayout>

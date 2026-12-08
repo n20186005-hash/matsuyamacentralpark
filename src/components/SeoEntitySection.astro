@@ -11,8 +11,8 @@ const { locale = 'ja' } = Astro.props;
 const t = useTranslations(locale);
 const content = getContent(locale);
 const seo = content.seo;
-const landmark1 = seo.nearbyLandmarks[0];
-const landmark2 = seo.nearbyLandmarks[1];
+const landmark1 = seo.nearbyLandmarks[0] ?? '';
+const landmark2 = seo.nearbyLandmarks[1] ?? '';
 const seoVars = {
   name: seo.fullName,
   short: seo.shortName,

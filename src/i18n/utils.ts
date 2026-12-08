@@ -2,7 +2,7 @@ import { defaultLocale, locales, type Locale } from './config';
 
 /** Detect the active locale from a URL's pathname. */
 export function getLocaleFromUrl(url: URL): Locale {
-  const seg = url.pathname.split('/').filter(Boolean)[0];
+  const seg = url.pathname.split('/').filter(Boolean)[0] ?? '';
   return (locales as readonly string[]).includes(seg) ? (seg as Locale) : defaultLocale;
 }
 

@@ -8,7 +8,6 @@ import type { IconName } from '../../data/site';
 import PageHero from '../PageHero.astro';
 import SectionHeading from '../SectionHeading.astro';
 import SourcesSection from '../SourcesSection.astro';
-import PhotoCredit from '../PhotoCredit.astro';
 
 interface Props {
   locale: 'ja' | 'zh-Hant' | 'en';
@@ -43,7 +42,7 @@ const faqs = [
     title={t('parking.hero.title')}
     lead={t('parking.hero.lead')}
     image="/images/hero-1800.webp"
-    alt={content.facilities[0].alt}
+    alt={content.facilities[0]?.alt ?? content.site.name}
     current={t('parking.hero.eyebrow')}
     tone="blue"
   />
@@ -110,7 +109,6 @@ const faqs = [
   </section>
 
   <SourcesSection locale={locale} />
-  <PhotoCredit items={content.credits} heading={t('credits')} locale={locale} />
 </BaseLayout>
 
 <style>

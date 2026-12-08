@@ -4333,3 +4333,18 @@ address {
     grid-template-columns: 1fr;
   }
 }
+
+.mobile-menu__languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 8px;
+}
+.mobile-menu nav .mobile-menu__languages a {
+  padding: 8px;
+  border: 0;
+  font-size: 0.85rem;
+}
+.mobile-menu__languages a[aria-current="page"] {
+  text-decoration: underline;
+}
