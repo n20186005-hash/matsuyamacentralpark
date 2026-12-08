@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "坂の上の雲ミュージアム",
+    "desc": "松山ゆかりの人物と明治をたどる坂の上の雲ミュージアム。展示と交通をご案内します。",
+    "intro": "司馬遼太郎の小説「坂の上の雲」を軸に、秋山好古・真之兄弟と正岡子規、明治という時代を紹介する松山市の博物館です。",
+    "see": "展示を通じて、三人の足跡と近代の松山に触れられます。こども本の森 松山も併設されています。",
+    "access": "JR松山駅または松山市駅から市内電車で大街道へ。大街道電停から徒歩約2分です。一般来館者用の駐車場はありません。",
+    "manager": "松山市の施設で、指定管理者はコンソーシアム明治松山です。お問い合わせ：089-915-2600。",
+    "safety": "館内の撮影や飲食は展示保護のため制限があります。利用案内と現地表示に従ってください。",
+    "visit": "展示を楽しむ",
+    "transport": "アクセス",
+    "map": "博物館の地図",
+    "faqTitle": "よくある質問",
+    "official": "公式アクセス",
+    "city": "公式利用案内",
+    "photo": "坂の上の雲ミュージアム外観（2008年撮影）",
+    "faq": [
+      [
+        "何を紹介する博物館ですか？",
+        "小説「坂の上の雲」の人物と明治の時代を展示しています。"
+      ],
+      [
+        "どの人物に関係しますか？",
+        "秋山好古・真之兄弟と正岡子規の足跡を紹介します。"
+      ],
+      [
+        "最寄りの電停は？",
+        "大街道電停から徒歩約2分です。"
+      ],
+      [
+        "松山城から行けますか？",
+        "松山城ロープウェイ東雲口駅舎から徒歩約8分です。"
+      ],
+      [
+        "車で行けますか？",
+        "一般来館者用の駐車場はありません。公共交通または周辺の有料駐車場をご利用ください。"
+      ],
+      [
+        "開館日や料金は？",
+        "展示替えなどによる休館もあるため、公式利用案内をご確認ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "坂上之雲博物館",
+    "desc": "探索坂上之雲博物館，認識松山人物與明治時代，並了解交通資訊。",
+    "intro": "松山市的博物館以司馬遼太郎小說《坂上之雲》為主軸，介紹秋山好古、真之兄弟、正岡子規與明治時代。",
+    "see": "透過展示認識三人的足跡與近代松山，館內亦設有兒童圖書空間「こども本の森 松山」。",
+    "access": "從 JR 松山站或松山市站搭市內電車至大街道，下車步行約2分鐘。館方未設一般訪客停車場。",
+    "manager": "松山市設施，指定管理者為コンソーシアム明治松山。洽詢電話：089-915-2600。",
+    "safety": "館內攝影與飲食受展品保護規定限制，請遵守官方參觀資訊及現場標示。",
+    "visit": "展覽看點",
+    "transport": "交通方式",
+    "map": "博物館地圖",
+    "faqTitle": "常見問題",
+    "official": "官方交通資訊",
+    "city": "官方參觀資訊",
+    "photo": "坂上之雲博物館外觀（攝於2008年）",
+    "faq": [
+      [
+        "博物館介紹什麼？",
+        "展示以小說《坂上之雲》中的人物和明治時代為主題。"
+      ],
+      [
+        "與哪些人物有關？",
+        "介紹秋山好古、真之兄弟及正岡子規的足跡。"
+      ],
+      [
+        "最近的電車站是哪一站？",
+        "大街道電停步行約2分鐘。"
+      ],
+      [
+        "可以從松山城前往嗎？",
+        "從松山城纜車東雲口站步行約8分鐘。"
+      ],
+      [
+        "可以開車嗎？",
+        "館方未設一般訪客停車場，可搭乘大眾運輸或使用周邊付費停車場。"
+      ],
+      [
+        "如何查詢開館與票價？",
+        "展覽更換期間也可能休館，請查看官方參觀資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Saka no Ue no Kumo Museum",
+    "desc": "Discover the people and Meiji-era Matsuyama behind Saka no Ue no Kumo, with directions to the museum.",
+    "intro": "This Matsuyama municipal museum explores the Meiji era through Ryotaro Shiba’s novel Saka no Ue no Kumo and its figures: brothers Akiyama Yoshifuru and Saneyuki, and Masaoka Shiki.",
+    "see": "Exhibits trace the three men and modern Matsuyama. The building also includes Kodomo Hon no Mori Matsuyama, a children’s library.",
+    "access": "Take a city tram from JR Matsuyama Station or Matsuyama-shi Station to Okaido; the museum is about a two-minute walk from the stop. There is no general visitor parking at the museum.",
+    "manager": "A Matsuyama City facility managed by Consortium Meiji Matsuyama. Enquiries: 089-915-2600.",
+    "safety": "Photography and eating are restricted to protect the displays; follow the official visitor guidance and signs on site.",
+    "visit": "Explore the museum",
+    "transport": "Getting there",
+    "map": "Museum map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Official directions",
+    "city": "Official visitor information",
+    "photo": "Saka no Ue no Kumo Museum exterior, photographed in 2008",
+    "faq": [
+      [
+        "What is the museum about?",
+        "Its exhibits explore the people and Meiji era depicted in the novel Saka no Ue no Kumo."
+      ],
+      [
+        "Which people does it feature?",
+        "The museum introduces the Akiyama brothers Yoshifuru and Saneyuki, and Masaoka Shiki."
+      ],
+      [
+        "What is the nearest tram stop?",
+        "Okaido is about a two-minute walk away."
+      ],
+      [
+        "Can I walk from Matsuyama Castle?",
+        "The museum is about eight minutes on foot from the castle ropeway’s Shinonomeguchi station."
+      ],
+      [
+        "Is there visitor parking?",
+        "There is no general visitor parking at the museum; use public transport or nearby paid parking."
+      ],
+      [
+        "Where can I check opening and admission?",
+        "Consult the official visitor information; closures also occur for exhibition changes."
+      ]
+    ]
+  }
+}[locale];
+const map='https://maps.app.goo.gl/dWHXQSdxeZMGVBhT6';
+const mapEmbed='https://www.openstreetmap.org/export/embed.html?bbox=132.764%2C33.838%2C132.774%2C33.846&layer=mapnik&marker=33.841772%2C132.769208';
+const schema={'@context':'https://schema.org','@type':'Museum',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',streetAddress:'3-20 Ichibancho',addressLocality:'Matsuyama',addressRegion:'Ehime',postalCode:'790-0001',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/saka-no-ue-no-kumo-museum.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/saka-no-ue-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/saka-no-ue-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/saka-no-ue-museum/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<figure><img src="/images/nearby/saka-no-ue-no-kumo-museum.jpg" width="1280" height="960" alt={data.photo} /><figcaption>{data.photo} — <a href="https://commons.wikimedia.org/wiki/File:Saka-no-ue-no-kumo_Museum.jpg">Tamago915 / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+<h2>{data.visit}</h2><p>{data.see}</p><p>{data.manager}</p><p>{data.safety}</p>
+<h2>{data.transport}</h2><p>{data.access}</p><iframe class="nearby-map" src={mapEmbed} title={data.map} loading="lazy"></iframe><p><a href={map}>{data.map} ↗</a></p>
+<h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.sakanouenokumomuseum.jp/guide/access/">{data.official} ↗</a> · <a href="https://www.sakanouenokumomuseum.jp/guide/open/">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.2;margin:1rem 0}.nearby-page h2{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.3;margin:2.5rem 0 0.75rem}.nearby-map{width:100%;height:320px;border:0;border-radius:12px;margin-top:1rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

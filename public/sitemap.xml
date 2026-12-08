@@ -290,4 +290,32 @@
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
+  <!-- Saka no Ue no Kumo Museum -->
+  <url>
+    <loc>https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/zh-Hant/nearby/saka-no-ue-museum/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/en/nearby/saka-no-ue-museum/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/saka-no-ue-museum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/saka-no-ue-museum/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
