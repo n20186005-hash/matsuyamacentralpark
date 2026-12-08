@@ -17,6 +17,7 @@ interface Props {
   locale?: Locale;
   availableLocales?: Locale[];
   exactTitle?: boolean;
+  structuredDataOverride?: Record<string, unknown>;
 }
 
 const {
@@ -27,7 +28,8 @@ const {
   bodyClass = '',
   locale = 'ja',
   availableLocales,
-  exactTitle = false
+  exactTitle = false,
+  structuredDataOverride
 } = Astro.props;
 
 const content = getContent(locale);
@@ -116,7 +118,7 @@ const structuredData = {
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="/site.webmanifest" />
     <title>{pageTitle}</title>
-    <script type="application/ld+json" set:html={JSON.stringify(structuredData)}></script>
+    <script type="application/ld+json" set:html={JSON.stringify(structuredDataOverride ?? structuredData)}></script>
     {analyticsId && (
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`}></script>

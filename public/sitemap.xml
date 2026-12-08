@@ -261,4 +261,33 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+
+  <!-- Ninomaru Historical Garden -->
+  <url>
+    <loc>https://matsuyamacentralpark.com/nearby/ninomaru-garden/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/zh-Hant/nearby/ninomaru-garden/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/en/nearby/ninomaru-garden/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/ninomaru-garden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/ninomaru-garden/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

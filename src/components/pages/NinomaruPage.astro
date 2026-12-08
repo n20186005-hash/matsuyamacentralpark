@@ -1,0 +1,144 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "松山城二之丸史跡庭園",
+    "desc": "藩主邸跡の間取りを庭園として表現した松山城二之丸史跡庭園をご案内します。",
+    "intro": "松山城の山麓にある、藩主邸跡を整備した史跡庭園です。天守とは入口と観覧が分かれています。",
+    "see": "柑橘・草花園と流水園は、かつての御殿の部屋の間取りを表現しています。発掘された大井戸遺構も露出展示されています。",
+    "access": "市内電車の県庁前から徒歩約5分。利用時間と入園料は公式案内をご確認ください。",
+    "manager": "二之丸・堀之内管理事務所：089-921-2000。",
+    "visit": "庭園の見どころ",
+    "transport": "アクセス",
+    "map": "二之丸庭園の地図",
+    "faqTitle": "よくある質問",
+    "official": "公式庭園案内",
+    "city": "松山市の施設案内",
+    "photo": "二之丸史跡庭園の全景",
+    "faq": [
+      [
+        "天守と同じ場所ですか？",
+        "松山城の山麓にありますが、天守とは入口と観覧が分かれています。"
+      ],
+      [
+        "何の跡にありますか？",
+        "かつての藩主邸跡を整備した史跡庭園です。"
+      ],
+      [
+        "庭園では何を見られますか？",
+        "柑橘・草花園、流水園、林泉庭などがあります。"
+      ],
+      [
+        "発掘された遺構はありますか？",
+        "大井戸遺構が露出展示されています。"
+      ],
+      [
+        "電車で行くには？",
+        "市内電車の県庁前電停から徒歩約5分です。"
+      ],
+      [
+        "入園時間と料金は？",
+        "季節により時間が異なるため、公式案内をご確認ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "松山城二之丸史跡庭園",
+    "desc": "探索以藩主宅邸遺址格局設計的松山城二之丸史跡庭園。",
+    "intro": "這座史跡庭園位於松山城山麓，由藩主宅邸遺址整備而成，入口與天守參觀分開。",
+    "see": "柑橘・草花園與流水園以植物、水和草坪呈現昔日御殿房間格局，也可看到發掘後保留展示的大井戶遺構。",
+    "access": "從市內電車縣廳前站步行約5分鐘。開園時間與門票請查看官方資訊。",
+    "manager": "二之丸・堀之內管理事務所：089-921-2000。",
+    "visit": "庭園看點",
+    "transport": "交通方式",
+    "map": "二之丸庭園地圖",
+    "faqTitle": "常見問題",
+    "official": "官方庭園介紹",
+    "city": "松山市設施資訊",
+    "photo": "二之丸史跡庭園全景",
+    "faq": [
+      [
+        "與天守是同一處入口嗎？",
+        "庭園位於松山城山麓，入口和參觀與天守分開。"
+      ],
+      [
+        "庭園原本是什麼地方？",
+        "它整備自昔日藩主宅邸遺址。"
+      ],
+      [
+        "有哪些看點？",
+        "有柑橘・草花園、流水園和林泉庭等。"
+      ],
+      [
+        "有考古遺構嗎？",
+        "發掘的大井戶遺構以露出方式展示。"
+      ],
+      [
+        "如何搭電車前往？",
+        "從縣廳前電停步行約5分鐘。"
+      ],
+      [
+        "如何查詢時間和票價？",
+        "開園時間依季節變動，請查看官方資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Matsuyama Castle Ninomaru Historical Garden",
+    "desc": "Explore the former lord’s residence layout at Ninomaru Historical Garden at the foot of Matsuyama Castle.",
+    "intro": "At the foot of Matsuyama Castle, this historical garden occupies the site of the lord’s former residence. Its entrance and admission are separate from the keep.",
+    "see": "The citrus and flower garden and the flowing-water garden interpret the rooms of the former residence. An excavated large well is displayed in place.",
+    "access": "Walk about five minutes from Kencho-mae tram stop. Check the official guide for hours and admission.",
+    "manager": "Ninomaru and Horinouchi management office: 089-921-2000.",
+    "visit": "Explore the garden",
+    "transport": "Getting there",
+    "map": "Ninomaru garden map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Official garden guide",
+    "city": "Matsuyama City facility information",
+    "photo": "Overview of Ninomaru Historical Garden",
+    "faq": [
+      [
+        "Is the entrance the same as the castle keep?",
+        "No. The garden is at the foot of the castle and has separate entrance and admission."
+      ],
+      [
+        "What was here before the garden?",
+        "The garden occupies the site of the former lord’s residence."
+      ],
+      [
+        "What can I see?",
+        "There are citrus and flower, flowing-water and pond gardens."
+      ],
+      [
+        "Are archaeological remains visible?",
+        "An excavated large well is displayed in place."
+      ],
+      [
+        "How do I get there by tram?",
+        "Kencho-mae stop is about a five-minute walk away."
+      ],
+      [
+        "Where can I check hours and admission?",
+        "Consult the official guide; opening hours vary seasonally."
+      ]
+    ]
+  }
+}[locale];
+const mapEmbed='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.8126012461917!2d132.76438107591594!3d33.84294313611343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354fe59304d69b0f%3A0x8b59141dbef8c72e!2z5p2-5bGx5Z-O5LqM5LmL5Li45Y-y6Leh5bqt5ZyS!5e0!3m2!1sja!2sjp!4v1563952554621!5m2!1sja!2sjp';
+const map=mapEmbed;
+const schema={'@context':'https://schema.org','@type':'Park',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/ninomaru-garden.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/ninomaru-garden/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/ninomaru-garden/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/ninomaru-garden/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<figure><img src="/images/nearby/ninomaru-garden.jpg" width="2581" height="1936" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/ninomaru.html">二之丸史跡庭園（全景） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+<h2>{data.visit}</h2><p>{data.see}</p><p>{data.manager}</p>
+<h2>{data.transport}</h2><p>{data.access}</p><iframe class="nearby-map" src={mapEmbed} title={data.map} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><p><a href={map}>{data.map} ↗</a></p>
+<h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.matsuyamajo.jp/guide/ninomaru.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/ninomaru.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.2;margin:1rem 0}.nearby-page h2{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.3;margin:2.5rem 0 0.75rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-map{width:100%;height:320px;border:0;border-radius:12px;margin-top:1rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>
