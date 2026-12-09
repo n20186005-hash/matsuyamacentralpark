@@ -53,9 +53,9 @@ const data = {
     "title": "坂上之雲博物館",
     "desc": "探索坂上之雲博物館，認識松山人物與明治時代，並了解交通資訊。",
     "intro": "松山市的博物館以司馬遼太郎小說《坂上之雲》為主軸，介紹秋山好古、真之兄弟、正岡子規與明治時代。",
-    "see": "透過展示認識三人的足跡與近代松山，館內亦設有兒童圖書空間「こども本の森 松山」。",
+    "see": "透過展示認識三人的足跡與近代松山，館內亦設有兒童圖書空間「松山兒童書林」。",
     "access": "從 JR 松山站或松山市站搭市內電車至大街道，下車步行約2分鐘。館方未設一般訪客停車場。",
-    "manager": "松山市設施，指定管理者為コンソーシアム明治松山。洽詢電話：089-915-2600。",
+    "manager": "松山市設施，指定管理者為明治松山聯合體。洽詢電話：089-915-2600。",
     "safety": "館內攝影與飲食受展品保護規定限制，請遵守官方參觀資訊及現場標示。",
     "visit": "展覽看點",
     "transport": "交通方式",
@@ -75,7 +75,7 @@ const data = {
       ],
       [
         "最近的電車站是哪一站？",
-        "大街道電停步行約2分鐘。"
+        "大街道電車站步行約2分鐘。"
       ],
       [
         "可以從松山城前往嗎？",
@@ -142,7 +142,7 @@ const schema={'@context':'https://schema.org','@type':'Museum',name:data.title,d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/saka-no-ue-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/saka-no-ue-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/saka-no-ue-museum/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/saka-no-ue-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/saka-no-ue-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/saka-no-ue-museum/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />

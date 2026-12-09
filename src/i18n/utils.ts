@@ -14,6 +14,5 @@ export function stripLocale(pathname: string): string {
 /** Return the pathname rewritten for the given locale (default locale = no prefix). */
 export function localizePath(pathname: string, locale: Locale): string {
   const clean = stripLocale(pathname);
-  if (locale === defaultLocale) return clean === '/' ? '/' : clean;
-  return `/${locale}${clean === '/' ? '' : clean}`;
+  return locale === defaultLocale ? clean : `/${locale}${clean}`;
 }

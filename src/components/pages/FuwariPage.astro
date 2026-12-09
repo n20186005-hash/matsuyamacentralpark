@@ -54,7 +54,7 @@ const data = {
     "intro": "風和里是松山市大浦一處山海環繞的道之驛，可在此休息並尋找在地產品。",
     "see": "館內販售農產、海產和加工品，並有餐廳及輕食區。前方的長濱海岸與展望台景色也是停留的理由。",
     "access": "從JR大浦站步行約10分鐘；開車可使用停車場與廁所。商店及餐廳營業資訊請查看官方公告。",
-    "manager": "指定管理者：風早の郷ふわり協同組合，電話：089-911-7700。",
+    "manager": "指定管理者：風早之鄉風和里合作社，電話：089-911-7700。",
     "visit": "停留看點",
     "transport": "交通方式",
     "map": "風和里地圖",
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/kazahaya-fuwari/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/kazahaya-fuwari/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/kazahaya-fuwari/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/kazahaya-fuwari/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/kazahaya-fuwari/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/kazahaya-fuwari/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -146,7 +146,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/kazahaya-fuwari.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/huwari.html">風早の郷風和里（駅舎） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/kazahaya-fuwari.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/huwari.html">{locale === 'ja' ? '風早の郷風和里（駅舎） / 松山市' : locale === 'zh-Hant' ? '風早之鄉風和里站舍／松山市' : 'Kazahaya no Sato Fuwari building / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />

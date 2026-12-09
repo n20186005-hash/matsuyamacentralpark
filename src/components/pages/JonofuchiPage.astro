@@ -53,7 +53,7 @@ const data = {
     "desc": "探索松山市杖之淵公園的湧泉池、綠地與遊具，並了解交通。",
     "intro": "這座位於松山市南高井町的公園以湧泉與綠地為特色，名稱來自與弘法大師有關的傳說。",
     "see": "可走訪湧泉池、親水廣場、草坪和兒童廣場。由於地方居民的保護行動，這裡的湧泉獲選日本名水百選。",
-    "access": "搭伊予鐵巴士至「杖ノ淵公園前」下車即達。開車可使用園內停車場；時間因季節而異，請查看市府資訊。",
+    "access": "搭伊予鐵巴士至「杖之淵公園前」下車即達。開車可使用園內停車場；時間因季節而異，請查看市府資訊。",
     "manager": "管理及詢問：松山市公園管理課 089-948-6519。",
     "visit": "公園看點",
     "transport": "交通方式",
@@ -81,7 +81,7 @@ const data = {
       ],
       [
         "搭巴士在哪裡下車？",
-        "在伊予鐵巴士「杖ノ淵公園前」下車即達。"
+        "在伊予鐵巴士「杖之淵公園前」下車即達。"
       ],
       [
         "有停車場嗎？",
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'Park',name:data.title,des
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/jonofuchi-park/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/jonofuchi-park/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/jonofuchi-park/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/jonofuchi-park/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/jonofuchi-park/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/jonofuchi-park/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -146,7 +146,7 @@ const schema={'@context':'https://schema.org','@type':'Park',name:data.title,des
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/jonofuchi-park.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/jounohuti.html">杖ノ淵公園（遊具） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/jonofuchi-park.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/jounohuti.html">{locale === 'ja' ? '杖ノ淵公園（遊具） / 松山市' : locale === 'zh-Hant' ? '杖之淵公園遊具／松山市' : 'Jonofuchi Park playground / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />

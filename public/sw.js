@@ -1,5 +1,6 @@
-const CACHE = 'mcp-v1';
-const PRECACHE = ['/', '/favicon.svg', '/site.webmanifest'];
+const CACHE = 'mcp-v2';
+const LOCAL_HOMES = ['/', '/zh-Hant/', '/en/'];
+const PRECACHE = [...LOCAL_HOMES, '/favicon.svg', '/site.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -30,7 +31,12 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match('/')))
+        .catch(async () => {
+          const language = url.pathname.split('/')[1];
+          const localHome = `/${language}/`;
+          const cached = await caches.match(request);
+          return cached || caches.match(LOCAL_HOMES.includes(localHome) ? localHome : '/');
+        })
     );
     return;
   }

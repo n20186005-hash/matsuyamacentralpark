@@ -54,7 +54,7 @@ const data = {
     "intro": "一草庵是自由律俳人種田山頭火晚年居住的草庵，位於御幸山山麓。",
     "see": "山頭火1939年入住，並於1940年在此辭世。可從簡樸的草庵外觀理解詩人晚年的生活。",
     "access": "從伊予鐵市內電車赤十字病院前站步行約7分鐘。外觀可自由觀看；內部開放日與時間依季節而異，請查看市府資訊。",
-    "manager": "管理及詢問：松山市文化・ことば課 089-948-6952。",
+    "manager": "管理及詢問：松山市文化與語言課 089-948-6952。",
     "visit": "認識一草庵",
     "transport": "交通與參觀",
     "map": "一草庵地圖",
@@ -85,7 +85,7 @@ const data = {
       ],
       [
         "搭電車如何前往？",
-        "從赤十字病院前電停步行約7分鐘。"
+        "從赤十字病院前電車站步行約7分鐘。"
       ]
     ]
   },
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/issoan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/issoan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/issoan/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/issoan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/issoan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/issoan/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -146,7 +146,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/issoan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">一草庵 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/issoan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{locale === 'ja' ? '一草庵 / 松山市' : locale === 'zh-Hant' ? '一草庵／松山市' : 'Isso-an / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />

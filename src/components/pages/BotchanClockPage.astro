@@ -49,8 +49,8 @@ const data = {
     ]
   },
   "zh-Hant": {
-    "title": "坊っちゃん機關鐘",
-    "desc": "認識道後溫泉站前會呈現小說人物的坊っちゃん機關鐘。",
+    "title": "坊少爺機關鐘",
+    "desc": "認識道後溫泉站前會呈現小說人物的坊少爺機關鐘。",
     "intro": "機關鐘位於道後溫泉站前的放生園。音樂響起時，夏目漱石小說《少爺》中的人物會出現。",
     "see": "為紀念道後溫泉本館建築100週年，鐘於1994年設置；外觀以本館的振鷺閣為設計主題。",
     "access": "從市內電車道後溫泉站出站即達。表演間隔依日期和特別期間而異，出發前請查看市府觀光資訊。",
@@ -61,7 +61,7 @@ const data = {
     "faqTitle": "常見問題",
     "official": "松山市官方觀光資訊",
     "city": "松山市照片資料",
-    "photo": "坊っちゃん機關鐘",
+    "photo": "坊少爺機關鐘",
     "faq": [
       [
         "在哪裡？",
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/botchan-clock/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/botchan-clock/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/botchan-clock/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/botchan-clock/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/botchan-clock/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/botchan-clock/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -146,7 +146,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/botchan-clock.jpg" width="320" height="480" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/karakuri.html">坊っちゃんカラクリ時計（1） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/botchan-clock.jpg" width="320" height="480" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/karakuri.html">{locale === 'ja' ? '坊っちゃんカラクリ時計（1） / 松山市' : locale === 'zh-Hant' ? '坊少爺機關鐘／松山市' : 'Botchan Mechanical Clock / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />

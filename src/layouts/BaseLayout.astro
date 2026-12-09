@@ -63,7 +63,7 @@ const structuredData = {
   '@id': `${siteUrl}/#attraction`,
   name: content.seo.fullName,
   alternateName: [content.site.name, `${content.seo.fullName} (${content.seo.city})`, content.seo.shortName],
-  description: `Comprehensive visitor guide to ${content.seo.fullName} in ${content.seo.city}, ${content.seo.region}, ${content.seo.country}.`,
+  description: content.site.description,
   url: siteUrl,
   image: [`${siteUrl}/images/og.jpg`],
   isAccessibleForFree: true,
@@ -83,13 +83,9 @@ const structuredData = {
   },
   hasMap: content.seo.mapsUrl,
   sameAs: [content.seo.mapsUrl, content.seo.govTourismUrl],
-  amenityFeature: [
-    { '@type': 'LocationFeatureSpecification', name: '野球場', value: true },
-    { '@type': 'LocationFeatureSpecification', name: 'プール', value: true },
-    { '@type': 'LocationFeatureSpecification', name: '武道館', value: true },
-    { '@type': 'LocationFeatureSpecification', name: 'テニスコート', value: true },
-    { '@type': 'LocationFeatureSpecification', name: '駐車場', value: true }
-  ]
+  amenityFeature: ['amenity.baseball', 'amenity.pool', 'amenity.martialArts', 'amenity.tennis', 'amenity.parking'].map((key) => ({
+    '@type': 'LocationFeatureSpecification', name: t(key), value: true
+  }))
 };
 ---
 <!doctype html>
@@ -136,7 +132,7 @@ const structuredData = {
     <header class="site-header" data-site-header>
       <div class="container site-header__inner">
         <a class="site-header__brand" href={localizePath('/', locale)} aria-label={content.site.name}>
-          <Logo />
+          <Logo {locale} name={content.site.name} />
         </a>
         <nav class="desktop-nav" aria-label={t('nav.main')}>
           {content.navigation.map((item) => (
@@ -159,7 +155,7 @@ const structuredData = {
             {available.length > 1 && (
               <div class="mobile-menu__languages" aria-label={t('lang.toggle')}>
                 {available.map((language) => (
-                  <a href={localizePath(currentPath, language)} hreflang={language} aria-current={language === locale ? 'page' : undefined}>{localeLabels[language]}</a>
+                  <a href={localizePath(currentPath, language)} hreflang={language} lang={language} aria-current={language === locale ? 'page' : undefined}>{localeLabels[language]}</a>
                 ))}
               </div>
             )}
@@ -175,7 +171,7 @@ const structuredData = {
     <footer class="site-footer">
       <div class="container site-footer__grid">
         <div class="site-footer__brand">
-          <a href={localizePath('/', locale)}><Logo /></a>
+          <a href={localizePath('/', locale)}><Logo {locale} name={content.site.name} /></a>
           <p>{content.site.description}</p>
         </div>
         <div>

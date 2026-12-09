@@ -2,7 +2,7 @@
   "matsuyama-castle": {
     "query": "松山城天守 愛媛県松山市丸之内1",
     "route": [
-      "長者ヶ平から本丸へ進み、門を抜けるたびに石垣の角度が変わるのを見てください。本丸の広場から天守と手前の櫓を一緒に収められます。",
+      "長者平から本丸へ進み、門を抜けるたびに石垣の角度が変わるのを見てください。本丸の広場から天守と手前の櫓を一緒に収められます。",
       "由長者平走向本丸，沿途比較各道城門前石垣的角度。到本丸廣場，可將天守與前方的櫓同框。",
       "Walk from Chojagahira to the main enclosure and watch how the stone walls change angle at each gate. In the main courtyard, frame the keep with the nearer turret."
     ]
@@ -216,7 +216,7 @@
     ],
     "manager": [
       "愛媛県の施設で、指定管理者は株式会社ウインです。",
-      "此處為愛媛縣設施，由株式會社ウイン擔任指定管理者。",
+      "此處為愛媛縣設施，由Win 公司擔任指定管理者。",
       "Ehime Prefecture’s designated manager for the villa is Win Co., Ltd."
     ],
     "source": "https://www.pref.ehime.jp/page/7594.html"

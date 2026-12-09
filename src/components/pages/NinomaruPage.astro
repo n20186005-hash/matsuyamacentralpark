@@ -81,7 +81,7 @@ const data = {
       ],
       [
         "如何搭電車前往？",
-        "從縣廳前電停步行約5分鐘。"
+        "從縣廳前電車站步行約5分鐘。"
       ],
       [
         "如何查詢時間和票價？",
@@ -139,7 +139,7 @@ const schema={'@context':'https://schema.org','@type':'Park',name:data.title,des
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/ninomaru-garden/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/ninomaru-garden/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/ninomaru-garden/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/ninomaru-garden/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/ninomaru-garden/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/ninomaru-garden/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -147,7 +147,7 @@ const schema={'@context':'https://schema.org','@type':'Park',name:data.title,des
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/ninomaru-garden.jpg" width="2581" height="1936" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/ninomaru.html">二之丸史跡庭園（全景） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/ninomaru-garden.jpg" width="2581" height="1936" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/ninomaru.html">{locale === 'ja' ? '二之丸史跡庭園（全景） / 松山市' : locale === 'zh-Hant' ? '二之丸史蹟庭園全景／松山市' : 'Ninomaru Historical Garden panorama / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{locale === "ja" ? "基本情報" : locale === "zh-Hant" ? "基本資訊" : "Visitor information"}</h2><p>{locale === "ja" ? "松山市丸之内5番地" : locale === "zh-Hant" ? "松山市丸之內5號" : "5 Marunouchi, Matsuyama"}</p><p><a href={map}>{locale === "ja" ? "Google マップで口コミを見る" : locale === "zh-Hant" ? "在 Google 地圖查看評論" : "View reviews on Google Maps"} ↗</a></p>
 <h2>{data.transport}</h2><p>{data.access}</p><iframe class="nearby-map" src={mapEmbed} title={data.map} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><p><a href={map}>{data.map} ↗</a></p>

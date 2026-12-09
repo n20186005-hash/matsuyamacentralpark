@@ -1,15 +1,21 @@
 ---
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/config';
+
 interface Props {
   compact?: boolean;
+  locale: Locale;
+  name: string;
 }
-const { compact = false } = Astro.props;
+const { compact = false, locale, name } = Astro.props;
+const t = useTranslations(locale);
 ---
-<span class:list={['brand', { 'brand--compact': compact }]}> 
+<span class:list={['brand', { 'brand--compact': compact }]}>
   <span class="brand__mark" aria-hidden="true">
     <img src="/logo-mark.svg" alt="" width="48" height="48" />
   </span>
   <span class="brand__text">
-    <strong>松山中央公園</strong>
-    {!compact && <small>野球とスポーツの公園</small>}
+    <strong>{name}</strong>
+    {!compact && <small>{t('brand.tagline')}</small>}
   </span>
 </span>

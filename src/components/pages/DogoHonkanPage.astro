@@ -54,7 +54,7 @@ const data = {
     "intro": "道後溫泉本館是溫泉街的象徵，也是一座仍可入浴的公共浴場，建築被指定為日本國家重要文化財。",
     "see": "欣賞歷史建築後，可依需求選擇神之湯或靈之湯等入浴方式。保存修復工程於2024年完成。",
     "access": "從伊予鐵道道後溫泉站步行穿過溫泉街前往。館方可能依擁擠狀況發放整理券，出發前請查看官方當日資訊。",
-    "manager": "營運：指定管理者道後溫泉コンソーシアム。本館電話：089-921-5141。",
+    "manager": "營運：指定管理者道後溫泉聯合體。本館電話：089-921-5141。",
     "visit": "體驗本館",
     "transport": "交通與利用",
     "map": "本館地圖",
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/dogo-onsen-honkan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/dogo-onsen-honkan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/dogo-onsen-honkan/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/dogo-onsen-honkan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/dogo-onsen-honkan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/dogo-onsen-honkan/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />

@@ -1,6 +1,7 @@
 ---
 import { locales, localeLabels, type Locale } from '../i18n/config';
 import { localizePath } from '../i18n/utils';
+import { useTranslations } from '../i18n/ui';
 
 interface Props {
   locale: Locale;
@@ -8,11 +9,12 @@ interface Props {
   currentPath: string;
 }
 const { locale, available = locales, currentPath } = Astro.props;
+const t = useTranslations(locale);
 const options = locales.filter((l) => available.includes(l));
 ---
 <div class="lang-switcher">
-  <button type="button" class="lang-switcher__toggle" aria-expanded="false" aria-haspopup="true" aria-label="Language">
-    <span aria-hidden="true">🌐</span><span class="lang-switcher__current">{localeLabels[locale]}</span>
+  <button type="button" class="lang-switcher__toggle" aria-expanded="false" aria-haspopup="true" aria-label={t('lang.toggle')}>
+    <span aria-hidden="true">🌐</span><span class="lang-switcher__current" lang={locale}>{localeLabels[locale]}</span>
   </button>
   <ul class="lang-switcher__menu" role="menu">
     {options.map((l) => (
@@ -21,6 +23,7 @@ const options = locales.filter((l) => available.includes(l));
           role="menuitem"
           href={localizePath(currentPath, l)}
           hreflang={l}
+          lang={l}
           aria-current={l === locale ? 'true' : undefined}
           class:list={['lang-switcher__item', { 'is-active': l === locale }]}
         >{localeLabels[l]}</a>

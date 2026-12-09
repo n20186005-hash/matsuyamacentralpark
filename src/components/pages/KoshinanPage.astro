@@ -81,7 +81,7 @@ const data = {
       ],
       [
         "如何搭電車前往？",
-        "從古町站步行約5分鐘，宮田町電停約4分鐘。"
+        "從古町站步行約5分鐘，宮田町電車站約4分鐘。"
       ],
       [
         "有專用停車場嗎？",
@@ -138,7 +138,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/koshinan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/koshinan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/koshinan/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/koshinan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/koshinan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/koshinan/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
@@ -146,7 +146,7 @@ const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:d
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
     <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
     <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
-    <figure><img src="/images/nearby/koshinan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">庚申庵 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <figure><img src="/images/nearby/koshinan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{locale === 'ja' ? '庚申庵 / 松山市' : locale === 'zh-Hant' ? '庚申庵／松山市' : 'Koshin-an / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />

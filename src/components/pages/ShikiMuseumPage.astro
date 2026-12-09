@@ -54,7 +54,7 @@ const data = {
     "intro": "松山市立博物館透過正岡子規的世界介紹松山的歷史與文學，坐落於道後公園一角。",
     "see": "參觀介紹子規一生的常設展與特別展，了解他與松山文學的關係。",
     "access": "從市內電車道後溫泉站或道後公園前站步行約5分鐘，也可由道後公園內前往。",
-    "manager": "松山市設施，指定管理者為レスパスコーポレーション；電話：089-931-5566。",
+    "manager": "松山市設施，指定管理者為L’Espace 公司；電話：089-931-5566。",
     "visit": "展覽看點",
     "transport": "交通方式",
     "map": "博物館地圖",
@@ -138,15 +138,15 @@ const schema={'@context':'https://schema.org','@type':'Museum',name:data.title,d
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
-<nav aria-label="Language"><a href="/nearby/shiki-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/shiki-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/shiki-museum/" lang="en">English</a></nav>
+<nav aria-label={locale === 'ja' ? '言語' : locale === 'zh-Hant' ? '語言' : 'Language'}><a href="/nearby/shiki-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/shiki-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/shiki-museum/" lang="en">English</a></nav>
 <h1>{data.title}</h1>
     <NearbyVisitGuide {locale} {visit} {map} part="hero" />
     <NearbyVisitGuide {locale} {visit} {map} part="intro" />
     <p>{data.intro}</p>
 <NearbyVisitGuide {locale} {visit} {map} part="tips" />
-    <NearbyGuideSection {locale} heading={data.title} manager={locale === 'ja' ? '松山市立の文学博物館で、指定管理者は株式会社レスパスコーポレーションです。' : locale === 'zh-Hant' ? '這是松山市立文學博物館，指定管理者為株式會社レスパスコーポレーション。' : 'This city literature museum is run by Matsuyama’s designated manager, L’Espace Corporation.'} context={guide.context} source={guide.source} />
-    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={locale === 'ja' ? '松山市立の文学博物館で、指定管理者は株式会社レスパスコーポレーションです。' : locale === 'zh-Hant' ? '這是松山市立文學博物館，指定管理者為株式會社レスパスコーポレーション。' : 'This city literature museum is run by Matsuyama’s designated manager, L’Espace Corporation.'} />
-    <figure><img src="/images/nearby/shiki-museum.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiki.html">子規記念博物館（1） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+    <NearbyGuideSection {locale} heading={data.title} manager={locale === 'ja' ? '松山市立の文学博物館で、指定管理者は株式会社レスパスコーポレーションです。' : locale === 'zh-Hant' ? '這是松山市立文學博物館，指定管理者為 L’Espace 公司。' : 'This city literature museum is run by Matsuyama’s designated manager, L’Espace Corporation.'} context={guide.context} source={guide.source} />
+    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={locale === 'ja' ? '松山市立の文学博物館で、指定管理者は株式会社レスパスコーポレーションです。' : locale === 'zh-Hant' ? '這是松山市立文學博物館，指定管理者為 L’Espace 公司。' : 'This city literature museum is run by Matsuyama’s designated manager, L’Espace Corporation.'} />
+    <figure><img src="/images/nearby/shiki-museum.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiki.html">{locale === 'ja' ? '子規記念博物館（1） / 松山市' : locale === 'zh-Hant' ? '子規紀念博物館／松山市' : 'The Shiki Museum / Matsuyama City'}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
 <p>{data.manager}</p>
