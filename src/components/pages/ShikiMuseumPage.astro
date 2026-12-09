@@ -1,0 +1,149 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "松山市立子規記念博物館",
+    "desc": "正岡子規の生涯と松山の文学に触れる子規記念博物館。展示と道後からのアクセスを紹介します。",
+    "intro": "正岡子規の世界を通じて、松山の歴史と文学を知る市立博物館です。道後公園の一角にあります。",
+    "see": "子規の一生を紹介する常設展示や特別展を楽しめます。子規と松山の文学のつながりをたどりましょう。",
+    "access": "市内電車の道後温泉駅または道後公園前駅から徒歩約5分。道後公園内からもアクセスできます。",
+    "manager": "松山市の施設。指定管理者は株式会社レスパスコーポレーション。問い合わせ：089-931-5566。",
+    "visit": "展示を楽しむ",
+    "transport": "アクセス",
+    "map": "博物館の地図",
+    "faqTitle": "よくある質問",
+    "official": "公式アクセス",
+    "city": "公式利用案内",
+    "photo": "子規記念博物館外観",
+    "faq": [
+      [
+        "何を学べますか？",
+        "正岡子規の生涯と松山の歴史・文学に触れられます。"
+      ],
+      [
+        "展示はありますか？",
+        "常設展示のほか特別展もあります。"
+      ],
+      [
+        "最寄りの電停は？",
+        "道後温泉駅または道後公園前駅から徒歩約5分です。"
+      ],
+      [
+        "道後公園から入れますか？",
+        "はい、公園内からもアクセスできます。"
+      ],
+      [
+        "音声ガイドはありますか？",
+        "日本語、英語、中国語、韓国語、台湾語に対応する音声ガイドがあります。"
+      ],
+      [
+        "開館や料金は？",
+        "季節や年度で変わるため公式利用案内をご覧ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "松山市立子規紀念博物館",
+    "desc": "在子規紀念博物館認識正岡子規與松山文學，並了解道後地區交通。",
+    "intro": "松山市立博物館透過正岡子規的世界介紹松山的歷史與文學，坐落於道後公園一角。",
+    "see": "參觀介紹子規一生的常設展與特別展，了解他與松山文學的關係。",
+    "access": "從市內電車道後溫泉站或道後公園前站步行約5分鐘，也可由道後公園內前往。",
+    "manager": "松山市設施，指定管理者為レスパスコーポレーション；電話：089-931-5566。",
+    "visit": "展覽看點",
+    "transport": "交通方式",
+    "map": "博物館地圖",
+    "faqTitle": "常見問題",
+    "official": "官方交通資訊",
+    "city": "官方參觀資訊",
+    "photo": "子規紀念博物館外觀",
+    "faq": [
+      [
+        "可以了解什麼？",
+        "館內透過正岡子規介紹松山歷史與文學。"
+      ],
+      [
+        "有哪些展覽？",
+        "除了常設展，也有特別展。"
+      ],
+      [
+        "最近的電車站是哪一站？",
+        "道後溫泉站或道後公園前站步行約5分鐘。"
+      ],
+      [
+        "能從道後公園前往嗎？",
+        "可以，也能從公園內到達。"
+      ],
+      [
+        "有語音導覽嗎？",
+        "有日語、英語、中文、韓語及台灣語語音導覽。"
+      ],
+      [
+        "如何查詢時間和票價？",
+        "開館時間與休館日可能依季節及年度變動，請查看官方資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Matsuyama City Shiki Memorial Museum",
+    "desc": "Discover Masaoka Shiki and Matsuyama’s literary history at the Shiki Memorial Museum in Dogo Park.",
+    "intro": "This municipal museum introduces Matsuyama’s history and literature through the life and work of Masaoka Shiki. It stands within Dogo Park.",
+    "see": "Explore the permanent exhibition about Shiki’s life and check the programme of special exhibitions to discover his connection to Matsuyama’s literary culture.",
+    "access": "Walk about five minutes from Dogo Onsen or Dogo Koen-mae tram stop. The museum can also be reached through Dogo Park.",
+    "manager": "A Matsuyama City facility operated by designated manager Lespace Corporation. Enquiries: 089-931-5566.",
+    "visit": "Explore the museum",
+    "transport": "Getting there",
+    "map": "Museum map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Official directions",
+    "city": "Official visitor information",
+    "photo": "Shiki Memorial Museum exterior",
+    "faq": [
+      [
+        "What can I learn here?",
+        "The museum introduces Masaoka Shiki and Matsuyama’s history and literature."
+      ],
+      [
+        "Are there exhibitions?",
+        "There is a permanent exhibition about Shiki’s life as well as special exhibitions."
+      ],
+      [
+        "Which tram stops are nearby?",
+        "Dogo Onsen and Dogo Koen-mae are each about a five-minute walk away."
+      ],
+      [
+        "Can I enter from Dogo Park?",
+        "Yes, the museum can be reached through the park."
+      ],
+      [
+        "Is an audio guide available?",
+        "Audio guides are offered in Japanese, English, Chinese, Korean and Taiwanese."
+      ],
+      [
+        "Where can I check hours and admission?",
+        "Consult the official visitor information, as hours and closures vary by season and year."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('shiki-museum');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'Museum',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/shiki-museum.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/shiki-museum/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/shiki-museum/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/shiki-museum/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={locale === 'ja' ? '松山市立の文学博物館で、指定管理者は株式会社レスパスコーポレーションです。' : locale === 'zh-Hant' ? '這是松山市立文學博物館，指定管理者為株式會社レスパスコーポレーション。' : 'This city literature museum is run by Matsuyama’s designated manager, L’Espace Corporation.'} history={data.see} context={guide.context} source={guide.source} />
+    <figure><img src="/images/nearby/shiki-museum.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiki.html">子規記念博物館（1） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<p>{data.manager}</p>
+    <NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://shiki-museum.com/visit/access.php">{data.official} ↗</a> · <a href="https://shiki-museum.com/visit/traveler.php">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

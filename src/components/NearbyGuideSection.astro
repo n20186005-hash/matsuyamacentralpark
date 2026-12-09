@@ -1,0 +1,31 @@
+---
+import type { Locale } from '../i18n/config';
+
+type Props = { locale: Locale } & (
+  | { heading: string; manager: string; history: string; context?: readonly string[] | undefined; source?: string | undefined; route?: never }
+  | { route: readonly string[]; heading?: never; manager?: never; history?: never; context?: never; source?: never }
+);
+const { locale, heading, manager, history, context, source, route } = Astro.props;
+const index = locale === 'ja' ? 0 : locale === 'zh-Hant' ? 1 : 2;
+const aboutHeading = locale === 'ja' ? `${heading}について` : locale === 'zh-Hant' ? `關於${heading}` : `About ${heading}`;
+const routeHeading = ['歩き方と撮影のヒント', '步行與拍攝建議', 'Walking and photography'][index];
+const sourceLabel = ['管理・利用の案内', '管理與使用資訊', 'Management and visitor information'][index];
+---
+{route ? (
+  <section class="guide-section" aria-labelledby="guide-walk">
+    <h2 id="guide-walk">{routeHeading}</h2>
+    <p>{route[index]}</p>
+  </section>
+) : (
+  <section class="guide-section" aria-labelledby="guide-about">
+    <h2 id="guide-about">{aboutHeading}</h2>
+    <p>{manager}</p>
+    <p>{history}</p>
+    {context && <p>{context[index]}</p>}
+    {source && <p><a href={source}>{sourceLabel} ↗</a></p>}
+  </section>
+)}
+<style>
+  .guide-section { margin-block: 1.65rem; }
+  h2 { margin-block: 0 .55rem; }
+</style>

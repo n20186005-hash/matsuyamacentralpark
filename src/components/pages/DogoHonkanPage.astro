@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "道後温泉本館",
+    "desc": "国の重要文化財で入浴できる道後温泉本館。行き方と利用前の情報をご案内します。",
+    "intro": "道後温泉の象徴である公衆浴場です。国の重要文化財に指定された建物で、現在も入浴できます。",
+    "see": "歴史ある建築を眺めた後は、神の湯や霊の湯などから利用方法を選びましょう。保存修理工事は2024年に完了しました。",
+    "access": "伊予鉄道の道後温泉駅から温泉街を歩いて向かいます。館内の混雑状況により整理券を配布するため、公式サイトで当日の案内をご確認ください。",
+    "manager": "運営：指定管理者 道後温泉コンソーシアム。本館問い合わせ：089-921-5141。",
+    "visit": "本館を楽しむ",
+    "transport": "行き方と利用",
+    "map": "本館の地図",
+    "faqTitle": "よくある質問",
+    "official": "道後温泉本館の公式案内",
+    "city": "松山市の写真情報",
+    "photo": "道後温泉本館の外観（2004年撮影）",
+    "faq": [
+      [
+        "入浴できる建物ですか？",
+        "はい。道後温泉本館は現在も営業する公衆浴場です。"
+      ],
+      [
+        "文化財に指定されていますか？",
+        "国の重要文化財に指定されています。"
+      ],
+      [
+        "保存修理は終わりましたか？",
+        "保存修理工事は2024年12月に完了しました。"
+      ],
+      [
+        "最寄りの電停は？",
+        "道後温泉駅から温泉街を歩いて向かえます。"
+      ],
+      [
+        "混雑時はどうなりますか？",
+        "館内の状況により整理券を配布します。当日の案内は公式サイトでご確認ください。"
+      ],
+      [
+        "宿泊できますか？",
+        "本館に宿泊はできません。宿泊は周辺の宿泊施設をご利用ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "道後溫泉本館",
+    "desc": "在國家重要文化財道後溫泉本館體驗入浴，了解交通和參觀資訊。",
+    "intro": "道後溫泉本館是溫泉街的象徵，也是一座仍可入浴的公共浴場，建築被指定為日本國家重要文化財。",
+    "see": "欣賞歷史建築後，可依需求選擇神之湯或靈之湯等入浴方式。保存修復工程於2024年完成。",
+    "access": "從伊予鐵道道後溫泉站步行穿過溫泉街前往。館方可能依擁擠狀況發放整理券，出發前請查看官方當日資訊。",
+    "manager": "營運：指定管理者道後溫泉コンソーシアム。本館電話：089-921-5141。",
+    "visit": "體驗本館",
+    "transport": "交通與利用",
+    "map": "本館地圖",
+    "faqTitle": "常見問題",
+    "official": "道後溫泉本館官方資訊",
+    "city": "松山市照片資料",
+    "photo": "道後溫泉本館外觀（攝於2004年）",
+    "faq": [
+      [
+        "現在仍可入浴嗎？",
+        "可以，本館仍作為公共浴場營運。"
+      ],
+      [
+        "建築是文化財嗎？",
+        "是，日本國家重要文化財。"
+      ],
+      [
+        "保存修復工程完成了嗎？",
+        "工程於2024年12月完成。"
+      ],
+      [
+        "最近的電車站是哪裡？",
+        "可從道後溫泉站步行穿過溫泉街前往。"
+      ],
+      [
+        "遇到擁擠時怎麼辦？",
+        "館方可能發放整理券，請查看官方當日資訊。"
+      ],
+      [
+        "可以在本館住宿嗎？",
+        "本館不提供住宿，請選擇周邊住宿設施。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Dogo Onsen Honkan",
+    "desc": "Visit Dogo Onsen Honkan, a working public bath in a nationally designated important cultural property.",
+    "intro": "Dogo Onsen Honkan is a public bath and landmark of the Dogo hot-spring district. Its historic building is a nationally designated important cultural property.",
+    "see": "Admire the historic building, then choose among bathing options including Kami no Yu and Tama no Yu. The conservation and repair project was completed in 2024.",
+    "access": "Walk through the hot-spring district from Dogo Onsen tram station. Numbered tickets may be issued when the building is crowded, so check the official site for the day’s guidance.",
+    "manager": "Operated by designated manager Dogo Onsen Consortium. Honkan enquiries: 089-921-5141.",
+    "visit": "Experience the bathhouse",
+    "transport": "Getting there and visiting",
+    "map": "Bathhouse map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Official Dogo Onsen Honkan information",
+    "city": "Matsuyama City photo information",
+    "photo": "Dogo Onsen Honkan exterior, photographed in 2004",
+    "faq": [
+      [
+        "Can I still bathe here?",
+        "Yes. Honkan continues to operate as a public bath."
+      ],
+      [
+        "Is the building protected?",
+        "Yes. It is designated a national important cultural property."
+      ],
+      [
+        "Has the conservation work finished?",
+        "The conservation and repair project was completed in December 2024."
+      ],
+      [
+        "Which tram stop is nearest?",
+        "Walk through the hot-spring district from Dogo Onsen station."
+      ],
+      [
+        "What happens when it is crowded?",
+        "Numbered tickets may be issued; consult the official site for current guidance."
+      ],
+      [
+        "Can I stay overnight?",
+        "No. Honkan does not provide accommodation; use a nearby lodging facility."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('dogo-onsen-honkan');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/dogo-onsen-honkan.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/dogo-onsen-honkan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/dogo-onsen-honkan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/dogo-onsen-honkan/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} context={guide.context} source={guide.source} />
+    <figure><img src="/images/nearby/dogo-onsen-honkan.jpg" width="2048" height="1536" alt={data.photo} /><figcaption>{data.photo} — <a href="https://commons.wikimedia.org/wiki/File:Dogo-onsen_Honkan.jpg">Mnd / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p>{locale === "ja" ? "本館は道後湯之町5番6号です。受付終了時刻は利用コース別に公式案内をご確認ください。" : locale === "zh-Hant" ? "本館位於道後湯之町5番6號。各方案的最後入場時間請查閱官方資訊。" : "The main bathhouse is at 5-6 Dogo Yunomachi. Check the official guide for the last admission time for your bathing option."}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://dogo.jp/onsen/honkan">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/dogoonsenhonkan.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

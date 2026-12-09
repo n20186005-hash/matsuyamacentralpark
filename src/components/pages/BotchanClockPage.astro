@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "坊っちゃんカラクリ時計",
+    "desc": "道後温泉駅前の坊っちゃんカラクリ時計。小説の登場人物が現れる仕掛けと行き方をご案内します。",
+    "intro": "道後温泉駅前の放生園にあるからくり時計です。夏目漱石の小説「坊っちゃん」の登場人物が音楽に合わせて現れます。",
+    "see": "道後温泉本館建設100周年を記念して1994年に設置されました。時計の外観は本館の振鷺閣をモチーフにしています。",
+    "access": "市内電車の道後温泉駅からすぐ。運行間隔は日や特別期によって変わるため、市の観光案内を確認してからお出かけください。",
+    "manager": "問い合わせ：松山市観光・国際交流課 089-948-6556。",
+    "visit": "時計の見どころ",
+    "transport": "アクセス",
+    "map": "時計の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市公式観光案内",
+    "city": "松山市の写真情報",
+    "photo": "坊っちゃんカラクリ時計",
+    "faq": [
+      [
+        "どこにありますか？",
+        "道後温泉駅前の放生園にあります。"
+      ],
+      [
+        "何が現れますか？",
+        "夏目漱石の小説「坊っちゃん」の登場人物が音楽に合わせて現れます。"
+      ],
+      [
+        "いつ作られましたか？",
+        "道後温泉本館建設100周年を記念し1994年に設置されました。"
+      ],
+      [
+        "時計のデザインは？",
+        "道後温泉本館の振鷺閣をモチーフにしています。"
+      ],
+      [
+        "駅から遠いですか？",
+        "市内電車の道後温泉駅からすぐです。"
+      ],
+      [
+        "仕掛けはいつ動きますか？",
+        "日や特別期で間隔が異なります。最新の市の観光案内をご覧ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "坊っちゃん機關鐘",
+    "desc": "認識道後溫泉站前會呈現小說人物的坊っちゃん機關鐘。",
+    "intro": "機關鐘位於道後溫泉站前的放生園。音樂響起時，夏目漱石小說《少爺》中的人物會出現。",
+    "see": "為紀念道後溫泉本館建築100週年，鐘於1994年設置；外觀以本館的振鷺閣為設計主題。",
+    "access": "從市內電車道後溫泉站出站即達。表演間隔依日期和特別期間而異，出發前請查看市府觀光資訊。",
+    "manager": "詢問：松山市觀光・國際交流課 089-948-6556。",
+    "visit": "機關鐘看點",
+    "transport": "交通方式",
+    "map": "機關鐘地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市官方觀光資訊",
+    "city": "松山市照片資料",
+    "photo": "坊っちゃん機關鐘",
+    "faq": [
+      [
+        "在哪裡？",
+        "位於道後溫泉站前的放生園。"
+      ],
+      [
+        "表演會出現什麼？",
+        "夏目漱石小說《少爺》中的人物會伴隨音樂出現。"
+      ],
+      [
+        "何時設置？",
+        "1994年為紀念道後溫泉本館建築100週年而設置。"
+      ],
+      [
+        "外觀設計取材自哪裡？",
+        "以道後溫泉本館的振鷺閣為設計主題。"
+      ],
+      [
+        "離電車站遠嗎？",
+        "就在道後溫泉站前。"
+      ],
+      [
+        "何時會表演？",
+        "間隔依日期和特別期間而異，請查看市府最新觀光資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Botchan Mechanical Clock",
+    "desc": "See the Botchan Mechanical Clock by Dogo Onsen Station, where characters from Natsume Soseki’s novel appear.",
+    "intro": "This mechanical clock stands in Hojoen plaza in front of Dogo Onsen Station. Characters from Natsume Soseki’s novel Botchan emerge to music.",
+    "see": "Installed in 1994 to mark the centenary of Dogo Onsen Honkan, the clock’s design takes inspiration from the bathhouse’s Shinrokaku tower.",
+    "access": "The clock is immediately outside Dogo Onsen tram station. Performance intervals vary on some days and special periods; consult the city’s visitor information before going.",
+    "manager": "Enquiries: Matsuyama City Tourism and International Relations Division, 089-948-6556.",
+    "visit": "About the clock",
+    "transport": "Getting there",
+    "map": "Clock map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama official tourism guide",
+    "city": "Matsuyama City photo information",
+    "photo": "Botchan Mechanical Clock",
+    "faq": [
+      [
+        "Where is the clock?",
+        "It stands in Hojoen plaza in front of Dogo Onsen Station."
+      ],
+      [
+        "What happens during a performance?",
+        "Characters from Natsume Soseki’s novel Botchan emerge to music."
+      ],
+      [
+        "When was it installed?",
+        "It was installed in 1994 for the centenary of Dogo Onsen Honkan."
+      ],
+      [
+        "What inspired its design?",
+        "Its exterior is modelled on the bathhouse’s Shinrokaku tower."
+      ],
+      [
+        "Is it far from the tram?",
+        "No. It is immediately outside Dogo Onsen Station."
+      ],
+      [
+        "When does it perform?",
+        "Intervals vary on some days and special periods; check current city tourism information."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('botchan-clock');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/botchan-clock.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/botchan-clock/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/botchan-clock/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/botchan-clock/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/botchan-clock.jpg" width="320" height="480" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/karakuri.html">坊っちゃんカラクリ時計（1） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://matsuyama-sightseeing.com/spot/14-2/">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/karakuri.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

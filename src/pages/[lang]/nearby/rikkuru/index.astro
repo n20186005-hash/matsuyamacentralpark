@@ -1,0 +1,7 @@
+---
+import RikkuruPage from '../../../../components/pages/RikkuruPage.astro';
+import type { Locale } from '../../../../i18n/config';
+export function getStaticPaths() { return [{ params: { lang: 'zh-Hant' } }, { params: { lang: 'en' } }]; }
+const { lang } = Astro.params;
+---
+<RikkuruPage locale={lang as Locale} />

@@ -1,0 +1,12 @@
+---
+import NearbyVerifiedPage from '../../../components/pages/NearbyVerifiedPage.astro';
+import places from '../../../data/nearby-verified.json';
+
+export function getStaticPaths() {
+  return (['zh-Hant', 'en'] as const).flatMap(locale =>
+    places.map(place => ({ params: { lang: locale, slug: place.slug }, props: { place, locale } }))
+  );
+}
+const { place, locale } = Astro.props;
+---
+<NearbyVerifiedPage locale={locale} place={place} />

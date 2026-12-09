@@ -1,0 +1,538 @@
+[
+  {
+    "slug": "46joruriji",
+    "kind": "temple",
+    "number": 46,
+    "name": [
+      "浄瑠璃寺",
+      "淨瑠璃寺",
+      "Jōruri-ji"
+    ],
+    "address": [
+      "松山市浄瑠璃町282",
+      "松山市浄瑠璃町282",
+      "282 Joruricho, Matsuyama"
+    ],
+    "phone": "089-963-0279",
+    "highlights": [
+      "薬師如来を本尊とし、境内では仏足石とイブキビャクシンが見どころです。",
+      "本尊為藥師如來，境內可留意佛足石和古老的圓柏。",
+      "The principal image is Yakushi Nyorai. Look for the carved Buddha footprints and the old juniper in the grounds."
+    ],
+    "access": [
+      "八坂寺まで徒歩約15分、約1km。",
+      "步行至八坂寺約15分鐘，約1公里。",
+      "Yasaka-ji is roughly one kilometre away, about 15 minutes on foot."
+    ],
+    "source": "https://88shikokuhenro.jp/46joruriji/",
+    "official": "https://88shikokuhenro.jp/46joruriji/",
+    "mapName": "浄瑠璃寺 松山市 浄瑠璃町282",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "47yasakaji",
+    "kind": "temple",
+    "number": 47,
+    "name": [
+      "八坂寺",
+      "八坂寺",
+      "Yasaka-ji"
+    ],
+    "address": [
+      "松山市浄瑠璃町八坂773",
+      "松山市浄瑠璃町八坂773",
+      "773 Yasaka, Joruricho, Matsuyama"
+    ],
+    "phone": "089-963-0271",
+    "highlights": [
+      "山腹の寺で、阿弥陀如来の坐像は源信の作と伝わります。",
+      "寺院位於山坡，阿彌陀如來坐像相傳由源信所作。",
+      "This hillside temple’s seated Amida figure is traditionally attributed to the monk Genshin."
+    ],
+    "access": [
+      "浄瑠璃寺の次の札所で、西林寺へは徒歩で約4.5kmです。",
+      "從淨瑠璃寺可接續到此，往西林寺的步行路程約4.5公里。",
+      "Jōruri-ji precedes this temple and the walking route to Sairin-ji is about 4.5 kilometres."
+    ],
+    "source": "https://88shikokuhenro.jp/47yasakaji/",
+    "official": "https://88shikokuhenro.jp/47yasakaji/",
+    "mapName": "八坂寺 松山市 浄瑠璃町八坂773",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "48sairinji",
+    "kind": "temple",
+    "number": 48,
+    "name": [
+      "西林寺",
+      "西林寺",
+      "Sairin-ji"
+    ],
+    "address": [
+      "松山市高井町1007",
+      "松山市高井町1007",
+      "1007 Takaimachi, Matsuyama"
+    ],
+    "phone": "089-975-0319",
+    "highlights": [
+      "十一面観音を本尊とする寺で、縁起には行基による創建と弘法大師による移転が伝わります。",
+      "寺院以十一面觀音為本尊，寺傳記載行基開創、弘法大師遷至現址。",
+      "The temple enshrines the Eleven-faced Kannon. Its founding is associated with Gyōki and its move to this site with Kūkai."
+    ],
+    "access": [
+      "次の浄土寺へは歩いて約3kmです。",
+      "步行到下一站淨土寺約3公里。",
+      "The walking route to the next temple, Jōdo-ji, is about three kilometres."
+    ],
+    "source": "https://88shikokuhenro.jp/48sairinji/",
+    "official": "https://88shikokuhenro.jp/48sairinji/",
+    "mapName": "西林寺 松山市 高井町1007",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "49jodoji",
+    "kind": "temple",
+    "number": 49,
+    "name": [
+      "浄土寺",
+      "淨土寺",
+      "Jōdo-ji"
+    ],
+    "address": [
+      "松山市鷹子町1198",
+      "松山市鷹子町1198",
+      "1198 Takanokomachi, Matsuyama"
+    ],
+    "phone": "089-975-1730",
+    "highlights": [
+      "釈迦如来を本尊とする寺です。空也上人像や本堂に残る書き付けの来歴を霊場会が紹介しています。",
+      "本尊為釋迦如來。靈場會介紹空也上人像及本堂留下的歷史題記。",
+      "This temple is devoted to Shakyamuni. The pilgrimage association describes its figure of the monk Kūya and historic inscriptions in the main hall."
+    ],
+    "access": [
+      "繁多寺までの徒歩ルートは約1.5kmです。車の場合は有料駐車場があります。",
+      "步行至繁多寺約1.5公里。自駕可使用付費停車場。",
+      "The walking route to Hanta-ji is about 1.5 kilometres. A paid car park is available."
+    ],
+    "source": "https://88shikokuhenro.jp/49jodoji/",
+    "official": "https://88shikokuhenro.jp/49jodoji/",
+    "mapName": "浄土寺 松山市 鷹子町1198",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "50hantaji",
+    "kind": "temple",
+    "number": 50,
+    "name": [
+      "繁多寺",
+      "繁多寺",
+      "Hanta-ji"
+    ],
+    "address": [
+      "松山市畑寺町32",
+      "松山市畑寺町32",
+      "32 Hataderamachi, Matsuyama"
+    ],
+    "phone": "089-975-0910",
+    "highlights": [
+      "薬師如来を本尊とします。山門前の石柱の裏には遍路への接待を記念する刻字が残ります。",
+      "本尊為藥師如來。山門前石柱背面的刻字記念了對遍路旅人的接待。",
+      "The principal image is Yakushi Nyorai. An inscription behind the pillar at the gate commemorates hospitality offered to pilgrims."
+    ],
+    "access": [
+      "石手寺までは徒歩ルートで約2.5kmです。",
+      "步行至石手寺的路程約2.5公里。",
+      "The walking route to Ishite-ji is about 2.5 kilometres."
+    ],
+    "source": "https://88shikokuhenro.jp/50hantaji/",
+    "official": "https://88shikokuhenro.jp/50hantaji/",
+    "mapName": "繁多寺 松山市 畑寺町32",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "51ishiteji",
+    "kind": "temple",
+    "number": 51,
+    "name": [
+      "石手寺",
+      "石手寺",
+      "Ishite-ji"
+    ],
+    "address": [
+      "松山市石手2丁目9番21号",
+      "松山市石手2丁目9番21号",
+      "2-9-21 Ishite, Matsuyama"
+    ],
+    "phone": "089-977-0870",
+    "highlights": [
+      "仁王門をくぐると諸堂が並びます。本尊は薬師如来で、門前には経文の刻まれた「洗い石」があります。",
+      "通過仁王門可見多座堂宇，本尊為藥師如來。門前可留意刻有經文的「洗石」。",
+      "Beyond the Niō gate are several temple halls. The principal image is Yakushi Nyorai and a stone by the entrance bears a sutra inscription."
+    ],
+    "access": [
+      "次の太山寺は市内の別地区にあります。徒歩の巡礼ルートは約10.5kmです。",
+      "下一站太山寺位於市內另一區，步行巡禮約10.5公里。",
+      "The next temple, Taisan-ji, is in another part of the city. The walking pilgrimage route is about 10.5 kilometres."
+    ],
+    "source": "https://88shikokuhenro.jp/51ishiteji/",
+    "official": "https://88shikokuhenro.jp/51ishiteji/",
+    "mapName": "石手寺 松山市 石手2丁目9番21号",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "52taisanji",
+    "kind": "temple",
+    "number": 52,
+    "name": [
+      "太山寺",
+      "太山寺",
+      "Taisan-ji"
+    ],
+    "address": [
+      "松山市太山寺町1730",
+      "松山市太山寺町1730",
+      "1730 Taisanjicho, Matsuyama"
+    ],
+    "phone": "089-978-0329",
+    "highlights": [
+      "本堂と仁王門に加え、聖徳太子像を祀る太子堂が見どころです。",
+      "除了本堂和仁王門，也可留意供奉聖德太子像的太子堂。",
+      "Look for the main hall, the Niō gate and the hall dedicated to Prince Shōtoku."
+    ],
+    "access": [
+      "圓明寺まで徒歩約35分、約2km。駐車場は霊場会の案内に掲載されています。",
+      "步行至圓明寺約35分鐘，約2公里。停車資訊請參考靈場會資料。",
+      "Enmyō-ji is about two kilometres away and takes around 35 minutes on foot. The association lists on-site parking."
+    ],
+    "source": "https://88shikokuhenro.jp/52taisanji/",
+    "official": "https://88shikokuhenro.jp/52taisanji/",
+    "mapName": "太山寺 松山市 太山寺町1730",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "53enmyoji",
+    "kind": "temple",
+    "number": 53,
+    "name": [
+      "圓明寺",
+      "圓明寺",
+      "Enmyō-ji"
+    ],
+    "address": [
+      "松山市和気町1-182",
+      "松山市和気町1-182",
+      "1-182 Wakemachi, Matsuyama"
+    ],
+    "phone": "089-978-1129",
+    "highlights": [
+      "観音堂のほか、キリシタン石塔や龍の彫刻に注目してください。",
+      "除了觀音堂，境內也可留意基督徒石塔與龍形雕刻。",
+      "Alongside the Kannon Hall, look for the Christian stone monument and the dragon carving."
+    ],
+    "access": [
+      "次の札所は今治市の延命寺です。松山市和気町の圓明寺と区別してください。",
+      "下一站是今治市的延命寺，與松山市和氣町的圓明寺為不同地點。",
+      "The next stop is Enmei-ji in Imabari, a separate temple from Enmyō-ji in Matsuyama’s Wake district."
+    ],
+    "source": "https://88shikokuhenro.jp/53enmyoji/",
+    "official": "https://88shikokuhenro.jp/53enmyoji/",
+    "mapName": "圓明寺 松山市 和気町1-182",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "slug": "bansuiso",
+    "kind": "visit",
+    "schema": "LandmarksOrHistoricalBuildings",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "萬翠荘",
+      "萬翠莊",
+      "Bansuisō"
+    ],
+    "address": [
+      "松山市一番町3-3-7",
+      "松山市一番町3-3-7",
+      "3-3-7 Ichibancho, Matsuyama"
+    ],
+    "access": [
+      "大街道電停から徒歩約5分。坂の上の雲ミュージアムとは別の入口です。",
+      "從大街道電停步行約5分鐘。入口與坂上之雲博物館分開。",
+      "About five minutes on foot from Okaido tram stop. Use the mansion entrance rather than the neighbouring museum entrance."
+    ],
+    "highlights": [
+      "1922年に久松定謨の別邸として建てられた洋館です。フランス・ルネサンス様式の屋根と正面玄関に注目してください。",
+      "這座洋館於1922年建為久松定謨的別邸，可留意法國文藝復興式的屋頂與正門。",
+      "This 1922 house was built as a secondary residence for Hisamatsu Sadakoto. Look for the French Renaissance roofline and entrance."
+    ],
+    "planning": [
+      "洋館の見学。展示会がある日は公開範囲を公式案内で確認してください。",
+      "參觀洋館。遇有展覽時，請看館方公告確認開放區域。",
+      "Visit the historic mansion and check the house’s current arrangements when an exhibition is on."
+    ],
+    "official": "https://bansuisou.org/information/",
+    "mapName": "萬翠荘 松山市 松山市一番町3-3-7",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/6-2/"
+  },
+  {
+    "slug": "ehime-art-museum",
+    "kind": "visit",
+    "schema": "Museum",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "愛媛県美術館",
+      "愛媛縣美術館",
+      "The Museum of Art, Ehime"
+    ],
+    "address": [
+      "松山市堀之内",
+      "松山市堀之內",
+      "Horinouchi, Matsuyama"
+    ],
+    "access": [
+      "南堀端電停から徒歩約3分。堀之内の美術館入口へ向かいます。",
+      "從南堀端電停步行約3分鐘，前往堀之內的美術館入口。",
+      "About three minutes on foot from Minami-horibata tram stop. Head to the museum entrance in Horinouchi."
+    ],
+    "highlights": [
+      "県立の美術館で、コレクション展と企画展を鑑賞できます。写真は館内の窓に沿った通路です。",
+      "這座縣立美術館有館藏展與企劃展。照片是館內沿窗的走廊。",
+      "The prefectural museum presents collection displays and temporary exhibitions. The photo shows its window-lined interior passage."
+    ],
+    "planning": [
+      "企画展とコレクション展の会期・観覧料をそれぞれ確認してください。",
+      "請分別查看企劃展與館藏展的展期、票價。",
+      "Check the dates and admission for the collection and temporary exhibitions separately."
+    ],
+    "official": "https://www.ehime-art.jp/",
+    "mapName": "愛媛県美術館 松山市 松山市堀之内",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/7-2/"
+  },
+  {
+    "slug": "dogo-park",
+    "kind": "visit",
+    "schema": "Park",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "道後公園（湯築城跡）",
+      "道後公園（湯築城遺址）",
+      "Dogo Park (Yuzuki Castle Ruins)"
+    ],
+    "address": [
+      "松山市道後公園",
+      "松山市道後公園",
+      "Dogo Koen, Matsuyama"
+    ],
+    "access": [
+      "道後公園前電停から公園入口へ。子規記念博物館の入館とは別に公園を散策できます。",
+      "從道後公園前電停前往公園入口。散步與子規紀念博物館的入館分開。",
+      "Use the park entrance by Dogo Koen-mae tram stop. A park walk is separate from admission to the Shiki Museum."
+    ],
+    "highlights": [
+      "湯築城跡を整備した公園です。堀と土塁を眺めると、中世の城の輪郭をたどれます。",
+      "公園建於湯築城遺址，沿著護城河和土壘可以辨認中世城郭的輪廓。",
+      "The park preserves the site of Yuzuki Castle. Its moats and earthen ramparts trace the outline of a medieval fortified site."
+    ],
+    "planning": [
+      "堀沿いと史跡を歩けます。資料館へ入る場合は開館案内をご確認ください。",
+      "可沿護城河和史跡散步。若要參觀資料館，先查開館資訊。",
+      "Walk by the moats and historic remains. Check the opening schedule separately if you want to enter the museum."
+    ],
+    "official": "https://matsuyama-sightseeing.com/spot/18-2/",
+    "mapName": "道後公園（湯築城跡） 松山市 松山市道後公園",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/18-2/"
+  },
+  {
+    "slug": "isaniwa-shrine",
+    "kind": "visit",
+    "schema": "TouristAttraction",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "伊佐爾波神社",
+      "伊佐爾波神社",
+      "Isaniwa Shrine"
+    ],
+    "address": [
+      "松山市桜谷町173",
+      "松山市櫻谷町173",
+      "173 Sakuradanicho, Matsuyama"
+    ],
+    "access": [
+      "道後温泉電停から徒歩約5分。社殿へ続く正面の石段では足元にご注意ください。",
+      "從道後溫泉電停步行約5分鐘。通往社殿的正面石階請留意腳下。",
+      "About five minutes from Dogo Onsen tram stop. Take care on the main stone staircase up to the shrine."
+    ],
+    "highlights": [
+      "朱色の楼門と、二棟を連ねる八幡造の社殿が見どころです。参拝する方の通行を妨げない場所から眺めてください。",
+      "朱紅色樓門與由兩棟相連形成的八幡造社殿是看點。請在不妨礙參拜的位置欣賞。",
+      "Look for the vermilion gate and the paired halls of the Hachiman architectural style. Keep the worshippers’ route clear."
+    ],
+    "planning": [
+      "御朱印の受付は社務所の案内をご確認ください。",
+      "御朱印受理時段請看社務所公告。",
+      "Check the shrine office’s guidance if you want a goshuin seal."
+    ],
+    "official": "https://isaniwa.official.jp/",
+    "mapName": "伊佐爾波神社 松山市 松山市桜谷町173",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/55-2/"
+  },
+  {
+    "slug": "akiyama-birthplace",
+    "kind": "visit",
+    "schema": "Museum",
+    "width": 1280,
+    "height": 646,
+    "name": [
+      "秋山兄弟生誕地",
+      "秋山兄弟出生地",
+      "Akiyama Brothers’ Birthplace"
+    ],
+    "address": [
+      "松山市歩行町2-3-6",
+      "松山市步行町2-3-6",
+      "2-3-6 Kachimachi, Matsuyama"
+    ],
+    "access": [
+      "大街道電停から徒歩約3分。歩行町の生誕地を目的地にしてください。",
+      "從大街道電停步行約3分鐘，目的地選步行町的出生地。",
+      "About three minutes from Okaido tram stop. Set your destination to the birthplace on Kachimachi."
+    ],
+    "highlights": [
+      "秋山好古と真之が生まれた場所にある復元住宅です。坂の上の雲ミュージアムと組み合わせると、兄弟と松山の関係をたどれます。",
+      "此處是秋山好古與真之出生地的復原住宅。可搭配坂上之雲博物館，了解兄弟與松山的關係。",
+      "The reconstructed house marks the birthplace of Yoshifuru and Saneyuki Akiyama. Pair it with the separate Saka no Ue no Kumo Museum for more historical context."
+    ],
+    "planning": [
+      "復元住宅の公開日と入場案内は施設の公式情報をご確認ください。",
+      "復原住宅的開放日期與入場資訊請查看館方公告。",
+      "Check the site’s visitor information for opening days and access to the reconstructed house."
+    ],
+    "official": "https://akiyama-kyodai.gr.jp/access",
+    "mapName": "秋山兄弟生誕地 松山市 松山市歩行町2-3-6",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/111-2/"
+  },
+  {
+    "slug": "itami-museum",
+    "kind": "visit",
+    "schema": "Museum",
+    "width": 4368,
+    "height": 2462,
+    "name": [
+      "伊丹十三記念館",
+      "伊丹十三紀念館",
+      "Jūzō Itami Museum"
+    ],
+    "address": [
+      "松山市東石井1-6-10",
+      "松山市東石井1-6-10",
+      "1-6-10 Higashiishii, Matsuyama"
+    ],
+    "access": [
+      "伊予鉄バスの天山橋停留所から徒歩約3分。",
+      "從伊予鐵巴士天山橋站步行約3分鐘。",
+      "Walk about three minutes from the Iyotetsu bus stop at Amayamabashi."
+    ],
+    "highlights": [
+      "映画監督や俳優、随筆家としての伊丹十三を、原稿・映像・愛用品からたどれます。中村好文が設計した中庭も見どころです。",
+      "從手稿、影像與日常用品認識身兼導演、演員與散文家的伊丹十三，也可留意中村好文設計的中庭。",
+      "Manuscripts, film and personal objects trace Itami’s work as a director, actor and essayist. Yoshifumi Nakamura designed the museum around a courtyard."
+    ],
+    "planning": [
+      "企画展の内容と当日の入館案内は記念館の公式ページにあります。",
+      "館方官網提供企劃展內容與當日入館資訊。",
+      "The museum’s website lists current exhibitions and admission information."
+    ],
+    "official": "https://itami-kinenkan.jp/guidance/index.html",
+    "mapName": "伊丹十三記念館 松山市 松山市東石井1-6-10",
+    "phone": "",
+    "source": "https://matsuyama-sightseeing.com/spot/120-2/"
+  },
+  {
+    "slug": "hojo-kashima",
+    "kind": "visit",
+    "schema": "TouristAttraction",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "北条鹿島",
+      "北條鹿島",
+      "Hōjō Kashima"
+    ],
+    "address": [
+      "松山市北条辻1605（渡船待合所）",
+      "松山市北條辻1605（渡船候船處）",
+      "1605 Hojotsuji, Matsuyama (ferry waiting room)"
+    ],
+    "access": [
+      "伊予北条駅から鹿島公園渡船待合所まで徒歩約10分。島までは渡船で約3分です。",
+      "從伊予北條站步行約10分鐘至鹿島公園候船處，再搭渡船約3分鐘登島。",
+      "Walk about ten minutes from Iyo-Hojo Station to the ferry waiting room. The crossing takes about three minutes."
+    ],
+    "highlights": [
+      "北条の沖に浮かぶ小島です。島へ渡る便と、海上から眺める周遊船は別に案内されています。",
+      "這座小島位於北條外海。登島渡船與海上環島船有不同的乘船資訊。",
+      "This small island lies off Hōjō. The landing ferry and the sightseeing cruise are listed as separate services."
+    ],
+    "planning": [
+      "出発前に渡船の運航と帰りの最終便をご確認ください。",
+      "出發前請確認渡船是否營運與最後一班回程。",
+      "Check ferry operations and the last return departure before you travel."
+    ],
+    "official": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/kashima/tosen.html",
+    "mapName": "鹿島公園渡船待合所 松山市 松山市北条辻1605（渡船待合所）",
+    "phone": "089-992-1375",
+    "source": "https://matsuyama-sightseeing.com/spot/27-2/"
+  },
+  {
+    "slug": "shikido",
+    "kind": "visit",
+    "schema": "Museum",
+    "width": 1260,
+    "height": 710,
+    "name": [
+      "子規堂",
+      "子規堂",
+      "Shiki-dō"
+    ],
+    "address": [
+      "松山市末広町16-3",
+      "松山市末廣町16-3",
+      "16-3 Suehiromachi, Matsuyama"
+    ],
+    "access": [
+      "松山市駅から徒歩約5分。末広町の正宗寺境内にあります。",
+      "從松山市站步行約5分鐘，位於末廣町正宗寺境內。",
+      "About five minutes on foot from Matsuyama-shi Station, in the grounds of Shōshū-ji in Suehiromachi."
+    ],
+    "highlights": [
+      "正岡子規が暮らした家を再現した小さな資料館です。道後の子規記念博物館とは異なる場所にあります。",
+      "這座小型資料館重現正岡子規住過的房屋，與道後的子規紀念博物館是不同地點。",
+      "This small museum recreates a home where Masaoka Shiki lived. The Shiki Museum in Dogo is a separate venue."
+    ],
+    "planning": [
+      "見学と最終入館の時間は子規堂の案内をご確認ください。",
+      "參觀與最後入館時間請查子規堂的官方資訊。",
+      "Check Shiki-dō’s visitor information for opening and last admission."
+    ],
+    "official": "https://shikido.ehime.jp/",
+    "mapName": "正宗寺 松山市 松山市末広町16-3",
+    "phone": "089-945-0400",
+    "source": "https://matsuyama-sightseeing.com/spot/110-2/"
+  }
+]

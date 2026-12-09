@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "一草庵",
+    "desc": "自由律俳人・種田山頭火の終焉の地、一草庵の見学とアクセスをご案内します。",
+    "intro": "一草庵は自由律俳人・種田山頭火が晩年を過ごした庵です。御幸山のふもとにあります。",
+    "see": "山頭火は1939年にこの庵に住み、1940年に亡くなりました。簡素な庵の外観を眺め、作品と生涯に思いを寄せられます。",
+    "access": "伊予鉄市内電車の赤十字病院前電停から徒歩約7分。外観は自由に見学でき、内部公開は曜日・季節で異なります。市の案内をご確認ください。",
+    "manager": "管理・問い合わせ：松山市文化・ことば課 089-948-6952。",
+    "visit": "一草庵について",
+    "transport": "アクセスと見学",
+    "map": "一草庵の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の一草庵案内",
+    "city": "松山市の写真情報",
+    "photo": "一草庵の外観",
+    "faq": [
+      [
+        "誰にゆかりのある場所ですか？",
+        "自由律俳人・種田山頭火が晩年を過ごした場所です。"
+      ],
+      [
+        "いつ住んでいましたか？",
+        "1939年12月に庵に住み始め、1940年10月に亡くなりました。"
+      ],
+      [
+        "どこにありますか？",
+        "松山市御幸1丁目、御幸山のふもとにあります。"
+      ],
+      [
+        "外から見学できますか？",
+        "外観は自由に見学でき、ガラス戸越しに内部が見えます。"
+      ],
+      [
+        "内部に入れますか？",
+        "内部公開の曜日と時間は季節によって異なるため、市の案内をご覧ください。"
+      ],
+      [
+        "電車で行くには？",
+        "赤十字病院前電停から徒歩約7分です。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "一草庵",
+    "desc": "探訪自由律俳人種田山頭火晚年居所一草庵，了解參觀與交通。",
+    "intro": "一草庵是自由律俳人種田山頭火晚年居住的草庵，位於御幸山山麓。",
+    "see": "山頭火1939年入住，並於1940年在此辭世。可從簡樸的草庵外觀理解詩人晚年的生活。",
+    "access": "從伊予鐵市內電車赤十字病院前站步行約7分鐘。外觀可自由觀看；內部開放日與時間依季節而異，請查看市府資訊。",
+    "manager": "管理及詢問：松山市文化・ことば課 089-948-6952。",
+    "visit": "認識一草庵",
+    "transport": "交通與參觀",
+    "map": "一草庵地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市一草庵資訊",
+    "city": "松山市照片資料",
+    "photo": "一草庵外觀",
+    "faq": [
+      [
+        "與誰有關？",
+        "自由律俳人種田山頭火曾在此度過晚年。"
+      ],
+      [
+        "他何時居住於此？",
+        "1939年12月入住，1940年10月辭世。"
+      ],
+      [
+        "在哪裡？",
+        "位於松山市御幸一丁目，御幸山山麓。"
+      ],
+      [
+        "可以從外面觀看嗎？",
+        "可以自由觀看外觀，也可透過玻璃門看見內部。"
+      ],
+      [
+        "可以進入室內嗎？",
+        "內部開放日與時間依季節而異，請查看市府資訊。"
+      ],
+      [
+        "搭電車如何前往？",
+        "從赤十字病院前電停步行約7分鐘。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Isso-an",
+    "desc": "Visit Isso-an, the final residence of free-verse haiku poet Taneda Santoka, and find practical access information.",
+    "intro": "Isso-an is the small hermitage where free-verse haiku poet Taneda Santoka spent his final months, at the foot of Mount Miyuki.",
+    "see": "Santoka moved into the hermitage in December 1939 and died in October 1940. The modest building offers a place to consider his life and writing.",
+    "access": "Walk about seven minutes from Sekijuji-byoin-mae tram stop. The exterior can be viewed freely; interior opening days and hours vary seasonally, so consult the city’s guide.",
+    "manager": "Managed by Matsuyama City Culture and Words Division; enquiries: 089-948-6952.",
+    "visit": "About Isso-an",
+    "transport": "Getting there and visiting",
+    "map": "Isso-an map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City Isso-an guide",
+    "city": "Matsuyama City photo information",
+    "photo": "Exterior of Isso-an",
+    "faq": [
+      [
+        "Who is associated with Isso-an?",
+        "Free-verse haiku poet Taneda Santoka spent his final months here."
+      ],
+      [
+        "When did he live here?",
+        "He moved in during December 1939 and died in October 1940."
+      ],
+      [
+        "Where is it?",
+        "It is in Miyuki 1-chome, Matsuyama, at the foot of Mount Miyuki."
+      ],
+      [
+        "Can I see it from outside?",
+        "Yes. The exterior is freely viewable and the interior can be seen through the glass doors."
+      ],
+      [
+        "Can I enter the building?",
+        "Interior opening days and hours vary by season; check the city’s guide."
+      ],
+      [
+        "How do I get there by tram?",
+        "It is about a seven-minute walk from Sekijuji-byoin-mae stop."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('issoan');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/issoan.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/issoan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/issoan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/issoan/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/issoan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">一草庵 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/bunka/issouan.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "ロシア兵墓地",
+    "desc": "日露戦争期に松山で亡くなった捕虜が眠るロシア兵墓地の歴史とアクセスをご案内します。",
+    "intro": "松山市御幸にある墓地で、日露戦争期に松山で亡くなった捕虜が埋葬されています。静かに敬意を持って訪れましょう。",
+    "see": "松山市によると、1904年に松山に捕虜収容所が設けられ、異国で生涯を終えた捕虜97名がここに埋葬されています。出身地は当時のロシア帝国の各地に及びます。",
+    "access": "市内電車の木屋町電停から徒歩約15分。所在地は松山市御幸1丁目531番地2です。墓所の静けさを守り、墓碑や供え物に触れないようにしましょう。",
+    "manager": "問い合わせ：松山市公園管理課 089-948-6094。",
+    "visit": "墓地の歴史",
+    "transport": "アクセスと訪問時のお願い",
+    "map": "墓地の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の歴史案内",
+    "city": "松山市の写真情報",
+    "photo": "ロシア兵墓地",
+    "faq": [
+      [
+        "どこにありますか？",
+        "松山市御幸1丁目531番地2にあります。"
+      ],
+      [
+        "誰が埋葬されていますか？",
+        "日露戦争期に松山で亡くなった捕虜97名が埋葬されています。"
+      ],
+      [
+        "捕虜はいつ松山に収容されましたか？",
+        "市によると日露戦争が始まった1904年に収容所が設けられました。"
+      ],
+      [
+        "出身地はロシアだけですか？",
+        "当時のロシア帝国の各地に及び、現在の複数の国にまたがります。"
+      ],
+      [
+        "電車で行くには？",
+        "木屋町電停から徒歩約15分です。"
+      ],
+      [
+        "訪問時に気をつけることは？",
+        "墓所であることを尊重し、静かに見学してください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "俄羅斯兵墓地",
+    "desc": "認識安葬日俄戰爭期間在松山去世俘虜的俄羅斯兵墓地及交通。",
+    "intro": "墓地位於松山市御幸，安葬日俄戰爭期間在松山去世的俘虜。參訪時請保持安靜與尊重。",
+    "see": "依松山市資料，1904年松山設置俘虜收容所，此處安葬97名在異鄉去世的俘虜；他們來自當時俄羅斯帝國的不同地區。",
+    "access": "從市內電車木屋町站步行約15分鐘，地址為松山市御幸1丁目531番地2。請尊重墓所，不觸碰墓碑或供品。",
+    "manager": "詢問：松山市公園管理課 089-948-6094。",
+    "visit": "墓地歷史",
+    "transport": "交通與參訪提醒",
+    "map": "墓地地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市歷史資訊",
+    "city": "松山市照片資料",
+    "photo": "俄羅斯兵墓地",
+    "faq": [
+      [
+        "墓地在哪裡？",
+        "位於松山市御幸1丁目531番地2。"
+      ],
+      [
+        "安葬了哪些人？",
+        "安葬日俄戰爭期間在松山去世的97名俘虜。"
+      ],
+      [
+        "何時開始收容俘虜？",
+        "市府資料指出，1904年松山設立了收容所。"
+      ],
+      [
+        "他們只來自現今俄羅斯嗎？",
+        "不是，出身地遍及當時俄羅斯帝國，如今屬於多個國家。"
+      ],
+      [
+        "如何搭電車前往？",
+        "從木屋町電停步行約15分鐘。"
+      ],
+      [
+        "參訪要注意什麼？",
+        "請尊重墓所並安靜參觀。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Russian Soldiers’ Cemetery",
+    "desc": "Learn about the Russian Soldiers’ Cemetery in Matsuyama and the prisoners who died there during the Russo-Japanese War.",
+    "intro": "This cemetery in Miyuki, Matsuyama, holds prisoners who died in the city during the Russo-Japanese War. Visit quietly and respectfully.",
+    "see": "Matsuyama City records that a prisoner-of-war camp was established in 1904 and that 97 prisoners who died far from home are buried here. They came from different parts of the former Russian Empire.",
+    "access": "Walk about 15 minutes from Kiyamachi tram stop. The address is 1-531-2 Miyuki, Matsuyama. Respect the graves and leave memorials and offerings undisturbed.",
+    "manager": "Enquiries: Matsuyama City Parks Division, 089-948-6094.",
+    "visit": "History of the cemetery",
+    "transport": "Getting there and visiting respectfully",
+    "map": "Cemetery map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City historical information",
+    "city": "Matsuyama City photo information",
+    "photo": "Russian Soldiers’ Cemetery",
+    "faq": [
+      [
+        "Where is the cemetery?",
+        "It is at 1-531-2 Miyuki, Matsuyama."
+      ],
+      [
+        "Who is buried here?",
+        "It holds 97 prisoners who died in Matsuyama during the Russo-Japanese War."
+      ],
+      [
+        "When were prisoners held in Matsuyama?",
+        "The city states that a prisoner-of-war camp was established in 1904."
+      ],
+      [
+        "Did they all come from present-day Russia?",
+        "No. They came from parts of the former Russian Empire that are now several different countries."
+      ],
+      [
+        "How do I get there by tram?",
+        "It is about a 15-minute walk from Kiyamachi stop."
+      ],
+      [
+        "How should I visit?",
+        "Please respect the cemetery and visit quietly."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('russian-cemetery');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/russian-cemetery.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/russian-cemetery/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/russian-cemetery/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/russian-cemetery/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/russian-cemetery.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">ロシア兵墓地 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/kurashi/kurashi/bochi_noukotsudo/russian_soldiers.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "三津の渡し",
+    "desc": "三津と港山を結ぶ市営渡船「三津の渡し」。乗り場へのアクセスと利用時の注意をご案内します。",
+    "intro": "三津の渡しは松山港内港地区の三津と港山を結ぶ市営渡船です。市道高浜2号線の一部として地域の移動を支えています。",
+    "see": "約80メートルの水路を小さな船で渡り、港町の風景を楽しめます。渡しの起源は室町時代にさかのぼると伝えられています。",
+    "access": "伊予鉄港山駅から港山側へ徒歩約2分、三津駅から三津側へ徒歩約15分。荒天などで運航を中断する場合があるため、利用前に市の運航案内を確認してください。",
+    "manager": "運航・問い合わせ：松山港務所 089-951-2149。",
+    "visit": "渡船について",
+    "transport": "乗り場と運航",
+    "map": "三津の渡しの地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の運航案内",
+    "city": "松山市の写真情報",
+    "photo": "三津の渡し",
+    "faq": [
+      [
+        "どこを結んでいますか？",
+        "松山港内港地区の三津と港山の間を結んでいます。"
+      ],
+      [
+        "どのくらいの距離ですか？",
+        "水路を約80メートル渡ります。"
+      ],
+      [
+        "どんな渡船ですか？",
+        "市道高浜2号線の一部として運航される市営渡船です。"
+      ],
+      [
+        "最寄り駅は？",
+        "港山駅から港山側へ徒歩約2分、三津駅から三津側へ徒歩約15分です。"
+      ],
+      [
+        "自転車は持ち込めますか？",
+        "自分で積み降ろしできる場合は持ち込めます。"
+      ],
+      [
+        "悪天候でも運航しますか？",
+        "荒天などで中断する場合があります。出発前に市の案内を確認してください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "三津渡船",
+    "desc": "認識連接三津與港山的市營渡船，了解碼頭交通與乘船提醒。",
+    "intro": "三津渡船連接松山港內港地區的三津與港山，是市道高濱2號線的一部分，也是當地居民的交通工具。",
+    "see": "小船橫越約80公尺的水道，可感受港町景色。相傳這條渡船航線的起源可追溯至室町時代。",
+    "access": "從伊予鐵港山站步行約2分鐘到港山側，從三津站步行約15分鐘到三津側。惡劣天氣可能停航，出發前請查看市府航行資訊。",
+    "manager": "運航及詢問：松山港務所 089-951-2149。",
+    "visit": "認識渡船",
+    "transport": "碼頭與航行",
+    "map": "三津渡船地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市渡船資訊",
+    "city": "松山市照片資料",
+    "photo": "三津渡船",
+    "faq": [
+      [
+        "渡船連接哪裡？",
+        "連接松山港內港的三津與港山。"
+      ],
+      [
+        "渡河距離多遠？",
+        "水道約80公尺寬。"
+      ],
+      [
+        "這是什麼性質的渡船？",
+        "它是作為市道高濱2號線一部分營運的市營渡船。"
+      ],
+      [
+        "最近的車站是？",
+        "港山站至港山側約步行2分鐘；三津站至三津側約15分鐘。"
+      ],
+      [
+        "可以攜帶自行車嗎？",
+        "可以，但需能自行上下船搬運。"
+      ],
+      [
+        "惡劣天氣會航行嗎？",
+        "可能因天候中斷，出發前請確認市府資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Mitsu Ferry",
+    "desc": "Cross Matsuyama’s inner harbour on the municipal Mitsu Ferry and find boarding and weather information.",
+    "intro": "The municipal Mitsu Ferry connects Mitsu and Minatoyama across Matsuyama’s inner harbour. It is part of city road Takahama No. 2 and serves local travel.",
+    "see": "The small boat crosses approximately 80 metres of water, offering a view of the harbour district. The crossing is said to date back to the Muromachi period.",
+    "access": "Walk about two minutes from Minatoyama Station to the Minatoyama landing, or about 15 minutes from Mitsu Station to the Mitsu landing. Service may be interrupted in bad weather; check the city’s information before travelling.",
+    "manager": "Operations and enquiries: Matsuyama Port Office, 089-951-2149.",
+    "visit": "About the crossing",
+    "transport": "Landings and service",
+    "map": "Mitsu Ferry map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City ferry information",
+    "city": "Matsuyama City photo information",
+    "photo": "Mitsu Ferry",
+    "faq": [
+      [
+        "Where does the ferry go?",
+        "It connects Mitsu and Minatoyama across Matsuyama’s inner harbour."
+      ],
+      [
+        "How long is the crossing?",
+        "The water crossing is approximately 80 metres."
+      ],
+      [
+        "What kind of service is it?",
+        "It is a municipal ferry forming part of city road Takahama No. 2."
+      ],
+      [
+        "Which stations are nearby?",
+        "The Minatoyama landing is about two minutes from Minatoyama Station; the Mitsu landing is about 15 minutes from Mitsu Station."
+      ],
+      [
+        "Can I take a bicycle?",
+        "Yes, if you can load and unload it yourself."
+      ],
+      [
+        "Does it run in bad weather?",
+        "Service may be interrupted by severe weather. Check the city’s information before setting out."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('mitsu-ferry');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/mitsu-ferry.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/mitsu-ferry/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/mitsu-ferry/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/mitsu-ferry/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/mitsu-ferry.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">三津の渡し / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/kuko/mituwatasi.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

@@ -1,4 +1,6 @@
 ---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import type { Locale } from '../../i18n/config';
 const { locale = 'ja' } = Astro.props as { locale?: Locale };
@@ -128,17 +130,21 @@ const data = {
   }
 }[locale];
 const mapEmbed='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.8126012461917!2d132.76438107591594!3d33.84294313611343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354fe59304d69b0f%3A0x8b59141dbef8c72e!2z5p2-5bGx5Z-O5LqM5LmL5Li45Y-y6Leh5bqt5ZyS!5e0!3m2!1sja!2sjp!4v1563952554621!5m2!1sja!2sjp';
-const map=mapEmbed;
+const guide = nearbyGuide('ninomaru-garden');
+const map = nearbyMapUrl(guide.query!);
 const schema={'@context':'https://schema.org','@type':'Park',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/ninomaru-garden.jpg'};
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
 <nav aria-label="Language"><a href="/nearby/ninomaru-garden/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/ninomaru-garden/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/ninomaru-garden/" lang="en">English</a></nav>
 <h1>{data.title}</h1><p>{data.intro}</p>
-<figure><img src="/images/nearby/ninomaru-garden.jpg" width="2581" height="1936" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/ninomaru.html">二之丸史跡庭園（全景） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
-<h2>{data.visit}</h2><p>{data.see}</p><p>{data.manager}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/ninomaru-garden.jpg" width="2581" height="1936" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/ninomaru.html">二之丸史跡庭園（全景） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{locale === "ja" ? "基本情報" : locale === "zh-Hant" ? "基本資訊" : "Visitor information"}</h2><p>{locale === "ja" ? "松山市丸之内5番地" : locale === "zh-Hant" ? "松山市丸之內5號" : "5 Marunouchi, Matsuyama"}</p><p><a href={map}>{locale === "ja" ? "Google マップで口コミを見る" : locale === "zh-Hant" ? "在 Google 地圖查看評論" : "View reviews on Google Maps"} ↗</a></p>
 <h2>{data.transport}</h2><p>{data.access}</p><iframe class="nearby-map" src={mapEmbed} title={data.map} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><p><a href={map}>{data.map} ↗</a></p>
-<h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
 <p><a href="https://www.matsuyamajo.jp/guide/ninomaru.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/ninomaru.html">{data.city} ↗</a></p>
 </article></BaseLayout>
 <style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.2;margin:1rem 0}.nearby-page h2{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.3;margin:2.5rem 0 0.75rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-map{width:100%;height:320px;border:0;border-radius:12px;margin-top:1rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

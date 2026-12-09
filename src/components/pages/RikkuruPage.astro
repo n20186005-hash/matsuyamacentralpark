@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "まつやまRe・再来館（りっくる）",
+    "desc": "環境展示や再利用家具に触れられる松山市のりっくる。施設の見どころと交通をご案内します。",
+    "intro": "まつやまRe・再来館、愛称りっくるは松山市の環境啓発施設です。展示や講座を通して暮らしと環境を考えられます。",
+    "see": "環境保全に関する展示やリユース家具の販売があり、屋外には姉妹都市フライブルクとの友好の証であるハーブ園があります。",
+    "access": "伊予鉄郡中線の土橋駅または土居田駅から徒歩約10分、竹原町南バス停から約5分。駐車場と駐輪場もあります。開館日と講座は施設案内をご確認ください。",
+    "manager": "問い合わせ：まつやまRe・再来館 089-968-7153。",
+    "visit": "施設の見どころ",
+    "transport": "アクセス",
+    "map": "りっくるの地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の施設案内",
+    "city": "松山市の写真情報",
+    "photo": "まつやまRe・再来館の外観",
+    "faq": [
+      [
+        "どのような施設ですか？",
+        "松山市の環境啓発施設で、展示や講座を行っています。"
+      ],
+      [
+        "館内で何を見られますか？",
+        "環境保全に関する展示やリユース家具の販売があります。"
+      ],
+      [
+        "屋外にも見どころはありますか？",
+        "フライブルクとの友好の証であるハーブ園があります。"
+      ],
+      [
+        "電車での最寄り駅は？",
+        "伊予鉄郡中線の土橋駅または土居田駅から徒歩約10分です。"
+      ],
+      [
+        "バスではどう行きますか？",
+        "竹原町南バス停から徒歩約5分です。"
+      ],
+      [
+        "駐車場はありますか？",
+        "駐車場と駐輪場があります。開館日や講座は施設案内をご確認ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "松山Re・再來館（Rikkuru）",
+    "desc": "探索松山市環境教育設施Rikkuru的展示、再利用家具與交通。",
+    "intro": "松山Re・再來館，暱稱Rikkuru，是松山市的環境教育設施，可透過展示與課程了解生活和環境。",
+    "see": "館內有環境保護展示與再利用家具販售，戶外設有象徵與姊妹市弗萊堡友誼的香草園。",
+    "access": "從伊予鐵郡中線土橋站或土居田站步行約10分鐘，竹原町南巴士站約5分鐘；設有停車與自行車停放空間。開館及課程請查看設施資訊。",
+    "manager": "詢問：松山Re・再來館 089-968-7153。",
+    "visit": "設施看點",
+    "transport": "交通方式",
+    "map": "Rikkuru地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市設施資訊",
+    "city": "松山市照片資料",
+    "photo": "松山Re・再來館外觀",
+    "faq": [
+      [
+        "這是什麼設施？",
+        "松山市的環境教育設施，提供展示與課程。"
+      ],
+      [
+        "館內有什麼？",
+        "有環境保護展示及再利用家具販售。"
+      ],
+      [
+        "戶外有什麼？",
+        "有象徵與姊妹市弗萊堡友誼的香草園。"
+      ],
+      [
+        "最近的電車站是？",
+        "土橋站或土居田站步行約10分鐘。"
+      ],
+      [
+        "搭巴士如何前往？",
+        "從竹原町南巴士站步行約5分鐘。"
+      ],
+      [
+        "有停車場嗎？",
+        "有停車及自行車停放空間；開館和課程請查看官方資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Matsuyama Re-Raikan (Rikkuru)",
+    "desc": "Visit Rikkuru, Matsuyama’s environmental learning center, for exhibits, reuse furniture and a herb garden.",
+    "intro": "Matsuyama Re-Raikan, known as Rikkuru, is a city environmental learning center with exhibits and classes about everyday life and the environment.",
+    "see": "The center displays environmental conservation information and sells reused furniture. Outside is a herb garden representing friendship with sister city Freiburg.",
+    "access": "Walk about ten minutes from Dobashi or Doida Station on the Iyotetsu Gunchu Line, or five minutes from Takeharamachi-minami bus stop. Car and bicycle parking are available; check the facility guide for opening and class information.",
+    "manager": "Enquiries: Matsuyama Re-Raikan, 089-968-7153.",
+    "visit": "Explore the center",
+    "transport": "Getting there",
+    "map": "Rikkuru map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City facility guide",
+    "city": "Matsuyama City photo information",
+    "photo": "Exterior of Matsuyama Re-Raikan",
+    "faq": [
+      [
+        "What is Rikkuru?",
+        "It is a municipal environmental learning center offering exhibits and classes."
+      ],
+      [
+        "What is inside?",
+        "The center has environmental exhibits and sells reused furniture."
+      ],
+      [
+        "Is there anything outdoors?",
+        "A herb garden represents friendship with Matsuyama’s sister city Freiburg."
+      ],
+      [
+        "Which train stations are nearby?",
+        "Dobashi and Doida stations on the Gunchu Line are about ten minutes away on foot."
+      ],
+      [
+        "Which bus stop should I use?",
+        "Takeharamachi-minami is about a five-minute walk away."
+      ],
+      [
+        "Is parking available?",
+        "Car and bicycle parking are available. Consult the facility guide for opening and class information."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('rikkuru');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/rikkuru.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/rikkuru/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/rikkuru/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/rikkuru/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/rikkuru.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/rikkuru.html">まつやまRe・再来館（外観1） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/kankyo/kankyouj_rikkuru.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/rikkuru.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

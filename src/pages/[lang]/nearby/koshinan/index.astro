@@ -1,0 +1,7 @@
+---
+import KoshinanPage from '../../../../components/pages/KoshinanPage.astro';
+import type { Locale } from '../../../../i18n/config';
+export function getStaticPaths() { return [{ params: { lang: 'zh-Hant' } }, { params: { lang: 'en' } }]; }
+const { lang } = Astro.params;
+---
+<KoshinanPage locale={lang as Locale} />

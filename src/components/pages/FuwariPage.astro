@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "道の駅 風早の郷 風和里",
+    "desc": "北条の海辺にある道の駅風和里。地元産品、食事、アクセスをご案内します。",
+    "intro": "松山市大浦の海と山に囲まれた道の駅です。地元産品を探しながら海辺で休憩できます。",
+    "see": "農産物や海産物、加工品の販売に加え、レストランや軽食コーナーがあります。目の前の長浜海岸と展望台からの景色も楽しめます。",
+    "access": "JR大浦駅から徒歩約10分。車でも立ち寄れ、駐車場とトイレがあります。店舗やレストランの営業は公式情報をご確認ください。",
+    "manager": "指定管理者：風早の郷ふわり協同組合。電話：089-911-7700。",
+    "visit": "立ち寄りの楽しみ",
+    "transport": "アクセス",
+    "map": "風和里の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の施設案内",
+    "city": "松山市の写真情報",
+    "photo": "道の駅風和里の建物",
+    "faq": [
+      [
+        "どこにありますか？",
+        "松山市大浦119番地、海と山に囲まれた道の駅です。"
+      ],
+      [
+        "何を買えますか？",
+        "地元の農産物、海産物や加工品などを販売しています。"
+      ],
+      [
+        "食事はできますか？",
+        "レストランや軽食コーナーがあります。"
+      ],
+      [
+        "海は近いですか？",
+        "目の前に長浜海岸があります。"
+      ],
+      [
+        "電車で行けますか？",
+        "JR大浦駅から徒歩約10分です。"
+      ],
+      [
+        "車で休憩できますか？",
+        "駐車場とトイレがあります。営業時間や休業日は施設案内をご確認ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "道之驛 風早之鄉風和里",
+    "desc": "認識松山市北條海邊的道之驛風和里、在地產品及交通。",
+    "intro": "風和里是松山市大浦一處山海環繞的道之驛，可在此休息並尋找在地產品。",
+    "see": "館內販售農產、海產和加工品，並有餐廳及輕食區。前方的長濱海岸與展望台景色也是停留的理由。",
+    "access": "從JR大浦站步行約10分鐘；開車可使用停車場與廁所。商店及餐廳營業資訊請查看官方公告。",
+    "manager": "指定管理者：風早の郷ふわり協同組合，電話：089-911-7700。",
+    "visit": "停留看點",
+    "transport": "交通方式",
+    "map": "風和里地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市設施資訊",
+    "city": "松山市照片資料",
+    "photo": "道之驛風和里建築",
+    "faq": [
+      [
+        "位於哪裡？",
+        "位於松山市大浦119番地，四周有山與海。"
+      ],
+      [
+        "可以買什麼？",
+        "可選購當地農產、海產與加工品。"
+      ],
+      [
+        "可以用餐嗎？",
+        "有餐廳及輕食區。"
+      ],
+      [
+        "離海近嗎？",
+        "長濱海岸就在前方。"
+      ],
+      [
+        "可搭電車前往嗎？",
+        "從JR大浦站步行約10分鐘。"
+      ],
+      [
+        "開車能休息嗎？",
+        "有停車場與廁所；營業和休業日請查看官方資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Kazahaya no Sato Fuwari Roadside Station",
+    "desc": "Visit Fuwari roadside station on the Hojo coast for local produce, food and a seaside stop.",
+    "intro": "Surrounded by sea and hills in Oura, Matsuyama, Fuwari is a roadside station where visitors can pause and browse local products.",
+    "see": "Look for local produce, seafood and prepared products, with a restaurant and a light-food counter. Nagahama Beach lies in front of the station and there is a viewpoint.",
+    "access": "JR Oura Station is about a ten-minute walk away. Drivers can use the parking area and toilets; check official information for shop and restaurant hours.",
+    "manager": "Designated operator: Kazahaya no Sato Fuwari Cooperative. Phone: 089-911-7700.",
+    "visit": "Things to enjoy",
+    "transport": "Getting there",
+    "map": "Fuwari map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City visitor information",
+    "city": "Matsuyama City photo information",
+    "photo": "Fuwari roadside station building",
+    "faq": [
+      [
+        "Where is it?",
+        "The station is at 119 Oura, Matsuyama, between the sea and hills."
+      ],
+      [
+        "What is sold here?",
+        "Local agricultural produce, seafood and processed products are among the offerings."
+      ],
+      [
+        "Can I eat here?",
+        "There is a restaurant and a light-food counter."
+      ],
+      [
+        "Is the coast nearby?",
+        "Nagahama Beach is directly in front of the station."
+      ],
+      [
+        "Can I arrive by train?",
+        "It is about a ten-minute walk from JR Oura Station."
+      ],
+      [
+        "Can drivers take a break?",
+        "There is parking and a toilet. Check the city’s guide for business hours and closures."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('kazahaya-fuwari');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/kazahaya-fuwari.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/kazahaya-fuwari/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/kazahaya-fuwari/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/kazahaya-fuwari/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/kazahaya-fuwari.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/huwari.html">風早の郷風和里（駅舎） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/kurashi/sangyo/sousyutu/huwari.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/huwari.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

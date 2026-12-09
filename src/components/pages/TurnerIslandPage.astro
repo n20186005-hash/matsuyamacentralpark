@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "四十島（ターナー島）",
+    "desc": "高浜沖に浮かぶ四十島を海岸から眺める。坊っちゃんゆかりの島と句碑へのアクセスをご案内します。",
+    "intro": "四十島は松山市高浜沖に浮かぶ小さな島です。夏目漱石「坊っちゃん」の青嶋のモデルとして知られ、ターナー島の愛称があります。",
+    "see": "海岸から島を眺め、近くにある正岡子規の句碑を訪ねましょう。島の松が画家ターナーの描く松に似ていたことが愛称の由来とされています。",
+    "access": "伊予鉄高浜駅から海岸の句碑まで徒歩約7分。島は沖合にあります。海岸では足元や波に注意し、安全な場所から眺めてください。",
+    "manager": "文化財の問い合わせ：松山市文化財課 089-948-6603。",
+    "visit": "島と文学",
+    "transport": "海岸へのアクセス",
+    "map": "四十島周辺の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市公式観光案内",
+    "city": "松山市の文化財案内",
+    "photo": "海岸から見た四十島",
+    "faq": [
+      [
+        "どこにありますか？",
+        "松山市高浜沖に浮かぶ小さな島です。"
+      ],
+      [
+        "なぜターナー島と呼ばれますか？",
+        "松の形が画家ターナーの描く松に似ていたことが由来とされています。"
+      ],
+      [
+        "坊っちゃんと関係がありますか？",
+        "小説に登場する青嶋のモデルとして知られています。"
+      ],
+      [
+        "近くに文学の見どころはありますか？",
+        "海岸沿いに正岡子規の句碑があります。"
+      ],
+      [
+        "駅からどう行きますか？",
+        "伊予鉄高浜駅から句碑まで徒歩約7分です。"
+      ],
+      [
+        "島にはどう訪れますか？",
+        "島は沖合にあります。海岸の安全な場所から眺めてください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "四十島（透納島）",
+    "desc": "從高濱海岸眺望與《少爺》相關的四十島，了解句碑與交通。",
+    "intro": "四十島是松山市高濱外海的小島，以夏目漱石《少爺》中青嶋的原型聞名，暱稱透納島。",
+    "see": "從海岸眺望島嶼，並可探訪附近的正岡子規句碑。相傳島上松樹形態像畫家透納筆下的松樹，因此有了暱稱。",
+    "access": "從伊予鐵高濱站步行約7分鐘可到海岸句碑。島在外海；請留意海浪與腳下環境，從安全地點觀賞。",
+    "manager": "文化財詢問：松山市文化財課 089-948-6603。",
+    "visit": "島嶼與文學",
+    "transport": "前往海岸",
+    "map": "四十島周邊地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市官方觀光資訊",
+    "city": "松山市文化財資訊",
+    "photo": "從海岸眺望四十島",
+    "faq": [
+      [
+        "島在哪裡？",
+        "位於松山市高濱外海。"
+      ],
+      [
+        "為什麼稱為透納島？",
+        "相傳松樹形態像畫家透納畫中的松樹。"
+      ],
+      [
+        "與《少爺》有什麼關係？",
+        "四十島被認為是小說中青嶋的原型。"
+      ],
+      [
+        "附近有文學景點嗎？",
+        "海岸沿線有正岡子規句碑。"
+      ],
+      [
+        "如何從車站前往？",
+        "從伊予鐵高濱站步行約7分鐘到句碑。"
+      ],
+      [
+        "如何欣賞島嶼？",
+        "島位於外海，請從海岸安全地點眺望。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Shijushima (Turner Island)",
+    "desc": "View Shijushima from the Takahama coast and discover its connection to Botchan and a Shiki poem monument.",
+    "intro": "Shijushima is a small island off Takahama, Matsuyama. Known as Turner Island, it is associated with the model for Aoshima in Natsume Soseki’s novel Botchan.",
+    "see": "View the island from the coast and visit the nearby monument to a poem by Masaoka Shiki. The nickname is said to come from pines resembling those in paintings by J. M. W. Turner.",
+    "access": "The coastal poem monument is about a seven-minute walk from Iyotetsu Takahama Station. The island is offshore; watch your footing and the waves and view it from a safe place on the coast.",
+    "manager": "Cultural property enquiries: Matsuyama City Cultural Properties Division, 089-948-6603.",
+    "visit": "Island and literature",
+    "transport": "Getting to the coast",
+    "map": "Shijushima area map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama official tourism guide",
+    "city": "Matsuyama cultural property information",
+    "photo": "Shijushima viewed from the coast",
+    "faq": [
+      [
+        "Where is the island?",
+        "It lies offshore from Takahama in Matsuyama."
+      ],
+      [
+        "Why is it called Turner Island?",
+        "Its pines were said to resemble those depicted by painter Turner."
+      ],
+      [
+        "What is its connection to Botchan?",
+        "It is known as a model for Aoshima in the novel."
+      ],
+      [
+        "Is there a literary landmark nearby?",
+        "A monument to a Masaoka Shiki poem stands along the coast."
+      ],
+      [
+        "How do I get there by rail?",
+        "The poem monument is about a seven-minute walk from Takahama Station."
+      ],
+      [
+        "How can I see the island?",
+        "It lies offshore; view it from a safe place on the coast."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('turner-island');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/turner-island.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/turner-island/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/turner-island/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/turner-island/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} context={guide.context} source={guide.source} />
+    <figure><img src="/images/nearby/turner-island.jpg" width="320" height="480" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">ターナー島 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://matsuyama-sightseeing.com/spot/3-4/">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kunitouroku/ta-na-tou.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

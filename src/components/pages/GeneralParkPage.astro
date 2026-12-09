@@ -1,0 +1,29 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+ ja: {title:'松山総合公園', description:'展望広場や遊具、花木を楽しめる松山総合公園。入口と交通、管理事務所をご案内します。', intro:'松山市朝日ヶ丘に広がる、展望と緑を楽しむ公園です。松山中央公園とは別の場所です。', highlights:'展望広場から松山市街を見渡し、さくらの丘や椿園、坊っちゃん夢ランドを巡れます。季節の花と遊具を楽しみながら歩きましょう。', travel:'伊予鉄高浜線の衣山駅または西衣山駅から北入口まで徒歩約15分。バスは松山総合公園前から東入口まで徒歩約5分です。車は国道196号から東入口へ。', manager:'管理・問い合わせ：松山総合公園管理事務所 089-923-9439', visit:'訪れる前に', access:'交通・入口', map:'公園の地図', faqTitle:'よくある質問', source:'松山市の公園案内', photo:'展望塔（2008年撮影）', faq:[['松山中央公園と同じですか？','別の公園です。松山総合公園は朝日ヶ丘にあり、展望広場や遊具があります。'],['何を見ることができますか？','展望広場、さくらの丘、椿園などがあります。'],['子どもと楽しめますか？','坊っちゃん夢ランドやちびっこ広場があります。'],['電車ではどこから歩きますか？','衣山駅または西衣山駅から北入口へ徒歩約15分です。'],['バスではどこで降りますか？','松山総合公園前から東入口へ徒歩約5分です。'],['車で行く場合は？','国道196号から東入口に入ります。駐車場の利用時間は季節や催事で変わるため市の案内をご覧ください。']]},
+ 'zh-Hant': {title:'松山綜合公園', description:'探索松山綜合公園的展望廣場、花木和遊具，了解交通入口與管理處。', intro:'這座位於松山市朝日丘的公園適合欣賞市景與綠意，與松山中央公園是不同地點。', highlights:'從展望廣場眺望松山市區，也可走訪櫻花之丘、椿園和坊っちゃん夢ランド。沿途欣賞季節花木與遊具。', travel:'搭伊予鐵高濱線至衣山站或西衣山站，步行約15分鐘至北入口；公車於松山総合公園前下車，步行約5分鐘至東入口。開車可由國道196號進入東入口。', manager:'管理與詢問：松山綜合公園管理事務所 089-923-9439', visit:'遊覽重點', access:'交通與入口', map:'公園地圖', faqTitle:'常見問題', source:'松山市公園資訊', photo:'展望塔（攝於2008年）', faq:[['與松山中央公園是同一處嗎？','不是。松山綜合公園位於朝日丘，設有展望廣場與遊具。'],['有哪些看點？','園內有展望廣場、櫻花之丘和椿園等設施。'],['適合帶孩子嗎？','園內有坊っちゃん夢ランド及兒童廣場。'],['搭電車從哪裡走？','從衣山站或西衣山站步行約15分鐘可到北入口。'],['搭公車在哪裡下車？','在松山総合公園前下車，步行約5分鐘至東入口。'],['開車如何前往？','從國道196號進入東入口。停車場時間依季節及活動變動，請參閱市府資訊。']]},
+ en: {title:'Matsuyama General Park', description:'Explore Matsuyama General Park, its viewpoints, gardens and playgrounds, with directions and visitor information.', intro:'In Matsuyama’s Asahigaoka district, this green park offers city views. It is a different place from Matsuyama Central Park.', highlights:'Look across the city from the observation plaza, then explore Sakura Hill, the camellia garden and Botchan Dream Land. Seasonal flowers and playgrounds give families plenty to see.', travel:'From Kinuyama or Nishi-Kinuyama Station on the Iyotetsu Takahama Line, walk about 15 minutes to the north entrance. From the Matsuyama Sogo Koen-mae bus stop, walk about five minutes to the east entrance. Drivers can enter from National Route 196.', manager:'Park management office: 089-923-9439', visit:'Things to see', access:'Getting there', map:'Park map', faqTitle:'Frequently asked questions', source:'Matsuyama City park information', photo:'Observation tower, photographed in 2008', faq:[['Is this Matsuyama Central Park?','No. Matsuyama General Park is a separate park in Asahigaoka, with a viewpoint and playgrounds.'],['What can I see?','The park has an observation plaza, Sakura Hill and a camellia garden.'],['Can children play here?','Yes. Botchan Dream Land and a children’s plaza are among the facilities.'],['Which train stations are nearby?','Kinuyama and Nishi-Kinuyama stations are about a 15-minute walk from the north entrance.'],['Where should I get off the bus?','Matsuyama Sogo Koen-mae is about a five-minute walk from the east entrance.'],['How do I arrive by car?','Use the east entrance from National Route 196. Parking hours vary by season and event; check the city’s information.']]}
+}[locale];
+const guide = nearbyGuide('matsuyama-general-park');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'Park',name:data.title,description:data.description,url:new URL(Astro.url.pathname, 'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'松山市',addressRegion:'愛媛県',addressCountry:'JP'}, image:'https://matsuyamacentralpark.com/images/nearby/matsuyama-general-park.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.description} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+  <article class="container nearby-page">
+    <nav aria-label="Language"><a href="/nearby/matsuyama-general-park/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/matsuyama-general-park/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/matsuyama-general-park/" lang="en">English</a></nav>
+    <h1>{data.title}</h1><p class="lead">{data.intro}</p>
+    <NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.highlights} />
+    <figure><img src="/images/nearby/matsuyama-general-park.jpg" width="2816" height="2112" alt={data.photo} /><figcaption>{data.photo} — <a href="https://commons.wikimedia.org/wiki/File:Matsuyama_Central_Park1(Matsuyama_City).JPG">Jyo81 / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+    <h2>{data.access}</h2><p>{data.travel}</p><p><a href={map}>{data.map} ↗</a></p>
+    <NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    <p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/sougoukouen.html">{data.source} ↗</a></p>
+  </article>
+</BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

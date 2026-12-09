@@ -1,0 +1,90 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+import places from '../../data/nearby-verified.json';
+
+interface Props {
+  locale: Locale;
+  place: (typeof places)[number];
+}
+const { locale, place } = Astro.props;
+const i = locale === 'ja' ? 0 : locale === 'zh-Hant' ? 1 : 2;
+const title = place.name[i]!;
+const address = place.address[i]!;
+const highlights = place.highlights[i]!;
+const travel = place.access[i]!;
+const isTemple = place.kind === 'temple';
+const description = isTemple
+  ? [`四国遍路第${place.number}番。`, `四國遍路第${place.number}號札所。`, `Temple ${place.number} on the Shikoku pilgrimage. `][i] + highlights
+  : highlights;
+const path = `/nearby/${place.slug}/`;
+const guide = nearbyGuide(place.slug);
+const map = nearbyMapUrl(place.mapName.replace('松山市 松山市', '松山市'));
+const management = isTemple ? [
+  '参拝と境内利用は寺院にお問い合わせください。',
+  '參拜及境內使用請洽寺院。',
+  'The temple office handles worship and access enquiries.'
+][i]! : guide.manager![i]!;
+const managementSource = guide.source ?? place.official;
+const image = `/images/nearby/${place.slug}.jpg`;
+const sourceLabel = isTemple
+  ? ['四国八十八ヶ所霊場会', '四國八十八所靈場會', 'Shikoku Pilgrimage Association'][i]
+  : ['松山市公式観光情報', '松山市官方觀光資訊', 'Matsuyama City tourism guide'][i];
+const copy = [
+  { language: '言語', overview: '見どころ', visit: '所在地・行き方', map: '地図・口コミを Google マップで見る', official: '公式の利用案内', photos: '写真出典', faq: 'よくある質問', planning: '訪問前の確認', other: '松山の周辺スポット', etiquette: '境内では参拝の妨げにならないようにし、撮影や立入に関する案内に従ってください。', questions: ['どこにありますか？', 'どんな見どころがありますか？', '前後の移動はどうすればいいですか？', '何番札所ですか？', '参拝で気を付けることは？', '問い合わせ先は？'], visitorQuestions: ['どこにありますか？', '何が見られますか？', 'どうやって行きますか？', '訪問前に何を確認しますか？', 'どこから撮影すると特徴が分かりますか？', '施設の案内はどこで確認できますか？'] },
+  { language: '語言', overview: '看點', visit: '地址與交通', map: '在 Google 地圖查看位置與評論', official: '官方參觀資訊', photos: '照片來源', faq: '常見問題', planning: '出發前確認', other: '松山周邊景點', etiquette: '請勿妨礙他人參拜，並遵守拍攝及出入的現場標示。', questions: ['寺院在哪裡？', '有哪些看點？', '如何安排前後的路程？', '是第幾號札所？', '參拜要留意什麼？', '如何聯絡寺院？'], visitorQuestions: ['地址在哪裡？', '可以看到什麼？', '如何抵達？', '出發前要確認什麼？', '在哪裡拍攝才能看出景點特色？', '可在哪裡查看官方資訊？'] },
+  { language: 'Language', overview: 'What to see', visit: 'Address and transport', map: 'Map and visitor reviews on Google Maps', official: 'Official visitor information', photos: 'Photo source', faq: 'Frequently asked questions', planning: 'Before you go', other: 'More places in Matsuyama', etiquette: 'Keep worshippers’ routes clear and follow posted rules on photography and access.', questions: ['Where is the temple?', 'What can I look for?', 'How can I plan the journey between stops?', 'Which pilgrimage stop is it?', 'What should I know about temple etiquette?', 'How do I contact the temple?'], visitorQuestions: ['Where is it?', 'What can I see?', 'How do I get there?', 'What should I check before visiting?', 'Where can I photograph the site’s distinctive features?', 'Where can I find official visitor information?'] }
+][i]!;
+const nearby = isTemple ? places.filter(p => p.kind === 'temple' && Math.abs((p.number ?? 0) - (place.number ?? 0)) === 1)
+  : places.filter(p => p.kind === 'visit' && p.slug !== place.slug).slice(0, 2);
+const faq = (isTemple ? copy.questions : copy.visitorQuestions).map((question, n) => {
+  const answers = isTemple
+    ? [address, highlights, travel, [`四国八十八ヶ所の第${place.number}番札所です。`, `這是四國八十八所巡禮的第${place.number}號札所。`, `It is stop ${place.number} on the Shikoku pilgrimage.`][i], copy.etiquette, place.phone]
+    : [address, highlights, travel, place.planning?.[i], guide.route[i], copy.official];
+  return { question, answer: answers[n], link: n === 5 ? (isTemple ? `tel:${place.phone.replaceAll('-', '')}` : place.official) : undefined };
+});
+const schema = {
+  '@context': 'https://schema.org', '@type': place.schema ?? 'TouristAttraction',
+  name: title, description, url: new URL(Astro.url.pathname, 'https://matsuyamacentralpark.com').href,
+  image: new URL(image, 'https://matsuyamacentralpark.com').href, hasMap: map,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: 'Matsuyama', addressRegion: 'Ehime', addressCountry: 'JP' },
+  ...(place.phone ? { telephone: place.phone } : {})
+};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={title} description={description} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+  <article class="container nearby-page">
+    <nav aria-label={copy.language}>
+      <a href={path} lang="ja">日本語</a> · <a href={`/zh-Hant${path}`} lang="zh-Hant">繁體中文</a> · <a href={`/en${path}`} lang="en">English</a>
+    </nav>
+    <h1>{title}</h1>
+    <p>{description}</p>
+    <NearbyGuideSection {locale} heading={title} manager={management} history={highlights} context={guide.context} source={managementSource} />
+    <figure>
+      <img src={image} width={place.width} height={place.height} alt={title} />
+      <figcaption>{copy.photos} · <a href={place.source}>{sourceLabel}</a></figcaption>
+    </figure>
+    <h2>{copy.visit}</h2>
+    <p>{address}</p>
+    <p>{travel}</p>
+    <p><a href={map}>{copy.map} ↗</a></p>
+    <h2>{copy.planning}</h2>
+    <p>{isTemple ? copy.etiquette : place.planning?.[i]}</p>
+    <p><a href={place.official}>{copy.official} ↗</a>{place.phone && <> · <a href={`tel:${place.phone.replaceAll('-', '')}`}>{place.phone}</a></>}</p>
+    <NearbyGuideSection {locale} route={guide.route} />
+    <h2>{copy.faq}</h2>
+    {faq.map(({ question, answer, link }) => <details><summary>{question}</summary><p>{link ? <a href={link}>{answer}</a> : answer}</p></details>)}
+    <h2>{copy.other}</h2>
+    <ul>{nearby.map(p => <li><a href={`${locale === 'ja' ? '' : '/' + locale}/nearby/${p.slug}/`}>{p.name[i]}</a></li>)}</ul>
+  </article>
+</BaseLayout>
+<style>
+  .nearby-page { max-width: 850px; padding-top: 3rem; padding-bottom: 5rem; }
+  h2 { margin-top: 2.5rem; }
+  img { display: block; width: auto; max-width: 100%; height: auto; border-radius: 12px; }
+  figure { margin: 2rem 0; }
+  figcaption { font-size: .85rem; margin-top: .5rem; }
+  details { padding: 1rem 0; border-bottom: 1px solid #ddd; }
+  summary { font-weight: 700; cursor: pointer; }
+</style>

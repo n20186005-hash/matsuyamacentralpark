@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "庚申庵史跡庭園",
+    "desc": "俳人・栗田樗堂ゆかりの庚申庵史跡庭園。庭と草庵、交通をご案内します。",
+    "intro": "松山市味酒町にある、俳人・栗田樗堂ゆかりの草庵と庭園です。樗堂が俳諧を楽しむために1800年に造りました。",
+    "see": "建物の南側に庭があり、草花や藤を楽しめます。2003年に史跡庭園として復元され、句会や茶会にも利用されています。",
+    "access": "JR松山駅から徒歩約10分、伊予鉄高浜線古町駅から約5分、市内電車宮田町電停から約4分。専用駐車場はありません。",
+    "manager": "庚申庵史跡庭園事務所：089-915-2204。",
+    "visit": "庚申庵の見どころ",
+    "transport": "アクセス",
+    "map": "庚申庵の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の庚申庵案内",
+    "city": "松山市の写真情報",
+    "photo": "庚申庵の室内",
+    "faq": [
+      [
+        "誰が造った草庵ですか？",
+        "俳人・栗田樗堂が俳諧などを楽しむために造りました。"
+      ],
+      [
+        "いつ造られましたか？",
+        "1800年に造られ、2003年に史跡庭園として復元されました。"
+      ],
+      [
+        "庭で何を楽しめますか？",
+        "建物南側の庭では草花や藤を楽しめます。"
+      ],
+      [
+        "句会や茶会に使えますか？",
+        "利用には申込みが必要です。条件は施設の案内をご確認ください。"
+      ],
+      [
+        "電車で行くには？",
+        "古町駅から徒歩約5分、宮田町電停から約4分です。"
+      ],
+      [
+        "専用駐車場はありますか？",
+        "ありません。公共交通機関をご利用ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "庚申庵史跡庭園",
+    "desc": "探索俳人栗田樗堂的庚申庵史跡庭園、庭院和交通資訊。",
+    "intro": "庚申庵位於松山市味酒町，是與俳人栗田樗堂有關的草庵與庭園。他於1800年建造此處以享受俳諧。",
+    "see": "建築南側有庭園，可欣賞草花與紫藤。此處於2003年復原為史跡庭園，也可申請舉辦俳句聚會與茶會。",
+    "access": "從JR松山站步行約10分鐘、伊予鐵高濱線古町站約5分鐘、市內電車宮田町站約4分鐘。沒有專用停車場。",
+    "manager": "庚申庵史跡庭園事務所：089-915-2204。",
+    "visit": "庚申庵看點",
+    "transport": "交通方式",
+    "map": "庚申庵地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市庚申庵資訊",
+    "city": "松山市照片資料",
+    "photo": "庚申庵室內",
+    "faq": [
+      [
+        "是誰建造的草庵？",
+        "由俳人栗田樗堂建造，用於享受俳諧等活動。"
+      ],
+      [
+        "何時建造？",
+        "1800年建造，2003年復原為史跡庭園。"
+      ],
+      [
+        "庭院有什麼可看？",
+        "建築南側的庭園有草花和紫藤。"
+      ],
+      [
+        "可以舉辦俳句聚會或茶會嗎？",
+        "需要申請，使用條件請查看設施資訊。"
+      ],
+      [
+        "如何搭電車前往？",
+        "從古町站步行約5分鐘，宮田町電停約4分鐘。"
+      ],
+      [
+        "有專用停車場嗎？",
+        "沒有，請利用大眾運輸。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Koshin-an Historical Garden",
+    "desc": "Discover Koshin-an, a hermitage and garden associated with haiku poet Kurita Chodo, and find directions.",
+    "intro": "Koshin-an in Misakemachi, Matsuyama, is a hermitage and garden associated with haiku poet Kurita Chodo. He created it in 1800 for haikai gatherings.",
+    "see": "The garden south of the building features flowers and wisteria. Restored as a historical garden in 2003, it can also be used for poetry and tea gatherings by application.",
+    "access": "Walk about ten minutes from JR Matsuyama Station, five minutes from Komachi Station on the Iyotetsu Takahama Line, or four minutes from Miyatamachi tram stop. There is no dedicated parking.",
+    "manager": "Koshin-an Historical Garden office: 089-915-2204.",
+    "visit": "Explore Koshin-an",
+    "transport": "Getting there",
+    "map": "Koshin-an map",
+    "faqTitle": "Frequently asked questions",
+    "official": "Matsuyama City Koshin-an guide",
+    "city": "Matsuyama City photo information",
+    "photo": "Interior of Koshin-an",
+    "faq": [
+      [
+        "Who created the hermitage?",
+        "Haiku poet Kurita Chodo created it for haikai and related gatherings."
+      ],
+      [
+        "When was it built?",
+        "It was created in 1800 and restored as a historical garden in 2003."
+      ],
+      [
+        "What can I see in the garden?",
+        "The garden south of the building features flowers and wisteria."
+      ],
+      [
+        "Can it be used for poetry or tea gatherings?",
+        "Applications are required; consult the facility for conditions."
+      ],
+      [
+        "How do I arrive by rail?",
+        "Komachi Station is about a five-minute walk and Miyatamachi tram stop about four minutes."
+      ],
+      [
+        "Is dedicated parking available?",
+        "No. Use public transport to visit."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('koshinan');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/koshinan.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/koshinan/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/koshinan/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/koshinan/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/koshinan.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">庚申庵 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/bunka/koushinan.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

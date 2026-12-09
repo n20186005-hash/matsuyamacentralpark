@@ -1,0 +1,325 @@
+{
+  "matsuyama-castle": {
+    "query": "松山城天守 愛媛県松山市丸之内1",
+    "route": [
+      "長者ヶ平から本丸へ進み、門を抜けるたびに石垣の角度が変わるのを見てください。本丸の広場から天守と手前の櫓を一緒に収められます。",
+      "由長者平走向本丸，沿途比較各道城門前石垣的角度。到本丸廣場，可將天守與前方的櫓同框。",
+      "Walk from Chojagahira to the main enclosure and watch how the stone walls change angle at each gate. In the main courtyard, frame the keep with the nearer turret."
+    ]
+  },
+  "dogo-onsen-honkan": {
+    "query": "道後温泉本館 愛媛県松山市道後湯之町5-6",
+    "route": [
+      "道後温泉駅から商店街を抜けて本館へ。入浴の列に並ぶ前に、広場から木造の屋根が重なる姿と振鷺閣を見上げてみましょう。浴室は撮影しません。",
+      "從道後溫泉站穿過商店街到本館。排隊入浴前，先在廣場抬頭看交疊的木造屋頂與振鷺閣。浴室內請勿拍攝。",
+      "Walk through the arcade from Dogo Onsen Station. Before joining the bath queue, use the plaza to frame the layered roofs and the Shinrokaku tower. Keep cameras out of the baths."
+    ],
+    "source": "https://www.city.matsuyama.ehime.jp/shisei/kakukaichiran/sangyoukeizaibu/top.html"
+  },
+  "matsuyama-general-park": {
+    "query": "松山総合公園 愛媛県松山市朝日ヶ丘1丁目",
+    "route": [
+      "園内図で展望台への上りを確認し、帰りに遊具のある広場に立ち寄れます。展望施設付近の園路から、塔のシルエットと街並みを別々に撮ると高低差が伝わります。",
+      "看園區圖確認通往展望台的上坡，回程可到遊具廣場。從展望設施旁的園路分別拍塔的輪廓和市區，可看出公園與街區的高低差。",
+      "Check the park map for the uphill route to the lookout and stop at the playground plaza on the way back. From the path near the lookout, take separate frames of the tower silhouette and the city below."
+    ]
+  },
+  "shiki-museum": {
+    "query": "松山市立子規記念博物館 愛媛県松山市道後公園1-30",
+    "route": [
+      "道後温泉駅から博物館へ向かい、展示で愚陀佛庵の再現を見てから道後公園へ。外観は入口の施設名と併せて記録し、展示の撮影は館内表示に従いましょう。",
+      "從道後溫泉站走到博物館，看過愚陀佛庵的復原展示後再到道後公園。外觀可連入口館名一起拍，展品拍攝依館內標示。",
+      "Walk from Dogo Onsen Station to see the reconstructed Gudabutsuan room, then continue to Dogo Park. Photograph the exterior with the museum name in frame and follow the rules posted in the galleries."
+    ],
+    "source": "https://shiki-museum.com/aboutus/"
+  },
+  "jonofuchi-park": {
+    "query": "杖ノ淵公園 愛媛県松山市南高井町1346-1",
+    "route": [
+      "園路から湧水の流れと池の色の違いを見比べてください。水際から離れた園路で、木陰と水面を横位置に収められます。",
+      "沿園路比較湧水水流與池面的色澤。拍照時留在離水邊有距離的園路，把樹蔭和水面放進同一張橫構圖。",
+      "Compare the moving spring water with the colour of the pond from the park path. Take a horizontal frame of the shaded bank and water from back on the path."
+    ]
+  },
+  "mitsu-ferry": {
+    "query": "三津の渡し 三津側乗り場 愛媛県松山市三津",
+    "route": [
+      "三津側の乗り場へ歩き、対岸の港山と船の短い航路を観察できます。乗降口を空けた場所で、対岸を背景に船を撮りましょう。",
+      "步行到三津側乘船處，觀察港山對岸及渡船橫越的短航線。拍船時留在不阻礙上下船的位置，以對岸為背景。",
+      "Walk to the Mitsu landing and look across the short crossing to Minatoyama. Frame the boat against the opposite shore from a spot clear of the ramp."
+    ]
+  },
+  "kazahaya-fuwari": {
+    "query": "道の駅 風早の郷 風和里 愛媛県松山市大浦119",
+    "route": [
+      "物産売場から海側へ向かう場合は、現地の横断案内に従ってください。歩行者エリアから海と岬を広く撮り、車路には出ないようにしましょう。",
+      "從物產賣場往海邊時，請按現場標示過馬路。從行人區拍海岸與岬角的全景，避開車道。",
+      "From the produce hall, follow the signed pedestrian crossing toward the coast. Use the pedestrian area for a wide frame of sea and headland, clear of traffic."
+    ]
+  },
+  "botchan-clock": {
+    "query": "坊っちゃんカラクリ時計 愛媛県松山市道後湯之町 道後温泉駅前",
+    "route": [
+      "道後温泉駅を出たら駅前広場で時計を探しましょう。通常時に塔の全景を撮り、演出が始まったら人形が現れる上段を狙うと違いが分かります。",
+      "出道後溫泉站後，在站前廣場找機關鐘。平時先拍鐘塔全貌，演出開始時再拍人偶出現的上層，可看出機關前後的變化。",
+      "Find the clock on the plaza outside Dogo Onsen Station. Take a wide frame of the closed tower and a tighter one of the upper levels when the figures appear."
+    ]
+  },
+  "issoan": {
+    "query": "一草庵 愛媛県松山市御幸1丁目435-1",
+    "route": [
+      "公開案内を確認して入口へ。見学時は庭から建物の小さな間口と軒を見て、句作の場だった住まいの規模を確かめましょう。",
+      "先查開放資訊再到入口。參觀時可從庭院觀察狹小的屋面與屋簷，感受這間俳句創作居所的尺度。",
+      "Check the opening notice before heading to the entrance. From the garden, look for the narrow frontage and low eaves to get a sense of the scale of this poet’s dwelling."
+    ]
+  },
+  "koshinan": {
+    "query": "庚申庵史跡庭園 愛媛県松山市味酒町2-6-7",
+    "route": [
+      "園路から草庵を正面と斜めの両方で見ると、軒の出と庭との距離が分かります。花を撮る場合も植栽の中には入らないでください。",
+      "在園路上從正面和斜側看草庵，注意突出屋簷及建築與庭園的距離。拍花時也請留在園路。",
+      "View the cottage straight on and at an angle from the garden path to see how its eaves meet the garden. Stay on the path when framing flowers."
+    ]
+  },
+  "rikkuru": {
+    "query": "まつやまRe・再来館 愛媛県松山市空港通1丁目1-32",
+    "route": [
+      "入口で当日の展示と体験受付を確認し、見学から体験へ進みましょう。作品を撮る場合は掲示を確認し、作業中の参加者が写り込まない構図を選んでください。",
+      "先在入口查看當日展示與體驗報名資訊，再安排參觀與體驗。拍作品前查看現場規則，取景時避開正在作業的參加者。",
+      "Check the day’s display and workshop registration at the entrance before planning the visit. Follow signs on photographing projects and keep workshop participants out of the frame."
+    ]
+  },
+  "russian-cemetery": {
+    "query": "ロシア兵墓地 愛媛県松山市御幸1丁目531-2",
+    "route": [
+      "通路から北向きに並ぶ墓碑の向きと間隔を見てください。ここは追悼の場です。撮影は周囲と現地の案内に配慮し、墓域には立ち入らないようにします。",
+      "從通道觀察墓碑朝北排列的方向與間距。此處是悼念場所，拍攝須留意他人與現場規則，勿走入墓地內。",
+      "From the path, look at the spacing and northward alignment of the headstones. This is a place of remembrance. Follow posted rules, respect other visitors and keep off the graves."
+    ]
+  },
+  "turner-island": {
+    "query": "四十島 ターナー島 愛媛県松山市高浜1丁目沖",
+    "route": [
+      "高浜の陸側で、通行を妨げず海が見える場所から観察します。望遠で島と松の輪郭を切り取り、島へ渡るルートとして地図を使わないでください。",
+      "在高濱陸側找不妨礙通行、可望見海面的地方，用長焦捕捉小島和松樹的輪廓。地圖標示的是島的位置，請留在岸上。",
+      "Look from a public spot on the Takahama shore with a clear view out to sea. Use a longer lens for the island’s pine silhouette and use the map to locate it from shore."
+    ],
+    "context": [
+      "島は花崗閃緑岩でできており、松の姿が小説『坊っちゃん』に登場する愛称の由来になりました。松枯れの後、市民の植樹で松林が再生しました。",
+      "小島由花崗閃長岩構成，島上松樹的姿態是《少爺》所寫暱稱的由來。松樹枯死後，市民透過植樹恢復島上的松林。",
+      "This granodiorite islet takes its nickname from the pines described in Botchan. After the old pines died, residents planted replacements."
+    ],
+    "source": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kunitouroku/ta-na-tou.html"
+  },
+  "ninomaru-garden": {
+    "query": "松山城二之丸史跡庭園 愛媛県松山市丸之内5",
+    "route": [
+      "県庁前から山麓の庭園入口へ。園内の通路から旧御殿の間取りを示す水面を見比べ、広めの画角で石垣と庭を一緒に収めましょう。",
+      "從縣廳前走到山麓庭園入口。在步道上比較呈現舊御殿格局的水面，以廣角把石垣與庭園一起入鏡。",
+      "Walk from Kencho-mae to the garden entrance at the foot of the hill. Follow the paths along the water that outlines the former residence and frame the garden with its stone walls."
+    ]
+  },
+  "saka-no-ue-museum": {
+    "query": "坂の上の雲ミュージアム 愛媛県松山市一番町3丁目20",
+    "route": [
+      "大街道から館の入口へ進み、館内ではスロープをたどって展示を見ます。外では敷地の通路からコンクリートの角とガラス面の対比を見てください。",
+      "從大街道走到館口，入館後沿坡道參觀。館外可從館方通道觀察混凝土轉角和玻璃表面的對比。",
+      "Approach the entrance from Okaido and follow the ramps through the exhibition. Outside, look from the site’s walkway at the contrast between the concrete angles and the glass."
+    ]
+  },
+  "46joruriji": {
+    "route": [
+      "山門から本堂へ進み、薬師信仰を伝える仏足石と古いビャクシンを探します。石の彫りは、通路から斜めの光で見ると分かりやすくなります。",
+      "從山門走向本堂，找與藥師信仰相關的佛足石及古圓柏。留在通道，從側面觀察光線下的石刻細節。",
+      "Walk from the gate toward the main hall, then look for the Buddha footprints and old juniper. Side light makes the stone carving easier to read from the path."
+    ],
+    "context": [
+      "市の天然記念物に指定されたイブキビャクシンの下に、仏手石と仏足石があります。",
+      "市指定天然紀念物的圓柏下，有佛手石與佛足石。",
+      "The Buddha handprint and footprints sit beneath a juniper protected as a city natural monument."
+    ]
+  },
+  "47yasakaji": {
+    "route": [
+      "坂の入口から境内へ。阿弥陀信仰を伝える本堂の位置を確かめ、屋外では階段を外した場所から斜面と堂の高さを一緒に見てください。",
+      "從坡道入口進入境內，找供奉阿彌陀佛的本堂。拍建築時離開階梯動線，把坡地和堂宇的高低一併取景。",
+      "Follow the hillside approach to the main hall associated with Amida worship. From level ground beside the steps, frame the slope and hall together."
+    ],
+    "context": [
+      "本堂と大師堂の間にある閻魔堂では、極楽と地獄を表す絵が案内されています。",
+      "本堂與大師堂之間的閻魔堂，有描繪極樂與地獄的圖像。",
+      "The Enma Hall between the main hall and Daishi Hall depicts the Pure Land and hell."
+    ]
+  },
+  "48sairinji": {
+    "route": [
+      "門から十一面観音をまつる本堂へ。寺の移転を伝える縁起を読んでから、境内の通路で門と堂の屋根の重なりを見てみましょう。",
+      "由山門走向供奉十一面觀音的本堂。先讀遷寺沿革，再在通道上觀察山門與堂宇屋頂如何交疊。",
+      "Walk from the gate to the main hall dedicated to Eleven-faced Kannon. Read the account of the temple’s relocation, then use the path to look at the overlapping roofs."
+    ]
+  },
+  "49jodoji": {
+    "route": [
+      "本堂へ進み、空也ゆかりの案内と堂に伝わる落書きの解説に注目しましょう。堂内の資料は公開状況を確かめ、外観は参道脇で撮れます。",
+      "走到本堂，留意空也相關解說及堂內歷史題記的介紹。堂內資料依開放狀況參觀，建築外觀可在參道側邊拍攝。",
+      "At the main hall, look for interpretation about Kūya and the historic inscriptions. Check what is on view inside and use the side of the approach for exterior photographs."
+    ]
+  },
+  "50hantaji": {
+    "route": [
+      "山門の柱の裏にある遍路の接待にまつわる碑文を探してから、薬師如来をまつる本堂へ。文字を見るときは門の通り道を空けましょう。",
+      "先找山門柱後方記錄接待遍路者的碑文，再前往供奉藥師如來的本堂。停下辨讀文字時，讓出山門通道。",
+      "Look behind the gate pillar for the inscription about hospitality to pilgrims, then head to the Yakushi hall. Stand to one side when stopping to read it."
+    ],
+    "context": [
+      "松山城や市街を見渡す高台に建ち、周辺の樹林は景観保護の対象になっています。",
+      "寺院坐落在可眺望松山城與街區的高地，周圍林木受到景觀保護。",
+      "The temple stands above the city with views towards Matsuyama Castle. The surrounding woods form a protected landscape."
+    ]
+  },
+  "51ishiteji": {
+    "route": [
+      "参道から仁王門、本堂の順に進みます。門の屋根と柱の太さを見比べ、入口の経文を刻んだ石は通路から観察しましょう。",
+      "沿參道依序走過仁王門和本堂。觀察大門的屋頂與粗柱，入口刻有經文的石頭則從通道觀看。",
+      "Follow the approach through the Niō Gate to the main hall. Compare the gate roof and heavy pillars, then look for the sutra-inscribed stone from the path."
+    ]
+  },
+  "52taisanji": {
+    "route": [
+      "仁王門から上り、本堂と聖徳太子堂を順に見ます。途中で振り返ると門と山の位置関係が分かります。撮影は傾斜や段差を外した場所から。",
+      "從仁王門向上走，依序看本堂和聖德太子堂。途中回望可看出門與山勢的關係，拍照時避開斜坡與階梯。",
+      "Climb from the Niō Gate to the main hall and the hall dedicated to Prince Shōtoku. Look back to see how the gate sits on the hillside and stop for photos on level ground."
+    ],
+    "context": [
+      "1305年の本堂は国宝です。仁王門と見比べると、どちらにも入母屋の瓦屋根が見られます。",
+      "1305年的本堂是日本國寶。與仁王門相比，可看到兩者同採歇山式瓦頂。",
+      "The 1305 main hall is a National Treasure. Compare its tiled hip-and-gable roof with the form of the Niō Gate."
+    ]
+  },
+  "53enmyoji": {
+    "route": [
+      "本堂と観音堂をたどり、キリシタン石塔と龍の彫刻の案内を探しましょう。境内の彫刻を撮るときは柱や石を触らず、外側から構図を取ってください。",
+      "走過本堂與觀音堂，找基督徒石碑與龍雕的解說。取景時從外側拍攝，請勿觸碰柱子或石碑。",
+      "Visit the main and Kannon halls and look for signs pointing out the Christian stone monument and dragon carving. Frame the details without touching pillars or stonework."
+    ],
+    "context": [
+      "キリシタン石塔は大師堂の左の塀際にあります。龍の彫刻は本堂の上部にあります。",
+      "基督徒石碑位於大師堂左側牆邊，龍雕則在本堂上方。",
+      "Look for the Christian stone monument beside the wall to the left of Daishi Hall and the dragon carving high on the main hall."
+    ]
+  },
+  "bansuiso": {
+    "route": [
+      "坂道を上って正面玄関へ。1922年の洋館は、玄関の正面と脇から見るとフランス風の屋根と窓の配置がよく分かります。",
+      "沿坡道上到正門。從正面與側面觀察這棟1922年的洋館，可看清法式屋頂與窗戶的排列。",
+      "Walk uphill to the entrance. Compare the frontage and an oblique view of the 1922 villa to see the French-style roofline and how the windows are spaced."
+    ],
+    "manager": [
+      "愛媛県の施設で、指定管理者は株式会社ウインです。",
+      "此處為愛媛縣設施，由株式會社ウイン擔任指定管理者。",
+      "Ehime Prefecture’s designated manager for the villa is Win Co., Ltd."
+    ],
+    "source": "https://www.pref.ehime.jp/page/7594.html"
+  },
+  "ehime-art-museum": {
+    "route": [
+      "堀之内から美術館へ入り、展示室の前後に窓のある通路にも目を向けてください。作品撮影の可否は展示ごとに確認し、建物は前庭から撮れます。",
+      "由堀之內進入美術館，參觀展間前後可留意帶窗的廊道。各展覽的作品攝影規則請分別確認，外觀可從館前拍攝。",
+      "Approach through Horinouchi and look for the window-lined passage between gallery visits. Check the rules for each exhibition and use the forecourt for architecture photos."
+    ],
+    "manager": [
+      "愛媛県立の美術館です。展示や施設利用は美術館にお問い合わせください。",
+      "這是愛媛縣立美術館，展覽及設施使用請洽館方。",
+      "This is Ehime’s prefectural art museum. Contact the museum for exhibition and facility enquiries."
+    ],
+    "source": "https://www.ehime-art.jp/",
+    "context": [
+      "現在の美術館は1998年に松山城跡の堀之内で開館しました。1970年に開館した前身館が集めた郷土作家の作品を引き継いでいます。",
+      "現館於1998年在松山城跡的堀之內開館，承接1970年開館的前身收藏，當中包括愛媛地方藝術家的作品。",
+      "The museum opened here in the former castle grounds in 1998. Its collection of local artists grew out of the earlier prefectural museum, which opened in 1970."
+    ]
+  },
+  "dogo-park": {
+    "route": [
+      "道後公園電停から外堀に沿って歩き、開いていれば資料館と復元武家屋敷へ。堀越しに土塁を撮ると中世の防御線が分かります。",
+      "從道後公園電車站沿外壕走，開放時可參觀資料館及復原武士住宅。隔著壕溝拍土壘，可看出中世紀城池的防線。",
+      "Walk along the outer moat from Dogo Koen tram stop, then visit the museum and reconstructed samurai dwellings when open. Frame the earthworks across the moat to show the medieval defences."
+    ],
+    "manager": [
+      "愛媛県立の公園で、指定管理者はコンソーシアムGENKIです。",
+      "這是愛媛縣立公園，指定管理者為 GENKI 聯合體。",
+      "The park is an Ehime Prefecture facility managed by the designated operator, Consortium GENKI."
+    ],
+    "source": "https://www.pref.ehime.jp/page/7594.html"
+  },
+  "isaniwa-shrine": {
+    "route": [
+      "道後の街から石段へ。足元が安定する場所で振り返り、町並みを見てから楼門へ進みます。社殿の屋根は参道の端から見比べましょう。",
+      "從道後街區走到石階。站穩後可回望市街，再往樓門前進。從參道側邊比較社殿相連的屋頂。",
+      "Approach the stone stairway from Dogo and look back over the town from a stable landing before continuing to the gate. Compare the adjoining shrine roofs from the side of the approach."
+    ],
+    "manager": [
+      "参拝や境内の利用については、伊佐爾波神社の社務所にお問い合わせください。",
+      "參拜及境內使用請洽伊佐爾波神社社務所。",
+      "For worship and use of the grounds, contact Isaniwa Shrine’s office."
+    ],
+    "source": "https://isaniwa.official.jp/"
+  },
+  "akiyama-birthplace": {
+    "route": [
+      "大街道から歩行町へ入り、復元された平屋と庭の像を見ます。入口側から低い軒と木造の間口を収めると、住宅の規模が伝わります。",
+      "從大街道轉入步行町，參觀復原平房和庭院雕像。從入口側把低屋簷與木構屋面同框，可看出住屋原有尺度。",
+      "Leave Okaido for Kachimachi and visit the reconstructed single-storey house and garden statues. Frame the low eaves and timber frontage from the entrance side to show the scale of the home."
+    ],
+    "manager": [
+      "旧邸の復元に続き、常盤同郷会が生誕地を管理運営しています。",
+      "舊宅復原後，由常盤同鄉會管理營運這處出生地。",
+      "The Tokiwa Dōkyōkai foundation manages the birthplace and reconstructed house."
+    ],
+    "source": "https://info-faq.city.matsuyama.ehime.jp/faq/show/609?site_domain=default"
+  },
+  "itami-museum": {
+    "route": [
+      "常設展示から中庭を囲む回廊へ進むと、展示室と外の光が切り替わります。撮影できる場所を受付で確認し、許可された位置から軒と中庭を見比べてください。",
+      "從常設展走到圍繞中庭的迴廊，可感受室內外光線轉換。先向櫃檯確認可拍區域，再從允許的位置觀察屋簷與中庭。",
+      "From the permanent gallery, follow the corridor around the courtyard to see how light changes between rooms and outdoors. Ask at reception where photography is allowed before framing the courtyard and eaves."
+    ],
+    "manager": [
+      "公益財団法人ITM伊丹記念財団が記念館を管理運営しています。",
+      "紀念館由公益財團法人 ITM 伊丹紀念財團管理營運。",
+      "The ITM Itami Memorial Foundation operates the museum."
+    ],
+    "source": "https://itami-kinenkan.jp/foundation/index.html"
+  },
+  "hojo-kashima": {
+    "route": [
+      "北条側の待合所で帰りの船を確認して渡り、島の桟橋から海沿いの公開区間を歩きます。船の動線から離れ、海峡と北条の町を一緒に撮れます。",
+      "在北條候船處確認回程船班後上船。抵達島上碼頭後沿公開海岸走，離開船舶動線即可將海峽與北條街景同框。",
+      "Check the return sailing at the Hōjō waiting room. From the island pier, follow open shoreline paths and frame the channel with Hōjō from clear of boarding activity."
+    ],
+    "manager": [
+      "鹿島公園と渡船の案内は松山市が公開しています。入島には北条側の渡船待合所を利用します。",
+      "松山市提供鹿島公園與渡船資訊，登島請由北條側的候船處搭船。",
+      "Matsuyama City publishes park and ferry information. Board the island ferry at the Hōjō waiting room."
+    ],
+    "source": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/kashima/tosen.html",
+    "context": [
+      "港と島の間の短い船旅で、北条の海岸線を水上から眺められます。桟橋に着いたら島側の掲示で立ち入れる範囲を確かめてください。",
+      "港口到鹿島的短程渡船，可從海上回望北條海岸線。抵達碼頭後請按島上的標示確認開放範圍。",
+      "The short ferry crossing gives a view back along Hōjō’s shoreline. At the island pier, check the signs for which paths are open."
+    ]
+  },
+  "shikido": {
+    "route": [
+      "松山市駅から末広町の正宗寺へ。復元した子規の住居は、屋根の高さと玄関の幅に注目すると当時の暮らしの規模が伝わります。展示物は現地の撮影案内を確認してください。",
+      "從松山市站步行到末廣町的正宗寺。參觀復原的子規故居時，可從屋頂高度和門口寬度想像當時的生活尺度。拍展品前請查看現場規則。",
+      "Walk from Matsuyama City Station to Shōsōji in Suehiromachi. Look at the roof height and doorway of Shiki’s reconstructed home to get a sense of its scale. Check the rules before photographing exhibits."
+    ],
+    "manager": [
+      "子規堂は正宗寺の境内にあります。見学については子規堂の窓口にお問い合わせください。",
+      "子規堂位於正宗寺境內，參觀事宜請洽子規堂窗口。",
+      "Shikidō stands within Shōsōji temple grounds. Contact Shikidō for visitor enquiries."
+    ],
+    "source": "https://shikido.ehime.jp/"
+  }
+}

@@ -1,0 +1,148 @@
+---
+import NearbyGuideSection from '../NearbyGuideSection.astro';
+import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const data = {
+  "ja": {
+    "title": "杖ノ淵公園",
+    "desc": "湧水池や遊具のある松山市の杖ノ淵公園。見どころとアクセスをご案内します。",
+    "intro": "松山市南高井町にある湧水と緑の公園です。弘法大師にまつわる伝説にちなんで名付けられました。",
+    "see": "湧水池や親水広場、芝生広場、子供広場を巡れます。地域の保存活動が評価され、湧水は全国名水百選に選ばれました。",
+    "access": "伊予鉄バス「杖ノ淵公園前」下車すぐ。車の場合は園内駐車場を利用できます。時間は季節により異なるため市の案内を確認してください。",
+    "manager": "管理・問い合わせ：松山市公園管理課 089-948-6519。",
+    "visit": "公園の見どころ",
+    "transport": "アクセス",
+    "map": "公園の地図",
+    "faqTitle": "よくある質問",
+    "official": "松山市の公園案内",
+    "city": "市の公園Q&A",
+    "photo": "杖ノ淵公園の遊具",
+    "faq": [
+      [
+        "どこにありますか？",
+        "松山市南高井町にあります。"
+      ],
+      [
+        "何が見られますか？",
+        "湧水池や親水広場、芝生広場があります。"
+      ],
+      [
+        "子ども向けの場所は？",
+        "遊具のある子供広場があります。"
+      ],
+      [
+        "名前の由来は？",
+        "弘法大師にまつわる伝説に由来します。"
+      ],
+      [
+        "バスではどこで降りますか？",
+        "伊予鉄バスの杖ノ淵公園前で下車するとすぐです。"
+      ],
+      [
+        "駐車場はありますか？",
+        "あります。利用時間は季節で異なるため、市の案内をご確認ください。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "title": "杖之淵公園",
+    "desc": "探索松山市杖之淵公園的湧泉池、綠地與遊具，並了解交通。",
+    "intro": "這座位於松山市南高井町的公園以湧泉與綠地為特色，名稱來自與弘法大師有關的傳說。",
+    "see": "可走訪湧泉池、親水廣場、草坪和兒童廣場。由於地方居民的保護行動，這裡的湧泉獲選日本名水百選。",
+    "access": "搭伊予鐵巴士至「杖ノ淵公園前」下車即達。開車可使用園內停車場；時間因季節而異，請查看市府資訊。",
+    "manager": "管理及詢問：松山市公園管理課 089-948-6519。",
+    "visit": "公園看點",
+    "transport": "交通方式",
+    "map": "公園地圖",
+    "faqTitle": "常見問題",
+    "official": "松山市公園資訊",
+    "city": "市府公園問答",
+    "photo": "杖之淵公園遊具",
+    "faq": [
+      [
+        "公園在哪裡？",
+        "位於松山市南高井町。"
+      ],
+      [
+        "有哪些看點？",
+        "園內有湧泉池、親水廣場及草坪。"
+      ],
+      [
+        "有兒童設施嗎？",
+        "兒童廣場設有遊具。"
+      ],
+      [
+        "公園名稱從何而來？",
+        "名稱源自與弘法大師有關的傳說。"
+      ],
+      [
+        "搭巴士在哪裡下車？",
+        "在伊予鐵巴士「杖ノ淵公園前」下車即達。"
+      ],
+      [
+        "有停車場嗎？",
+        "有。開放時間依季節而異，請查看市府資訊。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Jonofuchi Park",
+    "desc": "Explore the spring-fed pond, green space and playground at Jonofuchi Park in Matsuyama.",
+    "intro": "This park in Minamitakaimachi, Matsuyama, is known for its spring water and greenery. Its name comes from a legend associated with Kobo Daishi.",
+    "see": "Walk around the spring-fed pond, waterside area, lawn and children’s playground. Local conservation efforts helped the spring gain recognition among Japan’s selected famous waters.",
+    "access": "Get off at the Iyotetsu bus stop Jonofuchi Koen-mae, directly by the park. Parking is available; check the city’s information for seasonal access hours.",
+    "manager": "Managed by Matsuyama City Parks Division; enquiries: 089-948-6519.",
+    "visit": "Explore the park",
+    "transport": "Getting there",
+    "map": "Park map",
+    "faqTitle": "Frequently asked questions",
+    "official": "City park information",
+    "city": "City parks FAQ",
+    "photo": "Playground at Jonofuchi Park",
+    "faq": [
+      [
+        "Where is the park?",
+        "It is in Minamitakaimachi, Matsuyama."
+      ],
+      [
+        "What can I see?",
+        "The park has a spring-fed pond, a waterside area and a lawn."
+      ],
+      [
+        "Is there a children’s area?",
+        "Yes. The children’s plaza has playground equipment."
+      ],
+      [
+        "Why is it called Jonofuchi?",
+        "The name comes from a legend associated with Kobo Daishi."
+      ],
+      [
+        "Which bus stop should I use?",
+        "The Iyotetsu Jonofuchi Koen-mae stop is immediately by the park."
+      ],
+      [
+        "Is parking available?",
+        "Yes. Parking hours vary by season; consult the city’s information."
+      ]
+    ]
+  }
+}[locale];
+const guide = nearbyGuide('jonofuchi-park');
+const map = nearbyMapUrl(guide.query!);
+const schema={'@context':'https://schema.org','@type':'Park',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/jonofuchi-park.jpg'};
+---
+<BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
+<article class="container nearby-page">
+<nav aria-label="Language"><a href="/nearby/jonofuchi-park/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/jonofuchi-park/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/jonofuchi-park/" lang="en">English</a></nav>
+<h1>{data.title}</h1><p>{data.intro}</p>
+<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+    <figure><img src="/images/nearby/jonofuchi-park.jpg" width="320" height="240" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/jounohuti.html">杖ノ淵公園（遊具） / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
+
+<h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
+<NearbyGuideSection {locale} route={guide.route} />
+    <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+<p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/jounohutikouen.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisetsu/koen/riyou-iji/kouwnqa.html">{data.city} ↗</a></p>
+</article></BaseLayout>
+<style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>
