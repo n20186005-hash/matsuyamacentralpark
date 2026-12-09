@@ -1,4 +1,6 @@
 ---
+import NearbyVisitGuide from '../NearbyVisitGuide.astro';
+import { getNearbyVisit } from '../../data/nearby-visit';
 import NearbyGuideSection from '../NearbyGuideSection.astro';
 import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -10,19 +12,28 @@ const data = {
  en: {title:'Matsuyama Castle Keep',desc:'Explore Matsuyama Castle in Ehime, its keep, stone walls and routes up Mount Katsuyama.',intro:'Matsuyama Castle crowns Mount Katsuyama in central Matsuyama. Its main enclosure and keep sit above the Ninomaru and Horinouchi areas.',see:'Follow the stone walls past turrets and the keep to understand the castle’s layout. Construction began under Kato Yoshiaki in 1602 and is said to have been completed under Gamo Tadatomo.',access:'Take the ropeway or chairlift from Shinonomeguchi to Chojagahira, then walk about ten minutes to the keep entrance. The Shinonomeguchi walking route has steps and drainage channels.',manager:'A Matsuyama City facility. Visitor enquiries: Matsuyama Castle General Office, 089-921-4873.',visit:'What to see',transport:'Getting up the hill',map:'Map of Matsuyama Castle',faqTitle:'Frequently asked questions',official:'Official castle access guide',city:'Matsuyama City: castle ruins',photo:'Matsuyama Castle keep from its entrance, photographed in 2008',faq:[['Is the castle in Matsuyama Central Park?','No. The castle stands on Mount Katsuyama in central Matsuyama, separate from the sports park.'],['What kind of castle is it?','It is a hilltop castle with a main enclosure above the Ninomaru and Sannomaru areas.'],['Does the ropeway reach the keep entrance?','From the upper Chojagahira station, the entrance is about a ten-minute walk.'],['Can I walk up?','Yes. Walking routes include Shinonomeguchi, Kencho-ura, Kuromonguchi and Furumachiguchi.'],['What should walkers watch for?','The Shinonomeguchi route has steps and drainage channels; Kuromonguchi has many stone steps.'],['Where can I check hours and admission?','Consult the official castle guide for the current keep and ropeway information.']]}
 }[locale];
 const guide = nearbyGuide('matsuyama-castle');
+const visit = getNearbyVisit('matsuyama-castle', locale);
 const map = nearbyMapUrl(guide.query!);
-const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/matsuyama-castle.jpg'};
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',streetAddress:visit.address,addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/matsuyama-castle.jpg'};
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
 <nav aria-label="Language"><a href="/nearby/matsuyama-castle/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/matsuyama-castle/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/matsuyama-castle/" lang="en">English</a></nav>
-<h1>{data.title}</h1><p>{data.intro}</p>
-<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+<h1>{data.title}</h1>
+    <NearbyVisitGuide {locale} {visit} {map} part="hero" />
+    <NearbyVisitGuide {locale} {visit} {map} part="intro" />
+    <p>{data.intro}</p>
+<NearbyVisitGuide {locale} {visit} {map} part="tips" />
+    <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
+    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
     <figure><img src="/images/nearby/matsuyama-castle.jpg" width="1275" height="853" alt={data.photo} /><figcaption>{data.photo} — <a href="https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E5%B1%B1%E5%9F%8E%E5%A4%A9%E5%AE%88_(2372910004).jpg">Yamaguchi Yoshiaki / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p>{locale === "ja" ? "天守と山麓の二之丸史跡庭園は入口も観覧も別です。" : locale === "zh-Hant" ? "天守與山麓的二之丸史跡庭園有不同的入口，須分開參觀。" : "The hilltop keep and the Ninomaru Historical Garden at the foot of the hill have separate entrances and admission."}</p><p><a href={map}>{data.map} ↗</a></p>
-<NearbyGuideSection {locale} route={guide.route} />
+<NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />
+    <NearbyGuideSection {locale} route={guide.route} />
     <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+    <NearbyVisitGuide {locale} {visit} {map} part="faq" />
 <p><a href="https://www.matsuyamajo.jp/guide/access.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kuni/matsuyamajou_ato.html">{data.city} ↗</a></p>
-</article></BaseLayout>
+    <NearbyVisitGuide {locale} {visit} {map} part="end" />
+  </article></BaseLayout>
 <style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

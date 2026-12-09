@@ -1,4 +1,6 @@
 ---
+import NearbyVisitGuide from '../NearbyVisitGuide.astro';
+import { getNearbyVisit } from '../../data/nearby-visit';
 import NearbyGuideSection from '../NearbyGuideSection.astro';
 import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -10,20 +12,29 @@ const data = {
  en: {title:'Matsuyama General Park', description:'Explore Matsuyama General Park, its viewpoints, gardens and playgrounds, with directions and visitor information.', intro:'In Matsuyama’s Asahigaoka district, this green park offers city views. It is a different place from Matsuyama Central Park.', highlights:'Look across the city from the observation plaza, then explore Sakura Hill, the camellia garden and Botchan Dream Land. Seasonal flowers and playgrounds give families plenty to see.', travel:'From Kinuyama or Nishi-Kinuyama Station on the Iyotetsu Takahama Line, walk about 15 minutes to the north entrance. From the Matsuyama Sogo Koen-mae bus stop, walk about five minutes to the east entrance. Drivers can enter from National Route 196.', manager:'Park management office: 089-923-9439', visit:'Things to see', access:'Getting there', map:'Park map', faqTitle:'Frequently asked questions', source:'Matsuyama City park information', photo:'Observation tower, photographed in 2008', faq:[['Is this Matsuyama Central Park?','No. Matsuyama General Park is a separate park in Asahigaoka, with a viewpoint and playgrounds.'],['What can I see?','The park has an observation plaza, Sakura Hill and a camellia garden.'],['Can children play here?','Yes. Botchan Dream Land and a children’s plaza are among the facilities.'],['Which train stations are nearby?','Kinuyama and Nishi-Kinuyama stations are about a 15-minute walk from the north entrance.'],['Where should I get off the bus?','Matsuyama Sogo Koen-mae is about a five-minute walk from the east entrance.'],['How do I arrive by car?','Use the east entrance from National Route 196. Parking hours vary by season and event; check the city’s information.']]}
 }[locale];
 const guide = nearbyGuide('matsuyama-general-park');
+const visit = getNearbyVisit('matsuyama-general-park', locale);
 const map = nearbyMapUrl(guide.query!);
 const schema={'@context':'https://schema.org','@type':'Park',name:data.title,description:data.description,url:new URL(Astro.url.pathname, 'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'松山市',addressRegion:'愛媛県',addressCountry:'JP'}, image:'https://matsuyamacentralpark.com/images/nearby/matsuyama-general-park.jpg'};
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.description} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
   <article class="container nearby-page">
     <nav aria-label="Language"><a href="/nearby/matsuyama-general-park/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/matsuyama-general-park/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/matsuyama-general-park/" lang="en">English</a></nav>
-    <h1>{data.title}</h1><p class="lead">{data.intro}</p>
-    <NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.highlights} />
+    <h1>{data.title}</h1>
+    <NearbyVisitGuide {locale} {visit} {map} part="hero" />
+    <NearbyVisitGuide {locale} {visit} {map} part="intro" />
+    <p class="lead">{data.intro}</p>
+    <NearbyVisitGuide {locale} {visit} {map} part="tips" />
+    <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
+    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
     <figure><img src="/images/nearby/matsuyama-general-park.jpg" width="2816" height="2112" alt={data.photo} /><figcaption>{data.photo} — <a href="https://commons.wikimedia.org/wiki/File:Matsuyama_Central_Park1(Matsuyama_City).JPG">Jyo81 / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
     <h2>{data.access}</h2><p>{data.travel}</p><p><a href={map}>{data.map} ↗</a></p>
+    <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.highlights} />
     <NearbyGuideSection {locale} route={guide.route} />
     <h2>{data.faqTitle}</h2>{data.faq.map(([q,a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    <NearbyVisitGuide {locale} {visit} {map} part="faq" />
     <p><a href="https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/sougoukouen.html">{data.source} ↗</a></p>
+      <NearbyVisitGuide {locale} {visit} {map} part="end" />
   </article>
 </BaseLayout>
 <style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>

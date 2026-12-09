@@ -1,0 +1,1572 @@
+{
+  "matsuyama-castle": {
+    "type": "castle",
+    "base": "center",
+    "address": [
+      "松山市丸之内1",
+      "松山市丸之內1號",
+      "1 Marunouchi, Matsuyama"
+    ],
+    "phone": "089-921-4873",
+    "source": "https://www.matsuyamajo.jp/guide/",
+    "texts": [
+      {
+        "tag": "勝山の本丸で石垣と天守をたどる",
+        "hours": "9:00–17:00。8月は17:30、12・1月は16:30まで。天守入場は閉場30分前まで。12月第3水曜休み。",
+        "price": "天守は大人520円、小学生160円。本丸広場は無料、ロープウェイ・リフトは別料金。",
+        "arrival": "大街道電停から東雲口へ。山頂駅の長者ヶ平から天守入口は徒歩約10分。",
+        "steps": [
+          "東雲口からロープウェイで長者ヶ平へ",
+          "石垣と門を抜けて本丸広場を横断",
+          "天守へ入り、窓から城下を見渡す"
+        ],
+        "notice": "ロープウェイ往復は大人520円、小学生260円。小学生未満はロープウェイを利用します。リフトは雨天時に運休することがあります。",
+        "question": "小さな子ども連れならリフトとロープウェイのどちら？"
+      },
+      {
+        "tag": "在勝山本丸沿著石垣走向天守",
+        "hours": "9:00–17:00，8月延至17:30，12月及1月提早至16:30。天守最後入場為閉場前30分鐘，12月第三個週三休館。",
+        "price": "天守成人520日圓，小學生160日圓。本丸廣場免費，纜車及吊椅另收費。",
+        "arrival": "從大街道電車站走到東雲口，山頂站長者平至天守入口約步行10分鐘。",
+        "steps": [
+          "由東雲口搭纜車到長者平",
+          "穿過石垣與城門，走過本丸廣場",
+          "進入天守，從窗邊俯瞰城下町"
+        ],
+        "notice": "纜車來回成人520日圓，小學生260日圓。未達小學年齡的兒童請搭纜車。吊椅遇雨可能停駛。",
+        "question": "帶幼兒應該搭吊椅還是纜車？"
+      },
+      {
+        "tag": "Stone gateways lead to the historic keep above Matsuyama",
+        "hours": "9:00–17:00; until 17:30 in August and 16:30 in December and January. Last keep entry 30 minutes before closing. Closed the third Wednesday of December.",
+        "price": "Keep: ¥520 adults, ¥160 elementary school. Honmaru Square is free; ropeway and chairlift tickets are separate.",
+        "arrival": "Walk from Okaido tram stop to Shinonomeguchi. The keep is about ten minutes on foot from the upper Chojagahira station.",
+        "steps": [
+          "Take the ropeway from Shinonomeguchi to Chojagahira",
+          "Follow the stone gates to Honmaru Square",
+          "Visit the keep and look down on the castle town from its windows"
+        ],
+        "notice": "Ropeway return tickets cost ¥520 adults and ¥260 elementary school. Younger children use the ropeway. Rain can suspend the chairlift.",
+        "question": "Which ride should I use with children too young for the chairlift?"
+      }
+    ]
+  },
+  "ninomaru-garden": {
+    "type": "garden",
+    "base": "center",
+    "address": [
+      "松山市丸之内5",
+      "松山市丸之內5號",
+      "5 Marunouchi, Matsuyama"
+    ],
+    "phone": "089-921-2000",
+    "source": "https://www.matsuyamajo.jp/guide/ninomaru.html",
+    "texts": [
+      {
+        "tag": "水と砂利の線で読み解く藩主の屋敷跡",
+        "hours": "9:00–17:00。8月17:30まで、12・1月16:30まで。入園は閉園30分前まで。12月第3水曜休園。",
+        "price": "大人200円、小学生100円。天守の観覧券とは別です。",
+        "arrival": "県庁前電停から山麓の庭園入口へ徒歩約5分。",
+        "steps": [
+          "北側の柑橘・草花園から入る",
+          "大井戸の遺構で屋敷の生活を想像する",
+          "流水園で水面と砂利の区画を見比べ、東の林泉庭へ"
+        ],
+        "notice": "天守と庭園の入口は山頂と山麓に分かれます。両方回る日は庭園から一度街側へ出て、次の登城ルートを選びましょう。",
+        "question": "天守と庭園の入口は同じですか？"
+      },
+      {
+        "tag": "在水面與礫石的線條中辨認藩主宅邸",
+        "hours": "9:00–17:00，8月延至17:30，12月及1月至16:30。閉園前30分鐘停止入場，12月第三個週三休園。",
+        "price": "成人200日圓，小學生100日圓。天守須另購票。",
+        "arrival": "從縣廳前電車站走到山麓庭園入口約5分鐘。",
+        "steps": [
+          "先走過北側的柑橘與草花園",
+          "在大井戶遺構想像昔日宅邸生活",
+          "觀察流水園的水面及碎石區，再走到東側林泉庭"
+        ],
+        "notice": "天守入口在山頂，庭園入口在山麓。安排同日參觀時，可先回到街道再選擇下一段登城路線。",
+        "question": "天守與庭園是從同一個入口進去嗎？"
+      },
+      {
+        "tag": "Water and gravel trace the former lord’s residence",
+        "hours": "9:00–17:00; until 17:30 in August and 16:30 in December and January. Last entry 30 minutes before closing. Closed the third Wednesday of December.",
+        "price": "¥200 adults, ¥100 elementary school. Keep admission is separate.",
+        "arrival": "Five minutes on foot from Kencho-mae tram stop to the garden gate at the foot of the hill.",
+        "steps": [
+          "Enter by the northern citrus and flower garden",
+          "Stop at the excavated well to picture household life",
+          "Follow the patterns of water and gravel to the eastern pond garden"
+        ],
+        "notice": "The garden entrance is at the foot of the hill; the keep is at the top. If visiting both, return to the street before picking your route uphill.",
+        "question": "Do the keep and the garden share an entrance?"
+      }
+    ]
+  },
+  "saka-no-ue-museum": {
+    "type": "museum",
+    "base": "center",
+    "address": [
+      "松山市一番町3丁目20",
+      "松山市一番町3丁目20",
+      "3-20 Ichibancho, Matsuyama"
+    ],
+    "phone": "089-915-2600",
+    "source": "https://www.sakanouenokumomuseum.jp/guide/open/",
+    "texts": [
+      {
+        "tag": "三角形の建築を歩き、明治の松山に出会う",
+        "hours": "9:00–18:30、入館18:00まで。通常月曜休館。振替開館と展示替えは公式カレンダーへ。",
+        "price": "一般500円、65歳以上・高校生250円、中学生以下無料。2階の無料エリアあり。",
+        "arrival": "大街道電停から一番町の入口へ徒歩約2分。",
+        "steps": [
+          "2階の案内で展示と音声ガイドを選ぶ",
+          "スロープを上がりながら明治の松山をたどる",
+          "下りには逆三角形の構造と窓の位置を意識して歩く"
+        ],
+        "notice": "音声ガイドは100円で英語と中国語にも対応。建築の個人撮影と展示物の撮影ではルールが異なり、フラッシュと三脚は使えません。",
+        "question": "英語・中国語の音声ガイドはありますか？"
+      },
+      {
+        "tag": "沿三角形建築的坡道探索明治松山",
+        "hours": "9:00–18:30，最後入館18:00。通常週一休館，補開館及換展日期請查行事曆。",
+        "price": "一般500日圓，65歲以上及高中生250日圓，國中以下免費。二樓設免費區域。",
+        "arrival": "從大街道電車站步行約2分鐘到一番町入口。",
+        "steps": [
+          "到二樓服務台選擇展覽及語音導覽",
+          "沿坡道逐層參觀明治松山的展覽",
+          "下行時觀察倒三角結構與窗戶配置"
+        ],
+        "notice": "語音導覽100日圓，提供英語及中文。建築與展品有不同拍攝規則，請勿使用閃光燈與腳架。",
+        "question": "有英語或中文語音導覽嗎？"
+      },
+      {
+        "tag": "Follow the ramps of a triangular museum into Meiji-era Matsuyama",
+        "hours": "9:00–18:30, last entry 18:00. Usually closed Mondays. See the calendar for alternative opening days and exhibition changeovers.",
+        "price": "¥500 general, ¥250 ages 65+ and high-school students, free for junior high and younger. There is a free area on the second floor.",
+        "arrival": "Walk about two minutes from Okaido tram stop to the Ichibancho entrance.",
+        "steps": [
+          "Choose your exhibition and audio guide at second-floor information",
+          "Follow the ramps through displays on Meiji-era Matsuyama",
+          "On the way down, notice the inverted triangular structure and its windows"
+        ],
+        "notice": "Audio guides cost ¥100 and include English and Mandarin. Architecture and exhibit photography have different rules, and flash and tripods are prohibited.",
+        "question": "Can I use an English or Mandarin audio guide?"
+      }
+    ]
+  },
+  "dogo-onsen-honkan": {
+    "type": "bath",
+    "base": "dogo",
+    "address": [
+      "松山市道後湯之町5-6",
+      "松山市道後湯之町5-6",
+      "5-6 Dogo Yunomachi, Matsuyama"
+    ],
+    "phone": "089-921-5141",
+    "source": "https://dogo.jp/onsen/honkan",
+    "texts": [
+      {
+        "tag": "木造の屋根が重なる明治の共同浴場",
+        "hours": "神の湯階下6:00–23:00（札止め22:30）。上階のコースは受付終了時刻が異なります。",
+        "price": "神の湯階下は大人700円・小人350円。神の湯二階1,300円・650円、霊の湯二階2,000円・1,000円、霊の湯三階個室2,500円・1,250円。大人は12歳以上、小人は2～11歳。",
+        "arrival": "道後温泉電停から放生園と商店街を通り、本館西側入口へ。",
+        "steps": [
+          "電停前の放生園から商店街を抜ける",
+          "広場で屋根と振鷺閣を眺める",
+          "西側の受付で入浴のみか休憩付きかを選ぶ"
+        ],
+        "notice": "入浴は西側の受付へ。専用個室や又新殿の単独見学など、予約対象の利用は公式の予約案内から手配できます。",
+        "question": "到着したらどこで入浴券を買いますか？",
+        "extendedHours": "二階席は6:00–22:00（札止め21:00）、霊の湯三階個室は6:00–22:00（札止め20:30）。"
+      },
+      {
+        "tag": "在層疊木造屋頂下泡明治時期的公共浴場",
+        "hours": "神之湯樓下6:00–23:00，最後售票22:30。樓上各方案的截止時間不同。",
+        "price": "神之湯樓下成人700日圓、兒童350日圓。神之湯二樓1,300／650日圓，靈之湯二樓2,000／1,000日圓，靈之湯三樓個室2,500／1,250日圓。成人為12歲以上，兒童為2–11歲。",
+        "arrival": "從道後溫泉電車站走過放生園與商店街，到本館西側入口。",
+        "steps": [
+          "從站前放生園走進商店街",
+          "在廣場看層疊屋頂與振鷺閣",
+          "到西側售票處選單純入浴或含休息室的方案"
+        ],
+        "notice": "入浴請到西側售票處。專用包廂及又新殿單獨參觀等可預約項目，依官方預約資訊辦理。",
+        "question": "抵達後在哪裡買入浴券？",
+        "extendedHours": "二樓休息席6:00–22:00，最後售票21:00。靈之湯三樓個室6:00–22:00，最後售票20:30。"
+      },
+      {
+        "tag": "Soak beneath the layered roofs of a Meiji-era bathhouse",
+        "hours": "Ground-floor Kami-no-Yu: 6:00–23:00, last ticket 22:30. Upper-floor courses have different ticket cutoffs.",
+        "price": "Ground floor: ¥700 adult and ¥350 child. Kami-no-Yu second floor: ¥1,300 / ¥650. Tama-no-Yu second floor: ¥2,000 / ¥1,000; third-floor room: ¥2,500 / ¥1,250. Adult rates apply from age 12 and child rates from ages 2–11.",
+        "arrival": "From Dogo Onsen tram stop, pass Hojoen Plaza and the shopping arcade to the west entrance.",
+        "steps": [
+          "Start at Hojoen Plaza and walk through the arcade",
+          "Pause in the plaza for the layered roofs and drum tower",
+          "At the west ticket counter, choose a bath-only or lounge course"
+        ],
+        "notice": "Use the west entrance for baths. The official booking guide covers eligible options such as private rooms and the standalone Yushinden tour.",
+        "question": "Where do I buy a bath ticket when I arrive?",
+        "extendedHours": "Second-floor courses: 6:00–22:00, last ticket 21:00. Tama-no-Yu third-floor room: 6:00–22:00, last ticket 20:30."
+      }
+    ]
+  },
+  "matsuyama-general-park": {
+    "type": "park",
+    "base": "rail",
+    "address": [
+      "松山市朝日ヶ丘1丁目",
+      "松山市朝日丘1丁目",
+      "Asahigaoka 1-chome, Matsuyama"
+    ],
+    "phone": "089-923-9439",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/sougoukouen.html",
+    "texts": [
+      {
+        "tag": "丘の展望塔から、松山の街と遠くの山を眺める",
+        "hours": "園路は24時間。展望塔9:00–17:00、7～9月は21:00まで。駐車場は入口ごとに案内あり。",
+        "price": "入園・駐車場無料。",
+        "arrival": "衣山・西衣山駅から北入口へ徒歩約15分。東入口へは伊予鉄バス10番線下車後約5分。",
+        "steps": [
+          "東入口から園路を上る",
+          "城のような展望施設から松山城と市街を探す",
+          "坊っちゃん夢ランドへ下り、帰りの入口を確認する"
+        ],
+        "notice": "園路には坂があります。幼児連れならちびっこ広場、遊具を目当てに行くなら坊っちゃん夢ランドを先に決めると歩く区間を選びやすくなります。",
+        "question": "子ども連れに合う広場はどこですか？"
+      },
+      {
+        "tag": "走上山丘展望塔，看松山市街與遠山",
+        "hours": "園路24小時開放。展望塔9:00–17:00，7–9月延至21:00。各入口停車場時段依公告。",
+        "price": "入園及停車免費。",
+        "arrival": "從衣山或西衣山站步行約15分鐘到北入口。搭伊予鐵10號巴士下車後，步行約5分鐘到東入口。",
+        "steps": [
+          "從東入口沿園路上坡",
+          "在城堡般的展望設施尋找松山城與市區",
+          "下行到坊少爺夢樂園，確認回程使用的入口"
+        ],
+        "notice": "園路有坡度。帶幼兒可先選幼兒遊樂廣場，想玩大型遊具就以坊少爺夢樂園為目的地，再安排步行距離。",
+        "question": "帶小孩適合去哪個廣場？"
+      },
+      {
+        "tag": "A hilltop tower above Matsuyama’s skyline",
+        "hours": "Park paths open 24 hours. Lookout tower: 9:00–17:00, until 21:00 in July–September. Car park hours are posted by entrance.",
+        "price": "Free park entry and parking.",
+        "arrival": "Walk about 15 minutes from Kinuyama or Nishi-Kinuyama to the north entrance. Bus 10 offers a stop about five minutes from the east entrance.",
+        "steps": [
+          "Take the uphill path from the east entrance",
+          "Find the castle and city streets from the castle-like lookout",
+          "Continue down to Botchan Dream Land and check your exit route"
+        ],
+        "notice": "The park is hilly. Pick the toddlers’ plaza or Botchan Dream Land as your playground destination before deciding how much to walk.",
+        "question": "Which playground suits my children?"
+      }
+    ]
+  },
+  "shiki-museum": {
+    "type": "museum",
+    "base": "dogo",
+    "address": [
+      "松山市道後公園1-30",
+      "松山市道後公園1-30",
+      "1-30 Dogo Koen, Matsuyama"
+    ],
+    "phone": "089-931-5566",
+    "source": "https://shiki-museum.com/visit/traveler.php",
+    "texts": [
+      {
+        "tag": "子規の言葉から見直す松山と俳句",
+        "hours": "5～10月9:00–18:00、11～4月9:00–17:00。最終入館は閉館30分前。休館は公式カレンダーへ。",
+        "price": "常設展は大人500円、65歳以上250円（証明書提示）、高校生以下無料。特別展は別料金の場合あり。",
+        "arrival": "道後温泉電停から道後公園の側の博物館へ徒歩約5分。",
+        "steps": [
+          "常設展で子規の松山時代を知る",
+          "近代俳句・短歌と晩年の資料をたどる",
+          "1階の短編映画を見て道後公園へ出る"
+        ],
+        "notice": "100円の音声ガイドには英語・中国語があります。車いすで2階から3階へ移動するときは、館内の呼出ボタンで案内を頼めます。",
+        "question": "音声ガイドと車いすでの移動について知りたいです。"
+      },
+      {
+        "tag": "沿著子規的文字重新認識松山與俳句",
+        "hours": "5–10月9:00–18:00，11–4月9:00–17:00。閉館前30分鐘停止入館，休館日請查館方行事曆。",
+        "price": "常設展成人500日圓，65歲以上250日圓（須出示證明），高中以下免費。特展可能另收費。",
+        "arrival": "從道後溫泉電車站步行約5分鐘，抵達道後公園旁的博物館。",
+        "steps": [
+          "先在常設展了解子規的松山時期",
+          "沿展線看近代俳句、短歌及晚年資料",
+          "到一樓看片後走回道後公園"
+        ],
+        "notice": "100日圓語音導覽提供英語與中文。使用輪椅在二、三樓之間移動，可用館內呼叫鈕請工作人員協助。",
+        "question": "館內有語音導覽和輪椅移動協助嗎？"
+      },
+      {
+        "tag": "Meet Matsuyama and modern haiku through Shiki’s words",
+        "hours": "May–October 9:00–18:00; November–April 9:00–17:00. Last entry 30 minutes before closing. Check the museum calendar for closure days.",
+        "price": "Permanent exhibition: ¥500 adults, ¥250 age 65+ with ID, free for high-school students and younger. Special exhibitions may have separate fees.",
+        "arrival": "Walk about five minutes from Dogo Onsen tram stop to the museum by Dogo Park.",
+        "steps": [
+          "Start with Shiki’s Matsuyama years in the permanent gallery",
+          "Follow the displays on modern haiku, tanka and his later life",
+          "Watch the short film on the first floor before continuing to Dogo Park"
+        ],
+        "notice": "The ¥100 audio guide includes English and Chinese. Wheelchair users can use the call button for assistance between floors two and three.",
+        "question": "Are there audio guides and wheelchair assistance?"
+      }
+    ]
+  },
+  "jonofuchi-park": {
+    "type": "park",
+    "base": "south",
+    "address": [
+      "松山市南高井町1346-1",
+      "松山市南高井町1346-1",
+      "1346-1 Minami-Takaimachi, Matsuyama"
+    ],
+    "phone": "089-948-6519",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/jounohutikouen.html",
+    "texts": [
+      {
+        "tag": "湧き水の池を中心に歩く水辺の公園",
+        "hours": "園地は24時間。駐車場は4～9月8:00–19:00、10～3月8:00–18:00。",
+        "price": "入園無料。",
+        "arrival": "伊予鉄バス杖ノ淵公園前で下車。",
+        "steps": [
+          "入口から湧水池へ",
+          "池の色を見ながら芝生広場へ",
+          "子供広場を回って入口に戻る"
+        ],
+        "notice": "弘法大師の伝承にちなむ湧水は1985年に名水百選へ。水辺では小さな子どもから目を離さず、飲み水は持参しましょう。",
+        "question": "水辺を歩くときに気をつけることは？"
+      },
+      {
+        "tag": "繞著湧泉池散步的親水公園",
+        "hours": "園地24小時開放。停車場4–9月8:00–19:00，10–3月8:00–18:00。",
+        "price": "免費入園。",
+        "arrival": "搭伊予鐵巴士到杖之淵公園前下車。",
+        "steps": [
+          "由入口走到湧泉池",
+          "沿池看水色變化再到草坪",
+          "走過兒童遊樂區後回到入口"
+        ],
+        "notice": "湧泉與弘法大師傳說有關，1985年入選日本名水百選。靠近水邊請照看幼童，飲用水自行攜帶。",
+        "question": "在水邊散步要注意什麼？"
+      },
+      {
+        "tag": "A spring-fed pond at the heart of a neighbourhood park",
+        "hours": "Park grounds open 24 hours. Parking: 8:00–19:00 April–September, 8:00–18:00 October–March.",
+        "price": "Free entry.",
+        "arrival": "Take an Iyotetsu bus to Jonofuchi Koen-mae.",
+        "steps": [
+          "Walk from the entrance to the spring-fed pond",
+          "Follow the changing colour of the water toward the lawn",
+          "Loop past the children’s play area to the entrance"
+        ],
+        "notice": "The spring is linked to a Kōbō Daishi story and joined Japan’s 100 celebrated waters in 1985. Keep children close at the water’s edge and bring drinking water.",
+        "question": "What should I know before walking by the spring?"
+      }
+    ]
+  },
+  "botchan-clock": {
+    "type": "clock",
+    "base": "dogo",
+    "address": [
+      "松山市道後湯之町6-7",
+      "松山市道後湯之町6-7",
+      "6-7 Dogo Yunomachi, Matsuyama"
+    ],
+    "phone": "089-948-6556",
+    "source": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/karakuri.html",
+    "texts": [
+      {
+        "tag": "駅前に現れる『坊っちゃん』の登場人物",
+        "hours": "8:00–22:00、通常1時間ごと。土日祝や指定期間は30分ごと。",
+        "price": "広場から無料で観覧。",
+        "arrival": "道後温泉電停前、放生園の広場。",
+        "steps": [
+          "駅を出て時計の正面が見える位置へ",
+          "塔が開き人形が現れる上段を見る",
+          "演出後に隣の足湯か商店街へ"
+        ],
+        "notice": "時計は本館改築100年の1994年に登場し、振鷺閣がモチーフです。足湯まで回るなら足を拭くタオルがあると便利です。",
+        "question": "上演の後で足湯に寄れますか？"
+      },
+      {
+        "tag": "在車站前看《少爺》人物走出機關鐘",
+        "hours": "8:00–22:00，通常每小時演出。週末、國定假日及指定期間每30分鐘一次。",
+        "price": "可在廣場免費觀賞。",
+        "arrival": "位於道後溫泉電車站前的放生園廣場。",
+        "steps": [
+          "出站後到看得見鐘塔正面的位置",
+          "塔身打開時看上層的人偶",
+          "表演結束後可到旁邊泡足湯或逛商店街"
+        ],
+        "notice": "機關鐘於1994年為本館改建百週年設置，以振鷺閣為造型。要泡足湯可帶一條擦腳的小毛巾。",
+        "question": "看完表演可以順道泡足湯嗎？"
+      },
+      {
+        "tag": "Watch the characters of Botchan appear in the station plaza",
+        "hours": "8:00–22:00, usually hourly. Every half hour on weekends, public holidays and designated dates.",
+        "price": "Free to watch from the plaza.",
+        "arrival": "In Hojoen Plaza, in front of Dogo Onsen tram stop.",
+        "steps": [
+          "Leave the station and find a view of the clock face",
+          "Watch the upper levels as the tower opens and figures emerge",
+          "After the show, stop at the footbath or continue into the arcade"
+        ],
+        "notice": "The clock marked the bathhouse’s 1994 rebuilding centenary and takes its shape from the drum tower. Bring a small towel if you plan to try the footbath.",
+        "question": "Can I use the footbath after the show?"
+      }
+    ]
+  },
+  "mitsu-ferry": {
+    "type": "ferry",
+    "base": "rail",
+    "address": [
+      "松山市三津1丁目（三津側乗り場）",
+      "松山市三津1丁目（三津側登船處）",
+      "Mitsu 1-chome, Matsuyama (Mitsu landing)"
+    ],
+    "phone": "089-951-2149",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/kuko/mituwatasi.html",
+    "texts": [
+      {
+        "tag": "港の向こう岸へ80メートルを結ぶ市営渡船",
+        "hours": "7:00–19:00、毎日随時運航。荒天時は市の運航案内へ。",
+        "price": "乗船無料。",
+        "arrival": "伊予鉄三津駅から三津側へ約15分、港山駅から港山側へ約2分。",
+        "steps": [
+          "三津駅から旧市街を歩く",
+          "桟橋の乗降口を空けて船を待つ",
+          "港山で降りて駅へ進むか、折り返して三津へ"
+        ],
+        "notice": "自転車は自分で積み降ろしできる場合に持ち込めます。船は時刻表の便を待つ方式ではありません。",
+        "question": "自転車を船に積めますか？"
+      },
+      {
+        "tag": "搭市營渡船橫越80公尺的港口水道",
+        "hours": "每日7:00–19:00隨到隨開，天候不佳時查看松山市運航資訊。",
+        "price": "免費搭乘。",
+        "arrival": "從伊予鐵三津站走到三津側約15分鐘，港山站到港山側約2分鐘。",
+        "steps": [
+          "從三津站穿過老街",
+          "在碼頭等船並讓出上下船動線",
+          "在港山下船後走到車站，或折返三津"
+        ],
+        "notice": "可自行搬上搬下的自行車可以帶上船。渡船在營運時段內按需開航。",
+        "question": "可以把自行車帶上渡船嗎？"
+      },
+      {
+        "tag": "A city ferry crossing 80 metres of harbour",
+        "hours": "Daily, 7:00–19:00, on demand. For rough weather, see the city service notice.",
+        "price": "Free to ride.",
+        "arrival": "About 15 minutes on foot from Mitsu Station to the Mitsu landing, or two minutes from Minatoyama Station to the opposite landing.",
+        "steps": [
+          "Walk through the old streets from Mitsu Station",
+          "Wait at the landing clear of the ramp",
+          "Leave from Minatoyama Station or cross back to Mitsu"
+        ],
+        "notice": "Bicycles can come aboard if you can load and unload yours. The ferry runs on demand during its service hours.",
+        "question": "Can I take a bicycle on the ferry?"
+      }
+    ]
+  },
+  "kazahaya-fuwari": {
+    "type": "roadside",
+    "base": "hojo",
+    "address": [
+      "松山市大浦119",
+      "松山市大浦119",
+      "119 Ōura, Matsuyama"
+    ],
+    "phone": "089-911-7700",
+    "source": "https://www.fuwari.or.jp/",
+    "texts": [
+      {
+        "tag": "地元の食材を選び、海を眺める北条の道の駅",
+        "hours": "物産売場9:00–18:00、12月31日～1月2日休業。レストランは別営業、トイレは24時間。",
+        "price": "立ち寄り無料。買い物と飲食は各売場で支払い。",
+        "arrival": "JR大浦駅から南へ下り、徒歩約10分。車は国道196号から。",
+        "steps": [
+          "物産売場で地元の野菜や魚を探す",
+          "昼食ならレストランの営業を確認",
+          "展望スペースから海岸線を眺める"
+        ],
+        "notice": "平日と休日で昼食の営業時間が異なります。駐車場に急速充電器があり、休憩と充電をまとめられます。",
+        "question": "昼食と車の充電を一緒にできますか？"
+      },
+      {
+        "tag": "在北條選購在地食材，再望瀨戶內海",
+        "hours": "物產賣場9:00–18:00，12月31日至1月2日休業。餐廳時段另計，洗手間24小時開放。",
+        "price": "免費停留，購物與餐飲依各店價格。",
+        "arrival": "從JR大浦站往南下坡約步行10分鐘。開車可由國道196號進入。",
+        "steps": [
+          "先到物產賣場看當地蔬菜魚鮮",
+          "若要午餐，先看餐廳營業時段",
+          "到展望空間眺望海岸線"
+        ],
+        "notice": "平日與假日餐廳營業時段不同。停車場有快充設備，可一併安排休息與充電。",
+        "question": "可以在同一站用餐並替車子充電嗎？"
+      },
+      {
+        "tag": "Local produce and a sea view at Hōjō’s roadside station",
+        "hours": "Market: 9:00–18:00, closed Dec 31–Jan 2. Restaurant hours differ. Toilets are open 24 hours.",
+        "price": "Free to stop. Food and purchases are priced individually.",
+        "arrival": "Walk downhill south from JR Ōura Station for about ten minutes, or drive in from Route 196.",
+        "steps": [
+          "Browse local vegetables and fish in the market",
+          "Check restaurant hours if stopping for lunch",
+          "Head to the lookout area for the coastline"
+        ],
+        "notice": "Lunch hours differ between weekdays and weekends. A rapid EV charger in the car park lets you combine charging with the stop.",
+        "question": "Can I combine a lunch stop with EV charging?"
+      }
+    ]
+  },
+  "issoan": {
+    "type": "heritage",
+    "base": "rail",
+    "address": [
+      "松山市御幸1-435-1",
+      "松山市御幸1-435-1",
+      "1-435-1 Miyuki, Matsuyama"
+    ],
+    "phone": "089-948-6952",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/bunka/issouan.html",
+    "texts": [
+      {
+        "tag": "低い軒の小さな庵で山頭火の足跡をたどる",
+        "hours": "外観見学は自由。室内は土・日・祝に公開し、閉室時刻は季節で変わります。",
+        "price": "通常の見学は無料。貸室は1時間500円。",
+        "arrival": "赤十字病院前電停から御幸へ徒歩約7分。専用駐車場なし。",
+        "steps": [
+          "電停から御幸の通りを歩く",
+          "外から木造平屋の軒と小さな間口を見る",
+          "公開日は室内へ、閉室日はガラス戸越しに中を見る"
+        ],
+        "notice": "俳人・種田山頭火が晩年を過ごした場所です。俳句を軸に回るなら、次に庚申庵を訪ねると時代も作風も違う庵を比べられます。",
+        "question": "俳句にゆかりのある別の庵も回れますか？",
+        "extendedHours": "室内公開日は9:00から。2～6月・9～10月は17:00、7～8月は17:30、11月～1月は16:30まで（12月28日～1月4日を除く）。"
+      },
+      {
+        "tag": "在低屋簷的小庵追尋山頭火的足跡",
+        "hours": "外觀可自由參觀。室內於週六、週日及國定假日開放，閉室時間隨季節調整。",
+        "price": "一般參觀免費。場地租借每小時500日圓。",
+        "arrival": "從紅十字醫院前電車站步行約7分鐘到御幸。無專用停車場。",
+        "steps": [
+          "從電車站走進御幸街區",
+          "從外觀比較木造平房低屋簷與狹小正面",
+          "室內開放時入內，平日可隔著玻璃門觀看"
+        ],
+        "notice": "俳人種田山頭火在此度過晚年。若走俳句路線，可接著參觀庚申庵，比較兩所庵舍的時代與作風。",
+        "question": "附近還能參觀另一處與俳句有關的庵舍嗎？",
+        "extendedHours": "室內開放日自9:00起。2–6月及9–10月至17:00，7–8月至17:30，11–1月至16:30（12月28日至1月4日除外）。"
+      },
+      {
+        "tag": "Follow Santōka’s last years at a low-eaved cottage",
+        "hours": "Exterior viewing is unrestricted. Interior opens Saturdays, Sundays and public holidays with seasonal closing times.",
+        "price": "Ordinary viewing is free. Room hire is ¥500 per hour.",
+        "arrival": "Walk about seven minutes from Red Cross Hospital tram stop to Miyuki. No dedicated car park.",
+        "steps": [
+          "Walk from the tram stop into Miyuki",
+          "View the timber cottage’s low eaves and narrow frontage",
+          "Step inside on an opening day, or look through the glazed door when closed"
+        ],
+        "notice": "Free-verse haiku poet Taneda Santōka spent his final years here. Follow with Koshin-an to compare cottages from different eras and literary traditions.",
+        "question": "Can I combine this visit with another poetry cottage?",
+        "extendedHours": "Indoor viewing starts at 9:00. It ends at 17:00 in February–June and September–October, 17:30 in July–August, and 16:30 in November–January, excluding Dec 28–Jan 4."
+      }
+    ]
+  },
+  "koshinan": {
+    "type": "garden",
+    "base": "rail",
+    "address": [
+      "松山市味酒町2-6-7",
+      "松山市味酒町2-6-7",
+      "2-6-7 Misakemachi, Matsuyama"
+    ],
+    "phone": "089-915-2204",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/bunka/koushinan.html",
+    "texts": [
+      {
+        "tag": "丸窓と庭で江戸の俳諧文化をしのぶ",
+        "hours": "10:00–18:00、11～2月は17:00まで。水曜（祝日は翌日）と12月28日～1月4日休園。",
+        "price": "見学無料。部屋の貸切利用は1時間510円。",
+        "arrival": "宮田町電停から徒歩約4分、JR松山駅から約10分。専用駐車場なし。",
+        "steps": [
+          "宮田町から庭園入口へ",
+          "園路から草庵の丸窓と軒を見る",
+          "復元された井戸と藤のある側を回る"
+        ],
+        "notice": "藤の見頃の目安は4月下旬。茶会や句会で部屋を使う場合は、一般見学と別に申し込みます。",
+        "question": "藤を見に行く時期と、部屋を使う手続きは？"
+      },
+      {
+        "tag": "從圓窗與庭園體會江戶俳諧文化",
+        "hours": "10:00–18:00，11–2月至17:00。週三休園（逢國定假日順延），12月28日至1月4日休園。",
+        "price": "參觀免費。包場使用每小時510日圓。",
+        "arrival": "宮田町電車站約步行4分鐘，JR松山站約10分鐘。無專用停車場。",
+        "steps": [
+          "從宮田町到庭園入口",
+          "由步道看草庵圓窗與屋簷",
+          "繞過復原井戶和種有紫藤的一側"
+        ],
+        "notice": "紫藤通常在4月下旬可賞。茶會或俳句聚會要使用室內時，須另向庭園申請。",
+        "question": "何時可賞紫藤？室內場地怎麼使用？"
+      },
+      {
+        "tag": "A round window and garden recall Edo-period haikai poetry",
+        "hours": "10:00–18:00, until 17:00 November–February. Closed Wednesdays (next day if a holiday) and Dec 28–Jan 4.",
+        "price": "Free to visit. Exclusive room use costs ¥510 per hour.",
+        "arrival": "About four minutes on foot from Miyatacho tram stop or ten from JR Matsuyama Station. No dedicated parking.",
+        "steps": [
+          "Walk from Miyatacho to the garden gate",
+          "Use the path to see the cottage’s round window and eaves",
+          "Pass the restored well and the wisteria side of the garden"
+        ],
+        "notice": "Wisteria typically flowers in late April. A tea gathering or poetry meeting needs separate room booking.",
+        "question": "When does wisteria usually bloom, and how can I use the room for a gathering?"
+      }
+    ]
+  },
+  "rikkuru": {
+    "type": "learning",
+    "base": "south",
+    "address": [
+      "松山市空港通1丁目1-32",
+      "松山市空港通1丁目1-32",
+      "1-1-32 Kukodori, Matsuyama"
+    ],
+    "phone": "089-968-7153",
+    "source": "https://www.city.matsuyama.ehime.jp/shisetsu/kankyo/kankyouj_rikkuru.html",
+    "texts": [
+      {
+        "tag": "修理した家具から考える松山のリユース",
+        "hours": "9:30–18:00。火曜（祝日は翌日）と12月29日～1月3日休館。家具販売は17:30まで。",
+        "price": "入館無料。家具購入や個別の催しは別。",
+        "arrival": "伊予鉄郡中線の土橋・土居田駅から徒歩約10分、竹原町南バス停から約5分。",
+        "steps": [
+          "入口で環境展示を見る",
+          "リユース家具売場で直し方の違いを見比べる",
+          "外のフライブルク友好ハーブ園に出る"
+        ],
+        "notice": "展示は予約不要。講座や体験を目当てに行く場合は、公式の開催日程と申込方法を見てから出発しましょう。",
+        "question": "展示と体験講座はどちらも当日入れますか？"
+      },
+      {
+        "tag": "從修復家具了解松山的循環再利用",
+        "hours": "9:30–18:00，週二休館（逢國定假日順延），12月29日至1月3日休館。家具販售至17:30。",
+        "price": "入館免費，購買家具和個別活動另計。",
+        "arrival": "從伊予鐵郡中線土橋或土居田站步行約10分鐘，竹原町南公車站步行約5分鐘。",
+        "steps": [
+          "在入口看環境教育展示",
+          "比較二手家具的修復方式",
+          "到戶外的弗萊堡友好香草園"
+        ],
+        "notice": "展示可直接參觀。若為講座或體驗而來，先查官方活動日期與報名方式。",
+        "question": "展示及體驗課程都可當天直接參加嗎？"
+      },
+      {
+        "tag": "See how Matsuyama gives repaired furniture another life",
+        "hours": "9:30–18:00. Closed Tuesdays (next day if a holiday) and Dec 29–Jan 3. Furniture sales end at 17:30.",
+        "price": "Free entry. Furniture purchases and individual events are separate.",
+        "arrival": "About ten minutes’ walk from Dobashi or Doida on the Iyotetsu Gunchū Line, or five from Takeharamachi-minami bus stop.",
+        "steps": [
+          "See the environmental exhibits near the entrance",
+          "Compare how items have been repaired in the reuse furniture area",
+          "Step outside to the Freiburg friendship herb garden"
+        ],
+        "notice": "Drop in for the exhibits. For a workshop, use the official event calendar for dates and registration.",
+        "question": "Can I drop in for both the exhibits and workshops?"
+      }
+    ]
+  },
+  "russian-cemetery": {
+    "type": "memorial",
+    "base": "rail",
+    "address": [
+      "松山市御幸1丁目531-2",
+      "松山市御幸1丁目531-2",
+      "1-531-2 Miyuki, Matsuyama"
+    ],
+    "phone": "089-948-6094",
+    "source": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/bochi_noukotsudo/russian_soldiers.html",
+    "texts": [
+      {
+        "tag": "御幸の丘に残る日露戦争の記憶",
+        "hours": "見学は明るい時間帯に。施設の問い合わせは公園管理課へ。",
+        "price": "見学無料。",
+        "arrival": "木屋町電停から御幸へ徒歩約15分。",
+        "steps": [
+          "住宅地の道から墓地入口へ",
+          "通路から北を向いた墓碑の列をたどる",
+          "通路で入口へ戻り、一草庵へ行く場合も公道を使う"
+        ],
+        "notice": "この墓地にはロシア帝国各地出身の捕虜が眠ります。アメリカ兵とドイツ兵の墓碑もあり、墓石の間には入らず通路から静かに見学します。",
+        "question": "ロシア兵以外の墓碑もありますか？"
+      },
+      {
+        "tag": "在御幸山坡回看日俄戰爭留下的記憶",
+        "hours": "建議趁白天參觀。設施相關問題請洽公園管理課。",
+        "price": "免費參觀。",
+        "arrival": "從木屋町電車站步行約15分鐘到御幸。",
+        "steps": [
+          "由住宅區道路走到墓地入口",
+          "在通道看朝北排列的墓碑",
+          "沿通道回到入口，若續訪一草庵請走公用道路"
+        ],
+        "notice": "長眠於此的戰俘來自俄羅斯帝國不同地區。場內亦有美國及德國軍人的墓碑，請留在通道安靜參觀。",
+        "question": "墓地裡也有俄羅斯以外的軍人墓碑嗎？"
+      },
+      {
+        "tag": "A hillside memorial to the Russo-Japanese War",
+        "hours": "Plan the visit in daylight. The city’s Parks Management Division handles site enquiries.",
+        "price": "Free to visit.",
+        "arrival": "About 15 minutes on foot from Kiyacho tram stop to Miyuki.",
+        "steps": [
+          "Walk through the residential streets to the cemetery entrance",
+          "Follow the path beside the north-facing headstones",
+          "Retrace the path to the gate, using public streets if continuing to Isso-an"
+        ],
+        "notice": "Prisoners from across the Russian Empire are buried here, and there are also American and German markers. Visit quietly and stay on the paths.",
+        "question": "Are there markers for soldiers from elsewhere as well?"
+      }
+    ]
+  },
+  "turner-island": {
+    "type": "shore",
+    "base": "rail",
+    "address": [
+      "松山市高浜1丁目沖（陸側から見学）",
+      "松山市高濱1丁目外海（陸側觀賞）",
+      "Off Takahama 1-chome, Matsuyama (view from shore)"
+    ],
+    "phone": "089-948-6603",
+    "source": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kunitouroku/ta-na-tou.html",
+    "texts": [
+      {
+        "tag": "高浜の岸から、『坊っちゃん』に登場する松の島を眺める",
+        "hours": "陸側からの見学。見通しのよい日中に訪れると松の輪郭が見えます。",
+        "price": "岸からの見学は無料。島には上陸できません。",
+        "arrival": "伊予鉄高浜駅から、海沿いの子規句碑付近へ徒歩約7分。",
+        "steps": [
+          "高浜駅から海岸沿いを歩く",
+          "子規の句碑付近で通行を妨げない場所へ",
+          "海越しに島と松を見て来た道を戻る"
+        ],
+        "notice": "島には渡らず、陸側の歩行者が通れる場所から眺めます。海に近づくより、少し長い焦点距離で松の輪郭を切り取ると分かりやすく写ります。",
+        "question": "松の島はどこから撮るとよいですか？"
+      },
+      {
+        "tag": "在高濱岸邊看《少爺》筆下的松樹小島",
+        "hours": "從陸側觀賞，白天能見度良好時較容易辨認島上松樹。",
+        "price": "岸上觀賞免費，禁止登島。",
+        "arrival": "從伊予鐵高濱站步行約7分鐘到海邊的子規俳句碑附近。",
+        "steps": [
+          "由高濱站沿岸步行",
+          "到子規俳句碑附近找不妨礙通行的位置",
+          "隔著水道看小島與松樹，再循原路回站"
+        ],
+        "notice": "請留在岸上行人可通行的地方。想拍清楚松樹輪廓，用較長焦距取景即可。",
+        "question": "從哪裡拍能看清島上松樹？"
+      },
+      {
+        "tag": "See the pine-covered island from Botchan from the Takahama shore",
+        "hours": "View from the mainland in daylight, when the pine silhouette is easiest to see.",
+        "price": "Free shore viewing. Landing on the island is prohibited.",
+        "arrival": "Walk about seven minutes from Iyotetsu Takahama Station to the area near the Shiki haiku monument along the shore.",
+        "steps": [
+          "Follow the shore from Takahama Station",
+          "Find a clear spot by the haiku monument without blocking the path",
+          "Look across to the pines and return the way you came"
+        ],
+        "notice": "Stay in public pedestrian areas on shore. A longer focal length brings out the shape of the pines without moving closer to the water.",
+        "question": "How can I photograph the island’s pines from shore?"
+      }
+    ]
+  },
+  "bansuiso": {
+    "type": "villa",
+    "base": "center",
+    "address": [
+      "松山市一番町3-3-7",
+      "松山市一番町3-3-7",
+      "3-3-7 Ichibancho, Matsuyama"
+    ],
+    "phone": "089-921-3711",
+    "source": "https://bansuisou.org/information/",
+    "texts": [
+      {
+        "tag": "坂の上に残る1922年のフランス風洋館",
+        "hours": "9:00–18:00。月曜休館（祝日は開館）。",
+        "price": "大人400円、小学生から高校生200円、未就学児無料。",
+        "arrival": "大街道電停から坂道を上って徒歩約5分。",
+        "steps": [
+          "坂道から見える屋根の輪郭を眺める",
+          "正面の車寄せと左右の窓を見比べる",
+          "館内では階段踊り場にある帆船のステンドグラスへ"
+        ],
+        "notice": "催しによって公開範囲や料金が変わります。坂に入る前に入館案内を見ておくと、建物の外観と館内を続けて楽しめます。",
+        "question": "催しの日も館内を見られますか？"
+      },
+      {
+        "tag": "坡道盡頭的1922年法式洋館",
+        "hours": "9:00–18:00。週一休館，逢國定假日開館。",
+        "price": "成人400日圓，小學生至高中生200日圓，學齡前兒童免費。",
+        "arrival": "從大街道電車站沿坡道步行約5分鐘。",
+        "steps": [
+          "沿坡道觀察洋館屋頂的輪廓",
+          "到正面比較門廊與兩側窗戶",
+          "入內看樓梯轉角的帆船彩繪玻璃"
+        ],
+        "notice": "活動可能調整開放區域及票價。出發前看館方入館資訊，便於安排外觀與室內參觀。",
+        "question": "有活動時也可以參觀館內嗎？"
+      },
+      {
+        "tag": "A 1922 French-style villa above the city",
+        "hours": "9:00–18:00. Closed Mondays except public holidays.",
+        "price": "¥400 adults, ¥200 elementary through high school, free for preschool children.",
+        "arrival": "From Okaido tram stop, walk uphill for about five minutes.",
+        "steps": [
+          "Watch the roofline come into view on the approach",
+          "Compare the front carriage porch and side windows",
+          "Inside, go to the stair landing for the sailing-ship stained glass"
+        ],
+        "notice": "Events can change room access and pricing. Check the villa’s visitor guide before heading up so you can plan time for both inside and out.",
+        "question": "Can I tour the interior on an event day?"
+      }
+    ]
+  },
+  "ehime-art-museum": {
+    "type": "museum",
+    "base": "center",
+    "address": [
+      "松山市堀之内",
+      "松山市堀之內",
+      "Horinouchi, Matsuyama"
+    ],
+    "phone": "089-932-0010",
+    "source": "https://www.ehime-art.jp/guide",
+    "texts": [
+      {
+        "tag": "城跡の堀之内で、愛媛ゆかりの作品と出会う",
+        "hours": "9:40–18:00（展示室入場17:30まで）。月曜休館。祝日・第1月曜と年末年始は公式カレンダーへ。",
+        "price": "コレクション展は一般340円、高校・大学生230円。中学生以下と65歳以上は無料。企画展は別料金。",
+        "arrival": "南堀端電停から堀之内へ徒歩約3分。",
+        "steps": [
+          "堀沿いから美術館の北側へ",
+          "ガラスの向こうのクスノキを見てから展示室へ",
+          "2階の展望ロビーで城山公園側の景色を見る"
+        ],
+        "notice": "展示ごとに撮影表示を確認。北側の案内で車いすやベビーカーを借りられます。",
+        "question": "ベビーカーを借りたり展示を撮ったりできますか？"
+      },
+      {
+        "tag": "在城址堀之內欣賞愛媛相關藝術作品",
+        "hours": "9:40–18:00，展間最後入場17:30。週一休館，國定假日、每月首個週一及年末年初請查行事曆。",
+        "price": "館藏展一般340日圓，高中及大學生230日圓，國中以下及65歲以上免費。特展另計。",
+        "arrival": "從南堀端電車站步行約3分鐘進入堀之內。",
+        "steps": [
+          "沿護城河走向美術館北側",
+          "穿過可看見樟樹的玻璃大廳後進入展間",
+          "到二樓觀景大廳望向城山公園"
+        ],
+        "notice": "各展覽攝影規則依現場標示。北側服務台可借用輪椅或嬰兒推車。",
+        "question": "可以借用嬰兒推車或拍照嗎？"
+      },
+      {
+        "tag": "Art from Ehime in the former castle grounds",
+        "hours": "9:40–18:00, with gallery entry until 17:30. Closed Mondays; see the calendar for holidays, first Mondays and the year-end break.",
+        "price": "Collection: ¥340 general, ¥230 high school and university, free for junior high and younger and for visitors aged 65+. Special shows are priced separately.",
+        "arrival": "Walk about three minutes into Horinouchi from Minami-Horibata tram stop.",
+        "steps": [
+          "Take the moat path to the north side of the museum",
+          "See the camphor trees through the glass lobby before entering the galleries",
+          "Finish in the second-floor lookout lobby facing Castle Park"
+        ],
+        "notice": "Check the signs for each exhibition’s camera rules. Wheelchairs and strollers can be borrowed at the north entrance information desk.",
+        "question": "Can I borrow a stroller or take photos in the galleries?"
+      }
+    ]
+  },
+  "dogo-park": {
+    "type": "park",
+    "base": "dogo",
+    "address": [
+      "松山市道後公園",
+      "松山市道後公園",
+      "Dogo Koen, Matsuyama"
+    ],
+    "phone": "089-941-1480",
+    "source": "https://dogokouen.jp/access/",
+    "texts": [
+      {
+        "tag": "二重の堀と土塁で読む中世の湯築城",
+        "hours": "園地は24時間。資料館・展示施設は9:00–17:00、月曜（祝日は翌平日）と12月29日～1月3日休館。",
+        "price": "園地と展示施設は無料。駐車場は有料。",
+        "arrival": "道後公園電停を降り、外堀沿いの西口へ。",
+        "steps": [
+          "外堀越しに土塁を見る",
+          "資料館で河野氏の時代を知る",
+          "復元武家屋敷と土塁断面展示を見て外堀へ戻る"
+        ],
+        "notice": "河野氏が拠点とした城跡です。石垣や天守を目印にせず、堀と盛土が囲む範囲を歩いてみましょう。",
+        "question": "湯築城の形は現地でどこを見ると分かりますか？"
+      },
+      {
+        "tag": "沿雙重壕溝與土壘讀懂中世紀湯築城",
+        "hours": "園地24小時開放。資料館及展覽設施9:00–17:00，週一休館，遇國定假日順延至下一個平日，12月29日至1月3日休館。",
+        "price": "園地與展覽免費。停車另收費。",
+        "arrival": "在道後公園電車站下車，沿外壕前往西入口。",
+        "steps": [
+          "從外壕對岸觀察土壘",
+          "到資料館認識河野氏",
+          "看復原武士住宅和土壘剖面，再回到外壕"
+        ],
+        "notice": "這裡曾為河野氏據點。循著壕溝與土壘走，就能辨認古城的範圍。",
+        "question": "在現場看哪裡能辨認湯築城的輪廓？"
+      },
+      {
+        "tag": "Follow the double moat of medieval Yuzuki Castle",
+        "hours": "Park grounds open 24 hours. Museum and exhibits: 9:00–17:00; closed Mondays (next weekday if a holiday) and Dec 29–Jan 3.",
+        "price": "Free park and exhibits. Parking is charged separately.",
+        "arrival": "From Dogo Koen tram stop, follow the outer moat to the west entrance.",
+        "steps": [
+          "Look across the outer moat to the earthworks",
+          "Visit the museum for the Kōno clan’s history",
+          "See the reconstructed samurai residence and rampart cross-section before returning to the moat"
+        ],
+        "notice": "This was a Kōno clan stronghold. Use the moats and raised banks to read the shape of the old fortification.",
+        "question": "What helps me recognise the shape of Yuzuki Castle on site?"
+      }
+    ]
+  },
+  "isaniwa-shrine": {
+    "type": "shrine",
+    "base": "dogo",
+    "address": [
+      "松山市桜谷町173",
+      "松山市櫻谷町173",
+      "173 Sakuradanicho, Matsuyama"
+    ],
+    "phone": "089-947-7447",
+    "source": "https://isaniwa.official.jp/",
+    "texts": [
+      {
+        "tag": "135段の先にある朱塗りの楼門と八幡造",
+        "hours": "ご祈祷・御朱印9:00–17:00、授与所9:00–18:00。",
+        "price": "一般参拝無料。ご祈祷の申込みは社務所へ。",
+        "arrival": "道後温泉電停から参道へ徒歩約5分。社殿までは石段があります。",
+        "steps": [
+          "通りから石段を見上げる",
+          "楼門の手前で道後の町を振り返る",
+          "参拝後に横から本殿の二つの屋根を見る"
+        ],
+        "notice": "現在の社殿は1667年完成。段差を避けたい場合は、社殿裏側の駐車場への進入経路を社務所に尋ねましょう。",
+        "question": "正面の石段を避ける方法はありますか？"
+      },
+      {
+        "tag": "走上135級石階，看朱紅樓門與八幡造",
+        "hours": "祈禱及御朱印9:00–17:00，授與所9:00–18:00。",
+        "price": "一般參拜免費，祈禱申請請洽社務所。",
+        "arrival": "從道後溫泉電車站到參道約5分鐘，通往社殿須走石階。",
+        "steps": [
+          "從街上望向石階",
+          "到樓門前回望道後市街",
+          "參拜後從側面觀察本殿的兩重屋頂"
+        ],
+        "notice": "現存社殿於1667年完工。若需避開石階，可向社務所詢問社殿後方停車場的進入路線。",
+        "question": "行動不便時能避開正面石階嗎？"
+      },
+      {
+        "tag": "Climb 135 stone steps to a vermilion gate and paired roofs",
+        "hours": "Prayer services and goshuin: 9:00–17:00. Amulet counter: 9:00–18:00.",
+        "price": "Ordinary worship is free. Ask the shrine office about prayer services.",
+        "arrival": "Walk about five minutes from Dogo Onsen tram stop to the approach. Stone steps lead to the shrine.",
+        "steps": [
+          "Look up the staircase from street level",
+          "Turn back for a view over Dogo before the gate",
+          "After worship, view the paired roofs from the side"
+        ],
+        "notice": "The present shrine was completed in 1667. For a route avoiding the main staircase, ask the shrine office how to reach the rear car park.",
+        "question": "Is there an approach that avoids the main staircase?"
+      }
+    ]
+  },
+  "akiyama-birthplace": {
+    "type": "heritage",
+    "base": "center",
+    "address": [
+      "松山市歩行町2-3-6",
+      "松山市步行町2-3-6",
+      "2-3-6 Kachimachi, Matsuyama"
+    ],
+    "phone": "089-943-2747",
+    "source": "https://info-faq.city.matsuyama.ehime.jp/faq/show/609?site_domain=default",
+    "texts": [
+      {
+        "tag": "木造平屋からたどる秋山兄弟の少年時代",
+        "hours": "10:00–17:00、最終入館16:40。月曜（祝日は翌火曜）と12月28日～1月3日休館。",
+        "price": "大人300円、高校生以下無料。",
+        "arrival": "大街道電停から歩行町へ徒歩約3分。",
+        "steps": [
+          "復元家屋の間口を見る",
+          "屋内で好古の書と兄弟の写真を読む",
+          "庭の好古騎馬像と真之胸像を見比べる"
+        ],
+        "notice": "2004年に木造平屋として復元されました。坂の上の雲ミュージアムと合わせると、家族の暮らしから時代背景へ視点を広げられます。",
+        "question": "坂の上の雲ミュージアムと回るならどちらを先に？"
+      },
+      {
+        "tag": "從木造平房認識秋山兄弟的少年時代",
+        "hours": "10:00–17:00，最後入館16:40。週一休館（逢國定假日改為週二），12月28日至1月3日休館。",
+        "price": "成人300日圓，高中以下免費。",
+        "arrival": "從大街道電車站步行約3分鐘到步行町。",
+        "steps": [
+          "先看復原木屋的正面",
+          "在室內看好古的書法及兄弟照片",
+          "到庭院比較好古騎馬像與真之胸像"
+        ],
+        "notice": "平房於2004年復原。可搭配坂上之雲博物館，先了解家庭生活，再看兄弟所處的時代。",
+        "question": "若與坂上之雲博物館同遊，先去哪裡？"
+      },
+      {
+        "tag": "A timber home that introduces the Akiyama brothers’ early years",
+        "hours": "10:00–17:00, last entry 16:40. Closed Mondays (Tuesday if Monday is a public holiday) and Dec 28–Jan 3.",
+        "price": "¥300 adults, free for high-school students and younger.",
+        "arrival": "About three minutes from Okaido tram stop into Kachimachi.",
+        "steps": [
+          "Start at the front of the reconstructed timber home",
+          "Read Yoshifuru’s calligraphy and look at family photographs inside",
+          "Compare Yoshifuru’s equestrian statue with Saneyuki’s bust in the garden"
+        ],
+        "notice": "The house was reconstructed in 2004. Pair it with the Saka Museum to go from family life to the wider history of their era.",
+        "question": "How should I pair this visit with the Saka Museum?"
+      }
+    ]
+  },
+  "itami-museum": {
+    "type": "museum",
+    "base": "center",
+    "address": [
+      "松山市東石井1-6-10",
+      "松山市東石井1-6-10",
+      "1-6-10 Higashiishii, Matsuyama"
+    ],
+    "phone": "089-969-1313",
+    "source": "https://itami-kinenkan.jp/guidance/index.html",
+    "texts": [
+      {
+        "tag": "映画監督・伊丹十三の仕事を中庭のある建物でたどる",
+        "hours": "10:00–18:00、最終入館17:30。火曜（祝日は翌日）休館。年末年始と臨時休館は公式カレンダーへ。",
+        "price": "大人800円、高校・大学生500円、中学生以下無料。現金で支払い。",
+        "arrival": "松山市駅から砥部方面の伊予鉄バスで天山橋。下車後徒歩約2分。",
+        "steps": [
+          "常設展で俳優・監督・デザイナーの資料を見る",
+          "中庭に沿う回廊へ出る",
+          "企画展を回り、時間があればカフェへ"
+        ],
+        "notice": "展示は13のテーマに分かれています。先に気になる仕事を一つ選ぶと、短時間でも印象に残る資料を見つけやすくなります。",
+        "question": "短い時間でも常設展を楽しめますか？"
+      },
+      {
+        "tag": "在圍繞中庭的紀念館看伊丹十三的多種身分",
+        "hours": "10:00–18:00，最後入館17:30。週二休館，逢國定假日順延，歲末年初及臨時休館請查館方行事曆。",
+        "price": "成人800日圓，高中及大學生500日圓，國中以下免費。以現金支付。",
+        "arrival": "從松山市站搭往砥部方向的伊予鐵巴士，在天山橋下車後步行約2分鐘。",
+        "steps": [
+          "在常設展看演員、導演和設計師的相關資料",
+          "走到圍繞中庭的迴廊",
+          "參觀特展，有時間再到咖啡館"
+        ],
+        "notice": "常設展分成13個主題。停留時間短時，可先挑一個感興趣的領域。",
+        "question": "停留時間不長，也能逛常設展嗎？"
+      },
+      {
+        "tag": "Explore Jūzō Itami’s work in a museum built around a courtyard",
+        "hours": "10:00–18:00, last entry 17:30. Closed Tuesdays (next day if a holiday). See the museum calendar for year-end and temporary closures.",
+        "price": "¥800 adults, ¥500 high school and university, free for junior high and younger. Cash payment.",
+        "arrival": "From Matsuyama City Station take a Tobe-bound Iyotetsu bus to Amayamabashi, then walk about two minutes.",
+        "steps": [
+          "Start with the actor, director and designer displays",
+          "Follow the corridor around the courtyard",
+          "See the temporary exhibition and stop at the café if time allows"
+        ],
+        "notice": "The permanent exhibition covers 13 themes. Pick one role that interests you first if you have a short visit.",
+        "question": "How can I enjoy the permanent collection on a short visit?"
+      }
+    ]
+  },
+  "hojo-kashima": {
+    "type": "island",
+    "base": "hojo",
+    "address": [
+      "松山市北条辻1605（渡船待合所）",
+      "松山市北條辻1605（渡船候船處）",
+      "1605 Hōjō-tsuji, Matsuyama (ferry waiting room)"
+    ],
+    "phone": "089-992-1375",
+    "source": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/kashima/tosen.html",
+    "texts": [
+      {
+        "tag": "北条から渡船で約3分、瀬戸内の小さな島へ",
+        "hours": "島発の最終便は4～11月20:00、12～3月19:00。出発前に公式時刻表へ。",
+        "price": "往復は大人230円、1歳～小学生と65歳以上120円。島を回る遊覧船は別料金。",
+        "arrival": "JR伊予北条駅から渡船待合所まで徒歩約10分。",
+        "steps": [
+          "北条側で帰りの便を先に確認",
+          "船で島へ渡り、桟橋から案内板へ",
+          "開放中の海沿い区間を歩いて桟橋に戻る"
+        ],
+        "notice": "島の西・北側の海岸区間や山道に通行規制があります。桟橋の掲示と松山市の通行情報に従ってください。",
+        "question": "島を歩く前にどこで通行情報を確認しますか？"
+      },
+      {
+        "tag": "從北條搭三分鐘渡船，走訪瀨戶內海小島",
+        "hours": "島上末班船為4–11月20:00，12–3月19:00。出發前查看官方時刻表。",
+        "price": "來回成人230日圓，1歲至小學生及65歲以上120日圓。環島遊覽船另收費。",
+        "arrival": "從JR伊予北條站步行約10分鐘到渡船候船處。",
+        "steps": [
+          "先在北條側確認回程船班",
+          "登島後從碼頭走到導覽牌",
+          "沿開放的海岸路段步行，再回碼頭"
+        ],
+        "notice": "島西側、北側部分海岸及山徑有限制通行。請按碼頭公告及松山市通行資訊安排。",
+        "question": "登島後在哪裡查看步道通行資訊？"
+      },
+      {
+        "tag": "A three-minute ferry ride from Hōjō to a small Seto Inland Sea island",
+        "hours": "Last island departure: 20:00 April–November and 19:00 December–March. Use the city timetable to plan your crossing.",
+        "price": "Round trip: ¥230 adults, ¥120 ages one through elementary school and visitors aged 65+. Sightseeing cruises are separate.",
+        "arrival": "Walk about ten minutes from JR Iyo-Hōjō Station to the ferry waiting room.",
+        "steps": [
+          "Check your return sailing in Hōjō before boarding",
+          "Cross to the island and read the signs at the pier",
+          "Walk an open stretch of coast and return to the pier"
+        ],
+        "notice": "Sections of the west and north coast and hillside trails have access restrictions. Follow the pier signs and the city’s current notice.",
+        "question": "Where can I check path restrictions before walking?"
+      }
+    ]
+  },
+  "shikido": {
+    "type": "museum",
+    "base": "center",
+    "address": [
+      "松山市末広町16-3",
+      "松山市末廣町16-3",
+      "16-3 Suehiromachi, Matsuyama"
+    ],
+    "phone": "089-945-0400",
+    "source": "https://shikido.ehime.jp/access/",
+    "texts": [
+      {
+        "tag": "三畳の書斎に見る、松山で育った正岡子規",
+        "hours": "9:00–17:00、最終入館16:40。通常は毎日開館。",
+        "price": "一般50円、高校・大学生40円、小・中学生30円。",
+        "arrival": "松山市駅南口から末広町の正宗寺へ徒歩約5分。",
+        "steps": [
+          "正宗寺の境内へ",
+          "子規が17歳まで使った三畳の書斎の再現と資料を見る",
+          "境内に展示された木造客車を見て駅へ戻る"
+        ],
+        "notice": "道後の子規記念博物館とは別の施設です。松山市駅で乗り換える前後の短い立ち寄りにも向きます。",
+        "question": "道後の子規記念博物館と同じ施設ですか？"
+      },
+      {
+        "tag": "從三疊書房看在松山成長的正岡子規",
+        "hours": "9:00–17:00，最後入館16:40，一般每日開館。",
+        "price": "一般50日圓，高中及大學生40日圓，國小及國中生30日圓。",
+        "arrival": "從松山市站南口步行約5分鐘到末廣町正宗寺。",
+        "steps": [
+          "走入正宗寺境內",
+          "看子規17歲前使用的復原三疊書房與相關資料",
+          "看境內展示的木造車廂後返回車站"
+        ],
+        "notice": "這裡與道後的子規紀念博物館分屬不同場館。適合在松山市站轉乘前後短暫停留。",
+        "question": "子規堂與道後的子規紀念博物館是同一處嗎？"
+      },
+      {
+        "tag": "A three-mat study tells the story of Shiki’s youth in Matsuyama",
+        "hours": "9:00–17:00, last entry 16:40. Normally open daily.",
+        "price": "¥50 general, ¥40 high school and university, ¥30 elementary and junior high.",
+        "arrival": "Walk about five minutes from Matsuyama City Station’s south exit to Shōjūji temple.",
+        "steps": [
+          "Enter the grounds of Shōsōji",
+          "See the recreated three-mat study Shiki used before leaving at 17, then browse the displays",
+          "Find the wooden railway carriage in the grounds before returning to the station"
+        ],
+        "notice": "The Shiki Museum in Dogo is a separate venue. Shikidō fits a short visit before or after a connection at Matsuyama City Station.",
+        "question": "Is this the same venue as the Shiki Museum in Dogo?"
+      }
+    ]
+  },
+  "46joruriji": {
+    "type": "temple",
+    "base": "south",
+    "source": "https://matsuyama-sightseeing.com/spot/131-2/",
+    "texts": [
+      {
+        "tag": "千年のビャクシンと薬師信仰",
+        "hours": "一般拝観7:00–17:00。納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "松山ICから車で約20分。八坂寺までは徒歩約15分（約1 km）。",
+        "steps": [
+          "山門から本堂へ",
+          "本堂脇の仏足石と鐘のそばの仏手石を見る",
+          "左手の鳥居から一願弁天堂へ"
+        ],
+        "notice": "ビャクシンの幹と石を参道脇から低めに撮ると、境内の奥行きが伝わります。火災後、18世紀後半に今の本堂が再建されました。",
+        "question": "仏足石を撮るときに何を一緒に入れるとよいですか？"
+      },
+      {
+        "tag": "古老圓柏下的藥師信仰",
+        "hours": "一般參拜7:00–17:00，納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從松山交流道開車約20分鐘。步行至八坂寺約1公里、15分鐘。",
+        "steps": [
+          "由山門走到本堂",
+          "看本堂旁佛足石與鐘旁佛手石",
+          "循左側鳥居前往一願辯天堂"
+        ],
+        "notice": "從參道旁降低取景角度，能把圓柏樹幹和石刻一同拍入。現存本堂於火災後在18世紀後半重建。",
+        "question": "拍佛足石時，適合把什麼景物一起取景？"
+      },
+      {
+        "tag": "An ancient juniper and devotion to the Medicine Buddha",
+        "hours": "General visiting 7:00–17:00. Pilgrimage stamp office 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About 20 minutes by car from Matsuyama Interchange. Yasaka-ji is about 1 km or 15 minutes on foot.",
+        "steps": [
+          "Enter at the gate and head to the main hall",
+          "See the Buddha footprint beside the hall and handprint by the bell",
+          "Find Ichigan Bentendō by the torii to the left"
+        ],
+        "notice": "From the edge of the approach, frame the juniper trunk and stones from a low angle. The main hall was rebuilt in the late 18th century after a fire.",
+        "question": "What else can I frame with the Buddha footprints?"
+      }
+    ]
+  },
+  "47yasakaji": {
+    "type": "temple",
+    "base": "south",
+    "source": "https://matsuyama-sightseeing.com/spot/175-2/",
+    "texts": [
+      {
+        "tag": "山腹の石段と閻魔堂",
+        "hours": "納経所8:00–17:00。",
+        "price": "納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "国道33号を砥部方面へ進み、八坂寺の案内から上がります。",
+        "steps": [
+          "山門をくぐり天井画を見上げる",
+          "石段の先の本堂を参拝",
+          "本堂と大師堂の間の閻魔堂へ"
+        ],
+        "notice": "閻魔堂の両側に極楽と地獄を描く通路があります。次の西林寺へは約4.5 km、歩いて約1時間です。",
+        "question": "閻魔堂の絵は何を表しますか？"
+      },
+      {
+        "tag": "山腰石階與閻魔堂",
+        "hours": "納經處8:00–17:00。",
+        "price": "納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "沿國道33號往砥部方向，循八坂寺標示上坡。",
+        "steps": [
+          "穿過山門時抬頭看天花彩繪",
+          "沿石階上行參拜本堂",
+          "到本堂與大師堂之間看閻魔堂"
+        ],
+        "notice": "閻魔堂的兩側通道分別描繪極樂與地獄。到下一座西林寺約4.5公里，步行約1小時。",
+        "question": "閻魔堂的彩繪畫了什麼？"
+      },
+      {
+        "tag": "Hillside stone steps and the Enma Hall",
+        "hours": "Pilgrimage stamp office: 8:00–17:00.",
+        "price": "Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "Drive south on Route 33 toward Tobe and follow the signs for Yasaka-ji.",
+        "steps": [
+          "Look up at the gate’s ceiling paintings",
+          "Climb the stone steps to the main hall",
+          "Find the Enma Hall between the main and Daishi halls"
+        ],
+        "notice": "Passages beside the Enma Hall depict the Pure Land and hell. Sairin-ji is about 4.5 km away, around one hour on foot.",
+        "question": "What do the Enma Hall paintings depict?"
+      }
+    ]
+  },
+  "48sairinji": {
+    "type": "temple",
+    "base": "south",
+    "source": "https://matsuyama-sightseeing.com/spot/132-2/",
+    "texts": [
+      {
+        "tag": "小川を渡る観音の札所",
+        "hours": "納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "高井局バス停から徒歩約5分。",
+        "steps": [
+          "橋を渡り石段を下る",
+          "本堂と大師堂へ",
+          "閻魔堂前で孝行竹を探す"
+        ],
+        "notice": "小川を渡ると下り石段があります。南西約300 mには湧水で知られる杖ノ淵公園があり、徒歩で続けて回れます。",
+        "question": "石段はありますか？　近くの湧水も見られますか？"
+      },
+      {
+        "tag": "過小橋尋訪十一面觀音",
+        "hours": "納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從高井局公車站步行約5分鐘。",
+        "steps": [
+          "過溪橋後下石階",
+          "依序參拜本堂與大師堂",
+          "到閻魔堂前找孝行竹"
+        ],
+        "notice": "過橋後有下行石階。西南約300公尺就是以湧泉聞名的杖之淵公園，可接著步行前往。",
+        "question": "入口有石階嗎？附近可以看湧泉嗎？"
+      },
+      {
+        "tag": "Cross a small stream to the Kannon hall",
+        "hours": "Pilgrimage stamp office: 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About five minutes on foot from Takai-kyoku bus stop.",
+        "steps": [
+          "Cross the bridge and descend the steps",
+          "Visit the main and Daishi halls",
+          "Look for Kōkō-dake bamboo by the Enma Hall"
+        ],
+        "notice": "Stone steps descend just after the stream crossing. Jonofuchi Park’s spring is about 300 m southwest and makes a natural second stop.",
+        "question": "Are there steps, and is there a spring nearby to visit?"
+      }
+    ]
+  },
+  "49jodoji": {
+    "type": "temple",
+    "base": "south",
+    "source": "https://matsuyama-sightseeing.com/spot/129-2/",
+    "texts": [
+      {
+        "tag": "空也ゆかりの室町期の本堂",
+        "hours": "納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "伊予鉄久米駅から徒歩約5分。",
+        "steps": [
+          "久米駅から寺へ",
+          "入口で正岡子規の句碑を読む",
+          "本堂の斜め前から軒と柱を見る"
+        ],
+        "notice": "今の本堂は室町期の再建。空也上人がこの地で布教したと伝わります。駐車場は参拝と別に料金がかかります。",
+        "question": "本堂と空也上人にはどんな歴史がありますか？"
+      },
+      {
+        "tag": "與空也上人結緣的室町本堂",
+        "hours": "納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從伊予鐵久米站步行約5分鐘。",
+        "steps": [
+          "由久米站走到寺院",
+          "在入口讀正岡子規俳句碑",
+          "從本堂斜前方觀察屋簷與柱列"
+        ],
+        "notice": "本堂於室町時期重建，相傳空也上人曾在此弘法。停車須另外付費。",
+        "question": "本堂與空也上人有什麼淵源？"
+      },
+      {
+        "tag": "A Muromachi-period hall associated with the monk Kūya",
+        "hours": "Pilgrimage stamp office: 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About five minutes’ walk from Iyotetsu Kume Station.",
+        "steps": [
+          "Walk from Kume Station",
+          "Read Shiki’s haiku stone at the entrance",
+          "Study the main hall’s eaves and pillars from an angle"
+        ],
+        "notice": "The main hall was rebuilt in the Muromachi period. Tradition associates the site with Kūya’s preaching. Parking is charged separately.",
+        "question": "What links the main hall and the monk Kūya to this site?"
+      }
+    ]
+  },
+  "50hantaji": {
+    "type": "temple",
+    "base": "south",
+    "source": "https://matsuyama-sightseeing.com/spot/133-2/",
+    "texts": [
+      {
+        "tag": "城下を見下ろす丘の薬師堂",
+        "hours": "納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "繁多寺口バス停から徒歩約10分。",
+        "steps": [
+          "山門前の寺名石柱の裏を読む",
+          "本堂と聖天堂へ",
+          "境内から松山城のある市街を見渡す"
+        ],
+        "notice": "門の石柱は遍路へのお接待を記念します。木々を手前に置いて撮ると、松山城と城下の位置関係が伝わります。石手寺へは約2.5 kmです。",
+        "question": "山門の石柱は何を記念していますか？"
+      },
+      {
+        "tag": "俯瞰城下町的山坡藥師寺院",
+        "hours": "納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從繁多寺口公車站步行約10分鐘。",
+        "steps": [
+          "讀山門前寺名石柱背面的碑文",
+          "參拜本堂與聖天堂",
+          "由境內望向松山城與市街"
+        ],
+        "notice": "石柱記念對巡禮者的接待。拍攝時可用林木當前景，同框松山城和城下街區。至石手寺約2.5公里。",
+        "question": "山門前的石柱紀念什麼？"
+      },
+      {
+        "tag": "A hillside temple above the castle town",
+        "hours": "Pilgrimage stamp office: 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About ten minutes’ walk from Hanta-ji-guchi bus stop.",
+        "steps": [
+          "Read the back of the stone name pillar at the gate",
+          "See the main and Shōten halls",
+          "Look out over the city toward Matsuyama Castle"
+        ],
+        "notice": "The gate pillar commemorates hospitality to pilgrims. Use the trees as foreground for the view toward the castle. Ishite-ji is about 2.5 km away.",
+        "question": "What does the stone pillar by the gate commemorate?"
+      }
+    ]
+  },
+  "51ishiteji": {
+    "type": "temple",
+    "base": "dogo",
+    "source": "https://www.iyokannet.jp/spot/875/",
+    "texts": [
+      {
+        "tag": "国宝の二王門と三重塔",
+        "hours": "参拝・納経所8:00–17:00。",
+        "price": "宝物館は大人200円、中・高校生150円、小学生100円。",
+        "arrival": "石手寺前バス停で下車。道後温泉から徒歩なら約20分。",
+        "steps": [
+          "参道を進み鎌倉期の二王門をくぐる",
+          "境内から本堂と三重塔を見比べる",
+          "時間を取って宝物館へ"
+        ],
+        "notice": "1318年の二王門は国宝、本堂と三重塔は国の重要文化財です。道後から歩き、帰りに石手寺前のバスを使うと往復で経路を変えられます。",
+        "question": "国宝はどの建物ですか？"
+      },
+      {
+        "tag": "國寶二王門與三重塔",
+        "hours": "參拜及納經處8:00–17:00。",
+        "price": "寶物館成人200日圓、國高中生150日圓、小學生100日圓。",
+        "arrival": "公車搭到石手寺前，從道後溫泉步行約20分鐘。",
+        "steps": [
+          "沿參道穿過鎌倉時代的二王門",
+          "由境內比較本堂與三重塔",
+          "留時間參觀寶物館"
+        ],
+        "notice": "1318年的二王門是國寶，本堂與三重塔則是國家重要文化財。可從道後走來，回程在石手寺前搭公車。",
+        "question": "哪一座建築是國寶？"
+      },
+      {
+        "tag": "A National Treasure gate and a three-storey pagoda",
+        "hours": "Visiting and pilgrimage stamp office: 8:00–17:00.",
+        "price": "Treasure hall: ¥200 adults, ¥150 junior and senior high, ¥100 elementary school.",
+        "arrival": "Use Ishite-ji-mae bus stop. The walk from Dogo Onsen takes about 20 minutes.",
+        "steps": [
+          "Pass through the Kamakura-era Niō Gate",
+          "Compare the main hall and pagoda from the grounds",
+          "Allow time for the treasure hall"
+        ],
+        "notice": "The 1318 Niō Gate is a National Treasure. The main hall and pagoda are national Important Cultural Properties. Walk from Dogo and return by bus for a different route.",
+        "question": "Which building is a National Treasure?"
+      }
+    ]
+  },
+  "52taisanji": {
+    "type": "temple",
+    "base": "rail",
+    "source": "https://matsuyama-sightseeing.com/spot/32-2/",
+    "texts": [
+      {
+        "tag": "山の参道と1305年の国宝本堂",
+        "hours": "納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "太山寺バス停から参道まで徒歩約10分。",
+        "steps": [
+          "バス停から参道へ",
+          "二王門を通り坂を上る",
+          "本堂の入母屋屋根と聖徳太子堂を見る"
+        ],
+        "notice": "この寺の二王門は重要文化財で、1305年再建の本堂が国宝です。次の圓明寺へは約2 km、徒歩約35分です。",
+        "question": "二王門と本堂はどちらが国宝ですか？"
+      },
+      {
+        "tag": "山間參道與1305年重建的國寶本堂",
+        "hours": "納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從太山寺公車站步行約10分鐘到參道。",
+        "steps": [
+          "由公車站走到參道",
+          "穿過二王門後沿坡上行",
+          "觀察本堂歇山頂，再訪聖德太子堂"
+        ],
+        "notice": "這座二王門為重要文化財，1305年重建的本堂是國寶。到下一站圓明寺約2公里、步行35分鐘。",
+        "question": "二王門和本堂，哪一座是國寶？"
+      },
+      {
+        "tag": "A hillside approach to the National Treasure hall of 1305",
+        "hours": "Pilgrimage stamp office: 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About ten minutes on foot from Taisan-ji bus stop to the approach.",
+        "steps": [
+          "Walk from the bus stop to the approach",
+          "Pass the Niō Gate and continue uphill",
+          "See the main hall’s roof and the Prince Shōtoku hall"
+        ],
+        "notice": "Here the Niō Gate is an Important Cultural Property and the main hall, rebuilt in 1305, is a National Treasure. Enmyō-ji is about 2 km or 35 minutes on foot.",
+        "question": "Which is the National Treasure, the gate or the main hall?"
+      }
+    ]
+  },
+  "53enmyoji": {
+    "type": "temple",
+    "base": "rail",
+    "source": "https://matsuyama-sightseeing.com/spot/128-2/",
+    "texts": [
+      {
+        "tag": "和気の寺に残るキリシタン灯籠",
+        "hours": "一般拝観7:00–17:00。納経所8:00–17:00。",
+        "price": "参拝無料。納経帳500円、重ね印300円、掛け軸700円。",
+        "arrival": "JR伊予和気駅から徒歩約5分。",
+        "steps": [
+          "伊予和気駅から山門へ",
+          "大師堂左側の塀に沿って石灯籠を見る",
+          "本堂右上の龍を探してから観音堂へ"
+        ],
+        "notice": "海岸側の旧地から17世紀初めに移ったと伝わります。第54番延命寺は今治市で、徒歩約34.5 km。別の日程に分けると動きやすくなります。",
+        "question": "次の54番札所も松山市内ですか？"
+      },
+      {
+        "tag": "和氣寺院保存的基督徒石燈籠",
+        "hours": "一般參拜7:00–17:00，納經處8:00–17:00。",
+        "price": "一般參拜免費。納經帳500日圓、重疊朱印300日圓、掛軸700日圓。",
+        "arrival": "從JR伊予和氣站步行約5分鐘。",
+        "steps": [
+          "從伊予和氣站走到山門",
+          "在大師堂左方牆邊看石燈籠",
+          "找本堂右上方龍雕，再前往觀音堂"
+        ],
+        "notice": "相傳寺院在17世紀初由沿海舊址遷來。第54號延命寺位於今治市，步行約34.5公里，適合另排一日。",
+        "question": "下一站第54號札所也在松山市內嗎？"
+      },
+      {
+        "tag": "A stone lantern bearing Christian imagery in Wake",
+        "hours": "General visiting 7:00–17:00. Pilgrimage stamp office 8:00–17:00.",
+        "price": "Free grounds. Pilgrimage book ¥500, repeat stamp ¥300, hanging scroll ¥700.",
+        "arrival": "About five minutes’ walk from JR Iyo-Wake Station.",
+        "steps": [
+          "Walk from Iyo-Wake Station to the gate",
+          "Find the stone lantern by the wall left of Daishi Hall",
+          "Look up for the dragon on the right of the main hall, then visit Kannon Hall"
+        ],
+        "notice": "The temple is said to have moved inland from a coastal site in the early 17th century. Temple 54 is in Imabari, about 34.5 km on foot, so plan a separate day.",
+        "question": "Is the next temple, number 54, also in Matsuyama?"
+      }
+    ]
+  }
+}

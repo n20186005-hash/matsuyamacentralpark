@@ -1,4 +1,6 @@
 ---
+import NearbyVisitGuide from '../NearbyVisitGuide.astro';
+import { getNearbyVisit } from '../../data/nearby-visit';
 import NearbyGuideSection from '../NearbyGuideSection.astro';
 import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -21,6 +23,7 @@ const description = isTemple
   : highlights;
 const path = `/nearby/${place.slug}/`;
 const guide = nearbyGuide(place.slug);
+const visit = getNearbyVisit(place.slug, locale, { address, phone: place.phone });
 const map = nearbyMapUrl(place.mapName.replace('松山市 松山市', '松山市'));
 const management = isTemple ? [
   '参拝と境内利用は寺院にお問い合わせください。',
@@ -49,7 +52,7 @@ const schema = {
   '@context': 'https://schema.org', '@type': place.schema ?? 'TouristAttraction',
   name: title, description, url: new URL(Astro.url.pathname, 'https://matsuyamacentralpark.com').href,
   image: new URL(image, 'https://matsuyamacentralpark.com').href, hasMap: map,
-  address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: 'Matsuyama', addressRegion: 'Ehime', addressCountry: 'JP' },
+  address: { '@type': 'PostalAddress', streetAddress: visit.address, addressLocality: 'Matsuyama', addressRegion: 'Ehime', addressCountry: 'JP' },
   ...(place.phone ? { telephone: place.phone } : {})
 };
 ---
@@ -59,8 +62,13 @@ const schema = {
       <a href={path} lang="ja">日本語</a> · <a href={`/zh-Hant${path}`} lang="zh-Hant">繁體中文</a> · <a href={`/en${path}`} lang="en">English</a>
     </nav>
     <h1>{title}</h1>
+    <NearbyVisitGuide {locale} {visit} {map} part="hero" />
+    <NearbyVisitGuide {locale} {visit} {map} part="intro" />
+
     <p>{description}</p>
-    <NearbyGuideSection {locale} heading={title} manager={management} history={highlights} context={guide.context} source={managementSource} />
+    <NearbyVisitGuide {locale} {visit} {map} part="tips" />
+    <NearbyGuideSection {locale} heading={title} manager={management} context={guide.context} source={managementSource} />
+    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={title} manager={management} />
     <figure>
       <img src={image} width={place.width} height={place.height} alt={title} />
       <figcaption>{copy.photos} · <a href={place.source}>{sourceLabel}</a></figcaption>
@@ -72,11 +80,14 @@ const schema = {
     <h2>{copy.planning}</h2>
     <p>{isTemple ? copy.etiquette : place.planning?.[i]}</p>
     <p><a href={place.official}>{copy.official} ↗</a>{place.phone && <> · <a href={`tel:${place.phone.replaceAll('-', '')}`}>{place.phone}</a></>}</p>
+    <NearbyVisitGuide {locale} {visit} {map} part="walk" feature={highlights} />
     <NearbyGuideSection {locale} route={guide.route} />
     <h2>{copy.faq}</h2>
     {faq.map(({ question, answer, link }) => <details><summary>{question}</summary><p>{link ? <a href={link}>{answer}</a> : answer}</p></details>)}
+    <NearbyVisitGuide {locale} {visit} {map} part="faq" />
     <h2>{copy.other}</h2>
     <ul>{nearby.map(p => <li><a href={`${locale === 'ja' ? '' : '/' + locale}/nearby/${p.slug}/`}>{p.name[i]}</a></li>)}</ul>
+      <NearbyVisitGuide {locale} {visit} {map} part="end" />
   </article>
 </BaseLayout>
 <style>

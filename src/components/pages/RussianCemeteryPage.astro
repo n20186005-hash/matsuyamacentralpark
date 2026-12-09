@@ -1,4 +1,6 @@
 ---
+import NearbyVisitGuide from '../NearbyVisitGuide.astro';
+import { getNearbyVisit } from '../../data/nearby-visit';
 import NearbyGuideSection from '../NearbyGuideSection.astro';
 import { nearbyGuide, nearbyMapUrl } from '../../data/nearby-guide';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -130,19 +132,28 @@ const data = {
   }
 }[locale];
 const guide = nearbyGuide('russian-cemetery');
+const visit = getNearbyVisit('russian-cemetery', locale);
 const map = nearbyMapUrl(guide.query!);
-const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/russian-cemetery.jpg'};
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:data.title,description:data.desc,url:new URL(Astro.url.pathname,'https://matsuyamacentralpark.com').href,hasMap:map,address:{'@type':'PostalAddress',streetAddress:visit.address,addressLocality:'Matsuyama',addressRegion:'Ehime',addressCountry:'JP'},image:'https://matsuyamacentralpark.com/images/nearby/russian-cemetery.jpg'};
 ---
 <BaseLayout locale={locale} availableLocales={['ja','zh-Hant','en']} title={data.title} description={data.desc} currentPath={Astro.url.pathname} structuredDataOverride={schema}>
 <article class="container nearby-page">
 <nav aria-label="Language"><a href="/nearby/russian-cemetery/" lang="ja">日本語</a> · <a href="/zh-Hant/nearby/russian-cemetery/" lang="zh-Hant">繁體中文</a> · <a href="/en/nearby/russian-cemetery/" lang="en">English</a></nav>
-<h1>{data.title}</h1><p>{data.intro}</p>
-<NearbyGuideSection {locale} heading={data.title} manager={data.manager} history={data.see} />
+<h1>{data.title}</h1>
+    <NearbyVisitGuide {locale} {visit} {map} part="hero" />
+    <NearbyVisitGuide {locale} {visit} {map} part="intro" />
+    <p>{data.intro}</p>
+<NearbyVisitGuide {locale} {visit} {map} part="tips" />
+    <NearbyGuideSection {locale} heading={data.title} manager={data.manager} />
+    <NearbyVisitGuide {locale} {visit} {map} part="facts" name={data.title} manager={data.manager} />
     <figure><img src="/images/nearby/russian-cemetery.jpg" width="320" height="213" alt={data.photo} /><figcaption>{data.photo} — <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">ロシア兵墓地 / 松山市</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, {locale === 'ja' ? '加工なし' : locale === 'zh-Hant' ? '原圖未修改' : 'unmodified'}.</figcaption></figure>
 
 <h2>{data.transport}</h2><p>{data.access}</p><p><a href={map}>{data.map} ↗</a></p>
-<NearbyGuideSection {locale} route={guide.route} />
+<NearbyVisitGuide {locale} {visit} {map} part="walk" feature={data.see} />
+    <NearbyGuideSection {locale} route={guide.route} />
     <h2>{data.faqTitle}</h2>{data.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+    <NearbyVisitGuide {locale} {visit} {map} part="faq" />
 <p><a href="https://www.city.matsuyama.ehime.jp/kurashi/kurashi/bochi_noukotsudo/russian_soldiers.html">{data.official} ↗</a> · <a href="https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/shiseiyouran.html">{data.city} ↗</a></p>
-</article></BaseLayout>
+    <NearbyVisitGuide {locale} {visit} {map} part="end" />
+  </article></BaseLayout>
 <style>.nearby-page{max-width:850px;padding-top:3rem;padding-bottom:5rem}.nearby-page h2{margin-top:2.5rem}.nearby-page img{display:block;width:100%;height:auto;border-radius:12px}.nearby-page figure{margin:2rem 0}.nearby-page figcaption{font-size:.85rem;margin-top:.5rem}.nearby-page details{padding:1rem 0;border-bottom:1px solid #ddd}.nearby-page summary{font-weight:700;cursor:pointer}</style>
