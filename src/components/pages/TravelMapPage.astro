@@ -1,0 +1,214 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../PageHero.astro';
+import Icon from '../Icon.astro';
+import SectionHeading from '../SectionHeading.astro';
+import RouteMap from '../TravelRouteMap.astro';
+import { getContent } from '../../i18n/content';
+import { translatedLocales, type Locale } from '../../i18n/config';
+import { localizePath } from '../../i18n/utils';
+import guide from '../../data/travel-map.json';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const copy = guide.copy[locale];
+const content = getContent(locale);
+const languageIndex = translatedLocales.indexOf(locale);
+const routes = guide.routes.map((route) => ({ ...route, ...route.translations[locale] }));
+const canonical = new URL(Astro.url.pathname, 'https://' + content.seo.domain).href;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: copy.title,
+  description: copy.desc,
+  inLanguage: locale,
+  url: canonical
+};
+---
+
+<BaseLayout
+  locale={locale}
+  availableLocales={translatedLocales}
+  title={copy.title}
+  exactTitle
+  description={copy.desc}
+  currentPath={Astro.url.pathname}
+  bodyClass="travel-map-page"
+  disableAnalytics
+  structuredDataOverride={structuredData}
+>
+  <PageHero
+    locale={locale}
+    eyebrow={content.site.name}
+    title={copy.title}
+    lead={copy.lead}
+    image="/images/hero-1800.webp"
+    alt={content.facilities[0]?.alt ?? content.site.name}
+    current={copy.label}
+  />
+
+  <section class="section container" aria-labelledby="route-map-title">
+    <h2 id="route-map-title">{copy.map}</h2>
+    <div class="map-panel">
+      <figure>
+        <RouteMap
+          routes={routes}
+          description={copy.mapAlt}
+          seaLabel={copy.sea}
+          northLabel={copy.north}
+        />
+        <figcaption>{copy.mapNote}</figcaption>
+      </figure>
+      <nav aria-label={copy.map}>
+        <ol class="route-picker">
+          {routes.map((route, index) => (
+            <li>
+              <a href={`#${route.id}`} style={`--route-color: ${route.color}`}>
+                <span class="route-badge">{index + 1}</span>
+                <span><strong>{route.title}</strong> {route.area}<small>{route.duration}</small></span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  {routes.map((route, index) => (
+    <section
+      class:list={['section', index % 2 ? 'section--paper' : 'section--cream']}
+      id={route.id}
+      aria-labelledby={`${route.id}-title`}
+      style={`--route-color: ${route.color}`}
+    >
+      <div class="container">
+        <h2 class="route-heading" id={`${route.id}-title`}>
+          <span class="route-badge">{index + 1}</span> {route.title} · {route.area}
+        </h2>
+        <p><strong>{route.duration}</strong> · {route.summary}</p>
+        <ol class="route-stops">
+          {route.stops.map((stop, stopIndex) => {
+            const href = route.links[stopIndex];
+            return (
+              <li>
+                <h3>{href ? <a href={localizePath(href, locale)}>{stop.name}</a> : stop.name}</h3>
+                <p>{stop.details}</p>
+              </li>
+            );
+          })}
+        </ol>
+        <p>{route.tickets}</p>
+        <details class="faq-item official-links">
+          <summary>{copy.sources}<Icon name="chevron" size={22} /></summary>
+          <ul>
+            {route.sources.map((source) => <li><a href={source.url}>{source.labels[languageIndex]}</a></li>)}
+          </ul>
+        </details>
+      </div>
+    </section>
+  ))}
+
+  <section class="section container">
+    <SectionHeading title={copy.tipsTitle} />
+    <ul class="travel-tips">
+      {copy.tips.map((tip) => <li>{tip}</li>)}
+    </ul>
+    <ul class="travel-tips">
+      <li><a href={localizePath('/access/', locale)}>{copy.access}</a></li>
+      <li><a href={localizePath('/visit/', locale)}>{copy.visit}</a></li>
+      <li><a href={localizePath('/park-map/', locale)}>{copy.park}</a></li>
+    </ul>
+  </section>
+
+  <section class="section section--cream">
+    <div class="container faq-layout">
+      <div class="faq-layout__heading"><SectionHeading title={copy.faqTitle} /></div>
+      <div class="faq-list">
+        {copy.faq.map(([question, answer]) => (
+          <details class="faq-item">
+            <summary>{question}<Icon name="chevron" size={22} /></summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .map-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1rem, 4vw, 3rem);
+    margin-top: 1.5rem;
+  }
+
+  figure { margin: 0; }
+  figcaption { margin-top: .75rem; font-size: .9rem; }
+
+  .route-picker {
+    display: grid;
+    gap: .65rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .route-picker a {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    min-height: 48px;
+    padding: .65rem .85rem;
+    border: 1px solid var(--route-color);
+    border-inline-start-width: 4px;
+    border-radius: .5rem;
+    color: #123a63;
+    background: #fffdf8;
+  }
+
+  .route-picker strong { display: block; }
+  .route-picker small { display: block; font-size: .875rem; }
+
+  .route-picker a:focus-visible,
+  .route-stops a:focus-visible,
+  .travel-tips a:focus-visible,
+  .official-links a:focus-visible {
+    outline: 3px solid #123a63;
+    outline-offset: 3px;
+  }
+
+  .route-badge {
+    display: inline-grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    color: white;
+    background: var(--route-color);
+    font-size: 1rem;
+  }
+
+  .route-heading {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: .75rem;
+  }
+
+  .route-stops { padding-inline-start: 1.7rem; margin: 1.25rem 0; list-style: decimal; }
+  .route-stops h3 { font-size: 1.1rem; }
+  .route-stops h3 a, .official-links a, .travel-tips a { text-decoration: underline; text-underline-offset: .18em; }
+  .route-stops li { padding: .65rem .25rem; border-bottom: 1px solid #d6dbe0; }
+  .route-stops li::marker { font-weight: 700; color: var(--route-color); }
+  .official-links { max-width: 46rem; margin-top: 1rem; }
+  .official-links ul, .travel-tips { padding: .5rem 1.5rem; list-style: disc; }
+  .official-links li, .travel-tips li { margin: .5rem 0; }
+
+  @media (max-width: 760px) {
+    .map-panel { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

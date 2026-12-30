@@ -1,0 +1,634 @@
+{
+  "copy": {
+    "ja": {
+      "label": "松山の観光マップ・5コース",
+      "title": "松山観光マップ｜松山中央公園と周辺をめぐる5コース",
+      "desc": "松山中央公園から広がる5つの旅。城下町、総合公園、三津浜の海、親子の水遊び、久谷の遍路道を、移動時間と入場案内で選べます。",
+      "lead": "市坪のスポーツ公園を訪れる日に、松山のどこまで足を延ばすか。城下町、丘の緑、瀬戸内の港、親子で遊べる公園、郊外の札所から一つ選び、上り坂や乗り継ぎ、開館日に合わせて計画しましょう。",
+      "map": "松山の5コースを地図で選ぶ",
+      "mapAlt": "瀬戸内海側の三津浜、松山の西の総合公園、市街の城下町、南の市坪、南東の久谷・高井を示したコース略図。番号は下の立ち寄り順に対応。",
+      "mapNote": "位置関係を示す略図です。点線はコースごとの立ち寄り順を示します。実際の道順は各案内をご覧ください。",
+      "sea": "瀬戸内海",
+      "north": "北",
+      "sources": "公式案内",
+      "tipsTitle": "出発前に",
+      "faqTitle": "よくある質問",
+      "access": "松山中央公園への交通",
+      "visit": "園内のモデルコース",
+      "park": "松山中央公園の園内マップ",
+      "tips": [
+        "夏の丘歩きは朝に。雨なら城のリフトを避け、開館日の博物館を中心に予定を組みます。",
+        "試合は主催者の販売案内、プールは営業日と年齢別の利用条件を先に確認。船は往路より先に帰りの便を見ておきます。",
+        "旅行書類と保険の控えをオフラインで保存し、小額の現金も。JR松山駅と伊予鉄の松山市駅は別の駅です。",
+        "案内図を端末に保存し、寺では参拝の妨げにならないよう通路を空けます。緊急時は警察110、救急・消防119。"
+      ],
+      "faq": [
+        [
+          "半日しかなければ？",
+          "園内で完結する親子コースか、松山市駅から往復できる三津浜コースを一つ。試合観戦は別に時間を取ります。"
+        ],
+        [
+          "車なしで回れますか？",
+          "城下町・総合公園・三津浜・市坪は公共交通で行けます。久谷の札所は点在するので、短時間で回るならタクシーや車を使うと予定を立てやすくなります。"
+        ],
+        [
+          "雨の日に組み替えるなら？",
+          "坂の上の雲ミュージアムなど開館中の屋内施設へ。松山城のリフトは雨天運休で、三津の渡しも荒天時は欠航します。"
+        ],
+        [
+          "幼児連れで確認することは？",
+          "プールの付き添い・おむつに関する利用規則と資料館の開館日を確認。濡れた服の着替え時間も見込みましょう。"
+        ]
+      ]
+    },
+    "zh-Hant": {
+      "label": "松山觀光地圖・五條路線",
+      "title": "松山觀光地圖｜松山中央公園與周邊五條路線",
+      "desc": "從松山中央公園出發，依交通時間、票務與開放日選擇五條路線，走訪城下町、綜合公園、三津濱、親子泳池或久谷遍路。",
+      "lead": "造訪市坪運動公園時，還能順遊松山哪一帶？從城下町、丘陵綠地、瀨戶內港町、親子泳池與郊區遍路中選一條，再依坡道、轉乘及開館日安排行程。",
+      "map": "用地圖挑一條松山路線",
+      "mapAlt": "松山五條路線概圖：瀨戶內海旁的三津濱、西側綜合公園、市中心城下町、南側市坪及東南側久谷與高井。數字對應下方停靠順序。",
+      "mapNote": "此圖標示各區相對位置，虛線表示每條路線的停靠順序。實際走法請參考各地導覽。",
+      "sea": "瀨戶內海",
+      "north": "北",
+      "sources": "官方資訊",
+      "tipsTitle": "出發前準備",
+      "faqTitle": "常見問題",
+      "access": "松山中央公園交通",
+      "visit": "園內遊玩路線",
+      "park": "松山中央公園園區地圖",
+      "tips": [
+        "夏天宜早上走丘陵。下雨時可改逛當天開放的博物館，松山城吊椅遇雨停駛。",
+        "看球先查主辦方售票；游泳先確認營業日、適用年齡及陪同規定；搭船先記下回程時間。",
+        "離線保存證件與旅遊保險副本，備些小額現金。JR 松山站與伊予鐵松山市站是不同車站。",
+        "預先下載路線圖，在寺院內留出參拜動線。日本緊急電話為警察 110、救護與消防 119。"
+      ],
+      "faq": [
+        [
+          "只有半天怎麼選？",
+          "選留在園內的親子路線，或從松山市站往返三津濱。若要看完整場球賽，另外保留時間。"
+        ],
+        [
+          "不開車也能玩嗎？",
+          "城下町、松山綜合公園、三津濱與市坪可搭乘公共交通。久谷札所較分散，時間短時可搭計程車或開車串聯。"
+        ],
+        [
+          "雨天該怎麼改？",
+          "可改訪當天開放的坂上之雲博物館等室內景點。松山城吊椅遇雨停駛，三津渡船也會因海況不佳停航。"
+        ],
+        [
+          "帶幼兒要先確認什麼？",
+          "確認泳池的陪同與尿布規定及棒球博物館開館日，並預留換衣服的時間。"
+        ]
+      ]
+    },
+    "en": {
+      "label": "Matsuyama travel map and five routes",
+      "title": "Matsuyama Travel Map | Five Routes Around Central Park",
+      "desc": "Choose five routes around Matsuyama Central Park: castle walks, a hill park, the coast, a family swim and rural temples. Plan travel and tickets.",
+      "lead": "Visiting the sports park at Ichitsubo? Pick one side of Matsuyama to explore: the castle district, a wooded hill park, the Seto Inland Sea coast, a family swim, or rural pilgrimage temples. Use the travel times and opening days to choose a route you can finish comfortably.",
+      "map": "Choose a route on the Matsuyama map",
+      "mapAlt": "Five route areas: Mitsuhama on the Seto Inland Sea, General Park to the west, the central castle district, Ichitsubo to the south, and Kutani and Takai to the southeast. Numbers match the stop order below.",
+      "mapNote": "Schematic showing relative locations. Dashed lines show the order of stops on each route. Use the linked guides for directions.",
+      "sea": "Seto Inland Sea",
+      "north": "N",
+      "sources": "Official visitor information",
+      "tipsTitle": "Before you go",
+      "faqTitle": "Frequently asked questions",
+      "access": "Getting to Matsuyama Central Park",
+      "visit": "Routes within Central Park",
+      "park": "Central Park facility map",
+      "tips": [
+        "Walk the hills early on hot days. In rain, plan around a museum that is open and skip the castle chairlift.",
+        "Check organizer ticket sales for games. Confirm pool hours and rules for children, and check your return sailing before boarding a ferry.",
+        "Keep offline copies of travel documents and insurance, and carry small cash. JR Matsuyama Station and Iyotetsu Matsuyama City Station are separate stations.",
+        "Download the route before leaving. At temples, leave the worship routes clear. In Japan, call 110 for police and 119 for ambulance or fire."
+      ],
+      "faq": [
+        [
+          "Which route works in half a day?",
+          "Pick either the family route inside Central Park or Mitsuhama by train from Matsuyama City Station. Allow separate time to watch a full game."
+        ],
+        [
+          "Can I do these without a car?",
+          "Public transport serves the castle district, Matsuyama General Park, Mitsuhama and Ichitsubo. Use a car or taxi to link the spread-out temples in Kutani if you have limited time."
+        ],
+        [
+          "How should I change plans in rain?",
+          "Try an open indoor stop such as the Saka no Ue no Kumo Museum. The castle chairlift closes in rain and the Mitsu ferry can suspend service in bad weather."
+        ],
+        [
+          "What should I check with a toddler?",
+          "Check the pool’s supervision and diaper rules and whether the baseball museum is open. Leave extra time for changing clothes."
+        ]
+      ]
+    }
+  },
+  "routes": [
+    {
+      "id": "culture",
+      "color": "#9a381d",
+      "links": [
+        "/nearby/ninomaru-garden/",
+        "/nearby/saka-no-ue-museum/",
+        "/nearby/matsuyama-castle/"
+      ],
+      "sources": [
+        {
+          "url": "https://www.matsuyamajo.jp/en/guide.html",
+          "labels": [
+            "松山城・二之丸の開場と料金",
+            "松山城與二之丸開放及票價",
+            "Castle and Ninomaru hours and prices"
+          ]
+        },
+        {
+          "url": "https://www.sakanouenokumomuseum.jp/guide/open/",
+          "labels": [
+            "ミュージアムの利用案内",
+            "坂上之雲博物館參觀資訊",
+            "Museum hours and admission"
+          ]
+        },
+        {
+          "url": "https://www.matsuyamajo.jp/guide/access.html",
+          "labels": [
+            "城山へのアクセス",
+            "松山城交通",
+            "Access to the castle hill"
+          ]
+        }
+      ],
+      "translations": {
+        "ja": {
+          "title": "人文",
+          "area": "城下町",
+          "duration": "約3〜4時間",
+          "summary": "二之丸から城山の南麓を歩き、ミュージアムを見てから東雲口でロープウェイへ。庭園は朝、天守は最終入場に余裕を持って。",
+          "tickets": "個人の通常見学は各施設で券を購入。ロープウェイと天守の券は別なので、帰りの運行も先に確認します。",
+          "stops": [
+            {
+              "name": "松山城二之丸史跡庭園",
+              "details": "県庁前電停から徒歩約5〜10分。30〜45分。入園有料。"
+            },
+            {
+              "name": "坂の上の雲ミュージアム",
+              "details": "庭園から城山の南麓を徒歩約10〜15分。45〜60分。有料。休館日を確認。"
+            },
+            {
+              "name": "松山城天守",
+              "details": "博物館から東雲口まで徒歩約5〜10分、ロープウェイ乗車約3分、長者ヶ平から徒歩約10分。待ち時間とは別に天守・本丸に60〜75分。天守と乗車は有料。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "人文",
+          "area": "城下町",
+          "duration": "約 3–4 小時",
+          "summary": "從二之丸沿城山南麓走到博物館，再從東雲口搭纜車。早上先逛庭園，天守要預留末入場時間。",
+          "tickets": "一般散客可在各設施購票。纜車與天守各自售票，先確認下山末班車。",
+          "stops": [
+            {
+              "name": "松山城二之丸史跡庭園",
+              "details": "從縣廳前電車站步行約 5–10 分鐘。停留 30–45 分鐘。入園收費。"
+            },
+            {
+              "name": "坂上之雲博物館",
+              "details": "從庭園沿城山南麓步行約 10–15 分鐘。停留 45–60 分鐘。入館收費，先查休館日。"
+            },
+            {
+              "name": "松山城天守",
+              "details": "從博物館步行約 5–10 分鐘到東雲口，纜車約 3 分鐘，再從長者平步行約 10 分鐘。等候時間另計，天守與本丸留 60–75 分鐘。天守及纜車收費。"
+            }
+          ]
+        },
+        "en": {
+          "title": "Culture",
+          "area": "Castle district",
+          "duration": "3–4 hours",
+          "summary": "Walk along the south foot of the castle hill from Ninomaru to the museum, then take the ropeway from Shinonome-guchi. Start at the garden in the morning and leave time before last entry to the keep.",
+          "tickets": "Buy regular individual tickets at each venue. The ropeway and keep are separately ticketed. Check the last descent first.",
+          "stops": [
+            {
+              "name": "Ninomaru Historical Garden",
+              "details": "Walk about 5–10 minutes from Kenchō-mae tram stop. Allow 30–45 minutes. Paid entry."
+            },
+            {
+              "name": "Saka no Ue no Kumo Museum",
+              "details": "Walk about 10–15 minutes along the foot of the hill from the garden. Allow 45–60 minutes. Paid entry. Check closing days."
+            },
+            {
+              "name": "Matsuyama Castle Keep",
+              "details": "Walk about 5–10 minutes to Shinonome-guchi, ride the ropeway for about 3 minutes and walk about 10 minutes from Chōjaganaru. Allow 60–75 minutes for the keep and main enclosure, plus any queue. Keep and ropeway are paid."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature",
+      "color": "#386527",
+      "links": [
+        "/nearby/matsuyama-general-park/",
+        "/nearby/matsuyama-general-park/",
+        "/nearby/matsuyama-general-park/"
+      ],
+      "sources": [
+        {
+          "url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/sougoukouen.html",
+          "labels": [
+            "松山市の総合公園案内・園内図",
+            "松山市松山綜合公園與園區圖",
+            "City park guide and grounds map"
+          ]
+        },
+        {
+          "url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/riyou-iji/tsubakienkouji.html",
+          "labels": [
+            "椿園への行き方",
+            "山茶花園交通",
+            "Access to the Camellia Garden"
+          ]
+        }
+      ],
+      "translations": {
+        "ja": {
+          "title": "生態",
+          "area": "松山総合公園",
+          "duration": "約2〜3時間",
+          "summary": "スポーツ施設のある中央公園とは別の丘陵公園。北側の入口から、桜の丘、眺望、椿の順で歩き、東側へ下ります。",
+          "tickets": "屋外3か所は入園無料で個人の予約不要。季節ごとに花が違い、園路は坂があるので明るいうちに。",
+          "stops": [
+            {
+              "name": "さくらの丘",
+              "details": "衣山駅または西衣山駅から北口まで徒歩約15分。北口から上りを約15〜25分見込み、丘で20〜30分。入園無料。"
+            },
+            {
+              "name": "展望広場",
+              "details": "さくらの丘から園路を上り約10〜20分。景色に20〜30分。広場は無料。"
+            },
+            {
+              "name": "椿園",
+              "details": "展望広場から園路で約5〜15分。園内を20〜30分。無料。第2駐車場側を経て東側へ。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "生態",
+          "area": "松山綜合公園",
+          "duration": "約 2–3 小時",
+          "summary": "這是另一座丘陵公園。從北口入園，依序走訪櫻花丘、展望廣場和山茶花園，再往東側下坡。",
+          "tickets": "三處戶外區都免費，散客免預約。花況隨季節變化，園內有坡道，白天行走較方便。",
+          "stops": [
+            {
+              "name": "櫻花丘",
+              "details": "從衣山站或西衣山站步行約 15 分鐘到北口，再預留約 15–25 分鐘上坡。停留 20–30 分鐘，免費。"
+            },
+            {
+              "name": "展望廣場",
+              "details": "從櫻花丘沿園道上坡約 10–20 分鐘。停留 20–30 分鐘，廣場免費。"
+            },
+            {
+              "name": "山茶花園",
+              "details": "從展望廣場沿園道步行約 5–15 分鐘。停留 20–30 分鐘，免費。可經第二停車場往東側離開。"
+            }
+          ]
+        },
+        "en": {
+          "title": "Nature",
+          "area": "Matsuyama General Park",
+          "duration": "2–3 hours",
+          "summary": "This wooded hill is a separate park from the Ichitsubo sports complex. Come in through the north entrance, then cross the hill toward the east side after visiting the gardens and lookout.",
+          "tickets": "The three outdoor stops are free and require no individual booking. Plan for daylight and slopes, and expect the flowers to vary by season.",
+          "stops": [
+            {
+              "name": "Cherry Blossom Hill",
+              "details": "Walk about 15 minutes from Kinuyama or Nishi-Kinuyama Station to the north entrance. Budget another 15–25 minutes uphill. Allow 20–30 minutes at the hill. Free."
+            },
+            {
+              "name": "Observation Plaza",
+              "details": "Follow the uphill paths from Cherry Blossom Hill for about 10–20 minutes. Allow 20–30 minutes for the view. The plaza is free."
+            },
+            {
+              "name": "Camellia Garden",
+              "details": "Follow the park paths from the plaza for about 5–15 minutes. Allow 20–30 minutes in the garden. Free. Leave via the east side by Parking Lot 2."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coast",
+      "color": "#12688a",
+      "links": [
+        null,
+        "/nearby/mitsu-ferry/",
+        "/nearby/turner-island/"
+      ],
+      "sources": [
+        {
+          "url": "https://matsuyama-sightseeing.com/course/course06/",
+          "labels": [
+            "市公式・三津浜のまち歩き",
+            "松山市官方三津濱散步路線",
+            "City tourism office’s Mitsuhama walk"
+          ]
+        },
+        {
+          "url": "https://info-faq.city.matsuyama.ehime.jp/faq/show/1123?site_domain=default",
+          "labels": [
+            "市営渡船の時間と利用案内",
+            "市營渡船時間與搭乘方式",
+            "Municipal ferry schedule and access"
+          ]
+        },
+        {
+          "url": "https://matsuyama-sightseeing.com/spot/3-4/",
+          "labels": [
+            "四十島の見どころ",
+            "四十島官方導覽",
+            "City tourism guide to Turner Island"
+          ]
+        },
+        {
+          "url": "https://www.iyotetsu.co.jp/global/en/",
+          "labels": [
+            "伊予鉄の路線・時刻",
+            "伊予鐵路線與時刻",
+            "Iyotetsu train information"
+          ]
+        }
+      ],
+      "translations": {
+        "ja": {
+          "title": "海辺",
+          "area": "三津浜・高浜",
+          "duration": "約2〜3時間",
+          "summary": "松山市駅から伊予鉄高浜線で三津へ。港山に渡ったら同じ高浜線で終点へ進み、海岸から四十島を眺めます。",
+          "tickets": "渡船は予約不要・無料。荒天で欠航なら三津駅に戻って高浜線で移動し、強風のときは無理に海岸へ出ません。",
+          "stops": [
+            {
+              "name": "三津浜商店街",
+              "details": "三津駅から徒歩約5分。午前遅めから昼に30〜45分。通りは無料、飲食は各店で支払い。"
+            },
+            {
+              "name": "三津の渡し",
+              "details": "商店街から三津側の乗り場へ徒歩約10〜15分。待ち時間込みで約10〜20分を確保。市営渡船は無料。"
+            },
+            {
+              "name": "四十島を望む高浜の海岸",
+              "details": "港山側の船着き場から港山駅へ徒歩約2分。高浜駅まで電車で約5分に待ち時間を足し、駅から子規の句碑周辺へ徒歩約7分。海岸で20〜30分。眺望は無料、電車は有料。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "濱海",
+          "area": "三津濱與高濱",
+          "duration": "約 2–3 小時",
+          "summary": "從松山市站搭伊予鐵高濱線到三津。渡船到港山後，再搭同一條鐵路到終點高濱，從岸邊看四十島。",
+          "tickets": "渡船免費免預約。天候不佳停航時，返回三津站搭車去高濱；遇強風就取消海岸散步。",
+          "stops": [
+            {
+              "name": "三津濱商店街",
+              "details": "從三津站步行約 5 分鐘。建議上午稍晚到中午逛 30–45 分鐘。街區免費，餐飲依店家收費。"
+            },
+            {
+              "name": "三津渡船",
+              "details": "從商店街步行約 10–15 分鐘到三津側碼頭，另留約 10–20 分鐘等船及渡河。市營渡船免費。"
+            },
+            {
+              "name": "高濱海岸眺望四十島",
+              "details": "從港山側碼頭步行約 2 分鐘到港山站，搭約 5 分鐘電車到高濱站，候車另計，再步行約 7 分鐘至子規俳句碑附近。短留 20–30 分鐘，岸上觀景免費，電車收費。"
+            }
+          ]
+        },
+        "en": {
+          "title": "Coast",
+          "area": "Mitsuhama and Takahama",
+          "duration": "2–3 hours",
+          "summary": "Take Iyotetsu’s Takahama Line from Matsuyama City Station to Mitsu. After the short crossing to Minatoyama, ride the same rail line to its terminus and view Turner Island from shore.",
+          "tickets": "The ferry is free and takes walk-up passengers. If it is suspended, return to Mitsu Station for the train to Takahama. Skip the exposed shoreline in strong winds.",
+          "stops": [
+            {
+              "name": "Mitsuhama shopping street",
+              "details": "Walk about 5 minutes from Mitsu Station. Allow 30–45 minutes in late morning or around lunch. The street is free. Shops charge for food and purchases."
+            },
+            {
+              "name": "Mitsu Ferry",
+              "details": "Walk about 10–15 minutes to the Mitsu landing from the shopping street. Allow 10–20 minutes for waiting and crossing. The municipal ferry is free."
+            },
+            {
+              "name": "Turner Island view from Takahama",
+              "details": "Walk about 2 minutes from the far landing to Minatoyama Station. Plan about 5 minutes on the train plus its wait, then walk about 7 minutes from Takahama Station to the shore near Shiki’s haiku monument. Allow 20–30 minutes. The view is free. Rail fare applies."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "family",
+      "color": "#873f7d",
+      "links": [
+        "/facilities/#aqua-palette",
+        "/botchan-stadium/",
+        "/facilities/#baseball-museum"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cul-spo.or.jp/centralpark/access/",
+          "labels": [
+            "中央公園の施設・交通",
+            "中央公園交通與設施",
+            "Park operator’s access guide"
+          ]
+        },
+        {
+          "url": "https://aquapalette.jp/price/",
+          "labels": [
+            "プールの営業時間・料金",
+            "泳池開放時間及費用",
+            "Pool hours and prices"
+          ]
+        },
+        {
+          "url": "https://matsuyama-sightseeing.com/spot/122-2/",
+          "labels": [
+            "資料館の開館日",
+            "棒球博物館開放日",
+            "Baseball museum opening days"
+          ]
+        }
+      ],
+      "translations": {
+        "ja": {
+          "title": "親子",
+          "area": "市坪・松山中央公園",
+          "duration": "約2時間半〜3時間半",
+          "summary": "泳ぐ時間を先に確保し、着替えと休憩をはさんで球場へ。資料館も回るなら、開館する土・日・祝を選びます。",
+          "tickets": "プールは利用条件と営業日を公式サイトで確認。試合が目的なら、主催者の発売日と観戦券を別に調べます。",
+          "stops": [
+            {
+              "name": "アクアパレットまつやま",
+              "details": "JR市坪駅から徒歩約5分。午前に着替え込みで75〜105分。遊泳は有料。"
+            },
+            {
+              "name": "坊っちゃんスタジアム正面",
+              "details": "プールから園内を徒歩約5〜10分。外観に15〜25分。公開動線の外観は無料。試合の入場はイベントごとに確認。"
+            },
+            {
+              "name": "の・ボールミュージアム",
+              "details": "球場正面の隣、徒歩約1〜2分。25〜40分。入館無料。休館の場合は球場外観までで切り上げます。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "親子",
+          "area": "市坪・松山中央公園",
+          "duration": "約 2.5–3.5 小時",
+          "summary": "上午先游泳，換衣休息後再去球場。想參觀棒球博物館，可以安排在週六、週日或國定假日。",
+          "tickets": "上泳池官網查開放日與入場規定；若想看球，另查主辦單位的售票日和比賽門票。",
+          "stops": [
+            {
+              "name": "松山水上樂園",
+              "details": "從 JR 市坪站步行約 5 分鐘。早上預留 75–105 分鐘，含更衣時間。游泳收費。"
+            },
+            {
+              "name": "坊少爺球場正面",
+              "details": "從泳池沿園道步行約 5–10 分鐘。看外觀約 15–25 分鐘，公開動線免費；觀賽依活動規定入場。"
+            },
+            {
+              "name": "No Ball 棒球博物館",
+              "details": "就在球場正面旁，步行約 1–2 分鐘。停留 25–40 分鐘。免費入館；休館時可在看完球場外觀後結束。"
+            }
+          ]
+        },
+        "en": {
+          "title": "Family",
+          "area": "Ichitsubo and Central Park",
+          "duration": "2.5–3.5 hours",
+          "summary": "Swim first and allow time to change and rest before seeing the stadium. Choose a Saturday, Sunday or public holiday if the baseball museum matters to you.",
+          "tickets": "Check the pool’s hours and entry rules on its website. For a game, check the organizer’s sale date and match tickets separately.",
+          "stops": [
+            {
+              "name": "Aqua Palette Matsuyama",
+              "details": "Walk about 5 minutes from JR Ichitsubo Station. Allow 75–105 minutes in the morning, including changing. Swimming is paid."
+            },
+            {
+              "name": "Botchan Stadium entrance",
+              "details": "Walk about 5–10 minutes from the pool along park paths. Spend 15–25 minutes outside. Viewing the exterior from public areas is free. Check event-specific admission for games."
+            },
+            {
+              "name": "No-Ball Museum",
+              "details": "The museum is next to the stadium’s front entrance, about 1–2 minutes on foot. Allow 25–40 minutes. Free admission. If it is closed, finish at the stadium exterior."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rural",
+      "color": "#85561e",
+      "links": [
+        "/nearby/46joruriji/",
+        "/nearby/47yasakaji/",
+        "/nearby/48sairinji/",
+        "/nearby/jonofuchi-park/"
+      ],
+      "sources": [
+        {
+          "url": "https://mcvb.jp/kankou/shikokureijo.html",
+          "labels": [
+            "松山の四国霊場・札所間の距離",
+            "松山四國遍路及札所距離",
+            "Matsuyama’s pilgrimage temples and distances"
+          ]
+        },
+        {
+          "url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/jounohutikouen.html",
+          "labels": [
+            "杖ノ淵公園の利用案内",
+            "杖之淵公園使用資訊",
+            "City visitor guide to Jonofuchi Park"
+          ]
+        }
+      ],
+      "translations": {
+        "ja": {
+          "title": "田園",
+          "area": "久谷・高井",
+          "duration": "約3〜4時間",
+          "summary": "市坪から南東へ足を延ばし、46〜48番札所の順に訪ねて湧水の公園で締めます。市坪からの往復を含む車・タクシー中心の半日コースです。",
+          "tickets": "境内の通常参拝は入場券なし。納経は別途志納。タクシーなら浄瑠璃寺への配車と高井からの帰りを先に相談しておきます。",
+          "stops": [
+            {
+              "name": "第46番・浄瑠璃寺",
+              "details": "市坪から車で約25〜40分を目安に。午前の参拝に25〜35分。通常参拝は予約不要。"
+            },
+            {
+              "name": "第47番・八坂寺",
+              "details": "浄瑠璃寺から約1km、徒歩約15〜25分または車で約5分。25〜35分。通常参拝は予約不要。"
+            },
+            {
+              "name": "第48番・西林寺",
+              "details": "八坂寺から約5km、車で約10〜20分。20〜35分。通常参拝は予約不要。"
+            },
+            {
+              "name": "杖ノ淵公園",
+              "details": "西林寺から徒歩約5〜10分。湧水池の周囲で20〜35分。入園無料。市坪へは車で約20〜35分を見込みます。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "鄉野",
+          "area": "久谷與高井",
+          "duration": "約 3–4 小時",
+          "summary": "從市坪往東南走，依序參訪第 46 至 48 號札所，再到湧泉公園。這是以自駕或計程車為主的半日路線，含市坪往返。",
+          "tickets": "一般參拜不需購票，納經另付費。搭計程車可先安排去淨瑠璃寺的車，以及從高井回程的接送。",
+          "stops": [
+            {
+              "name": "第 46 號・淨瑠璃寺",
+              "details": "從市坪開車約 25–40 分鐘。上午留 25–35 分鐘參拜，一般參拜免預約。"
+            },
+            {
+              "name": "第 47 號・八坂寺",
+              "details": "距淨瑠璃寺約 1 公里，步行約 15–25 分鐘或開車約 5 分鐘。停留 25–35 分鐘，一般參拜免預約。"
+            },
+            {
+              "name": "第 48 號・西林寺",
+              "details": "距八坂寺約 5 公里，開車約 10–20 分鐘。停留 20–35 分鐘，一般參拜免預約。"
+            },
+            {
+              "name": "杖之淵公園",
+              "details": "從西林寺步行約 5–10 分鐘。留 20–35 分鐘看湧泉池，免費入園。開車回市坪約 20–35 分鐘。"
+            }
+          ]
+        },
+        "en": {
+          "title": "Countryside",
+          "area": "Kutani and Takai",
+          "duration": "3–4 hours",
+          "summary": "Head southeast from Ichitsubo, follow pilgrimage temples 46 to 48 in order and finish at a spring-fed park. The half-day estimate includes return travel to Ichitsubo by car or taxi.",
+          "tickets": "Ordinary temple visits need no entry ticket. Pilgrimage seals are paid separately. If taking a taxi, arrange the ride to Jōruri-ji and a pickup from Takai in advance.",
+          "stops": [
+            {
+              "name": "Temple 46: Jōruri-ji",
+              "details": "Budget 25–40 minutes to drive from Ichitsubo. Allow 25–35 minutes for a morning visit. No booking for ordinary worship."
+            },
+            {
+              "name": "Temple 47: Yasaka-ji",
+              "details": "About 1 km from Jōruri-ji. Allow about 15–25 minutes on foot or 5 minutes by car. Spend 25–35 minutes. No booking for ordinary worship."
+            },
+            {
+              "name": "Temple 48: Sairin-ji",
+              "details": "About 5 km from Yasaka-ji and 10–20 minutes by car. Spend 20–35 minutes. No booking for ordinary worship."
+            },
+            {
+              "name": "Jonofuchi Park",
+              "details": "Walk about 5–10 minutes from Sairin-ji. Allow 20–35 minutes to see the spring pond. Free entry. Budget 20–35 minutes to drive back to Ichitsubo."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

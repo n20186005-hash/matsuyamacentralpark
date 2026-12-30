@@ -74,6 +74,9 @@ const t = useTranslations(locale);
       <a class="button button--ghost" href={localizePath('/visit/', locale)}>
         {t('home.intro.visitLink')} <Icon name="arrow" size={18} />
       </a>
+      <a class="button button--ghost" href={localizePath('/travel-map/', locale)}>
+        {locale === 'ja' ? '松山の観光マップ・5コース' : locale === 'zh-Hant' ? '松山觀光地圖・五條路線' : 'Matsuyama travel map and five routes'} <Icon name="arrow" size={18} />
+      </a>
     </div>
   </section>
 

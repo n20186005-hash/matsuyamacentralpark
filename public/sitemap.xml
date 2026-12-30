@@ -927,4 +927,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/nearby/turner-island/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/nearby/turner-island/"/>
   </url>
+
+  <!-- Travel map -->
+  <url>
+    <loc>https://matsuyamacentralpark.com/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/zh-Hant/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://matsuyamacentralpark.com/en/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matsuyamacentralpark.com/zh-Hant/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matsuyamacentralpark.com/en/travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matsuyamacentralpark.com/travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

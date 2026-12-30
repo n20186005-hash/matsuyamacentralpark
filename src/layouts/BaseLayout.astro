@@ -17,6 +17,7 @@ interface Props {
   locale?: Locale;
   availableLocales?: Locale[];
   exactTitle?: boolean;
+  disableAnalytics?: boolean;
   structuredDataOverride?: Record<string, unknown>;
 }
 
@@ -29,6 +30,7 @@ const {
   locale = 'ja',
   availableLocales,
   exactTitle = false,
+  disableAnalytics = false,
   structuredDataOverride
 } = Astro.props;
 
@@ -118,7 +120,7 @@ const structuredData = {
     <link rel="manifest" href="/site.webmanifest" />
     <title>{pageTitle}</title>
     <script type="application/ld+json" set:html={JSON.stringify(structuredDataOverride ?? structuredData)}></script>
-    {analyticsId && (
+    {!disableAnalytics && analyticsId && (
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`}></script>
         <script is:inline define:vars={{ analyticsId }}>

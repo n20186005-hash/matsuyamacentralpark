@@ -1,0 +1,113 @@
+---
+interface Props {
+  routes: { id: string; color: string; area: string }[];
+  description: string;
+  seaLabel: string;
+  northLabel: string;
+}
+const { routes, description, seaLabel, northLabel } = Astro.props;
+
+// Positions share the SVG coordinate space so the HTML labels follow the drawing.
+const width = 460;
+const height = 500;
+interface MapArea {
+  points: [number, number][];
+  label: [number, number, number];
+}
+const areas: Record<string, MapArea> = {
+  culture: { points: [[282, 239], [332, 215], [292, 171]], label: [252, 257, 190] },
+  nature: { points: [[99, 271], [125, 238], [164, 247]], label: [38, 290, 207] },
+  coast: { points: [[132, 166], [96, 145], [74, 98]], label: [157, 114, 270] },
+  family: { points: [[153, 378], [188, 356], [223, 367]], label: [40, 401, 217] },
+  rural: { points: [[398, 439], [358, 425], [359, 385], [392, 362]], label: [202, 461, 245] }
+};
+
+const lines = routes.map((route, index) => {
+  const area = areas[route.id];
+  if (!area) throw new Error(`No schematic coordinates for ${route.id}`);
+  return { ...route, ...area, key: index + 1 };
+});
+
+function position(x: number, y: number) {
+  return `left: ${x / width * 100}%; top: ${y / height * 100}%`;
+}
+---
+
+<div class="schematic">
+  <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-labelledby="matsuyama-route-map-desc">
+    <title id="matsuyama-route-map-desc">{description}</title>
+    <rect x="1" y="1" width="458" height="498" rx="22" fill="#fbf6e9" stroke="#bea98e" />
+    <path
+      d="M23 2H162Q147 33 111 62T64 111Q46 151 1 164V24A22 22 0 0 1 23 2Z"
+      fill="#d3e7ea" stroke="#7d9ca3"
+    />
+    <path d="M410 65V33m-6 8 6-9 6 9" fill="none" stroke="#173754" stroke-width="2" />
+    <path d="M16 310Q85 323 123 315T205 290 282 303 360 317 442 302" fill="none" stroke="#b2cfd6" stroke-width="3" />
+    <path d="M26 454Q83 444 125 456M35 465Q78 459 115 468M330 94Q381 91 425 112M350 85Q395 84 436 101"
+      fill="none" stroke="#e3d6ba" stroke-width="1.5" />
+    {lines.map((line) => (
+      <polyline
+        points={line.points.map(([x, y]) => `${x},${y}`).join(' ')}
+        fill="none"
+        stroke={line.color}
+        stroke-width="3.5"
+        stroke-dasharray="6 5"
+        stroke-linecap="round"
+      />
+    ))}
+  </svg>
+
+  <div class="map-labels" aria-hidden="true">
+    <span class="sea" style={position(22, 23)}>{seaLabel}</span>
+    <span class="north" style={position(410, 6)}>{northLabel}</span>
+    {lines.map((line) => (
+      <>
+        {line.points.map(([x, y], index) => (
+          <span class="stop" style={`${position(x, y)}; background: ${line.color}`}>{index + 1}</span>
+        ))}
+        <span
+          class="area"
+          style={`${position(line.label[0], line.label[1])}; width: ${line.label[2] / width * 100}%; color: ${line.color}`}
+        >
+          {line.key}. {line.area}
+        </span>
+      </>
+    ))}
+  </div>
+</div>
+
+<style>
+  .schematic { position: relative; }
+  svg { display: block; width: 100%; height: auto; }
+
+  /* HTML labels keep a readable font size independently of the SVG scale. */
+  .map-labels {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    font-size: max(14px, .875rem);
+    line-height: 1.12;
+    font-weight: 700;
+  }
+
+  .map-labels span { position: absolute; }
+  .sea { color: #1c4c62; }
+  .north { color: #173754; transform: translateX(-50%); }
+
+  .area {
+    text-shadow: 0 0 2px #fbf6e9, 0 0 3px #fbf6e9;
+    overflow-wrap: anywhere;
+  }
+
+  .stop {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: 1.5em;
+    height: 1.5em;
+    transform: translate(-50%, -50%);
+    border: 1px solid #fffdf8;
+    border-radius: 50%;
+    color: white;
+  }
+</style>
